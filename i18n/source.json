@@ -306,7 +306,7 @@
   "Three ways to travel. <u>One app.</u>": [
    "index.html"
   ],
-  "Land &amp; Sea crossings are free for everyone. The same calm sequence you see when you open Tripveller: pick how you're going, and everything you need lines up.": [
+  "Land &amp; Sea crossings are free for everyone. The same sequence you see when you open Tripveller: pick how you're going, and everything you need lines up.": [
    "index.html"
   ],
   "Air": [
@@ -363,35 +363,28 @@
   "Your trip, <u>in your language</u>": [
    "index.html"
   ],
-  "These screens switch to the language you pick above: 20 languages at launch.": [
+  "These frames are English captures from the Android app on 28 November 2026. In the app, the screens follow the language you choose: 20 languages at launch.": [
    "index.html"
   ],
   "Where to next?": [
    "index.html"
   ],
-  "Entry steps for your passport": [
+  "Book a flight": [
    "index.html"
   ],
-  "Land &amp; Sea crossings": [
+  "Book a stay": [
    "index.html"
   ],
-  "Just landed": [
-   "index.html",
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html"
+  "Book a stay at night": [
+   "index.html"
   ],
-  "Illustrations created with AI (Created with Grok Imagine). App screenshots on this page show AI-generated illustrations too.": [
+  "Settings": [
+   "index.html"
+  ],
+  "Privacy and terms": [
+   "index.html"
+  ],
+  "The travel photos above are illustrations created with AI (Created with Grok Imagine). The phone frames in this section are real Android screens, not illustrations.": [
    "index.html"
   ],
   "Built on <u>official sources</u>": [
@@ -465,7 +458,7 @@
   "Travel often, or with family? Pro gives you more room to roam.": [
    "index.html"
   ],
-  "Yearly · save 50%": [
+  "Yearly": [
    "index.html"
   ],
   "Monthly": [
@@ -492,7 +485,13 @@
   "Travel advisories, holidays and updates": [
    "index.html"
   ],
-  "1 saved passport, 2 trips in any 12 months": [
+  "1 traveller, 1 saved passport, 1 trip per rolling 12 months": [
+   "index.html"
+  ],
+  "Reminders for required forms": [
+   "index.html"
+  ],
+  "Qibla direction in Settings": [
    "index.html"
   ],
   "Your stamp map": [
@@ -525,10 +524,16 @@
   "Unlimited trips": [
    "index.html"
   ],
-  "Import trips from booking confirmations": [
+  "Calendar import": [
    "index.html"
   ],
-  "Form helper, copy only: you submit on the official site": [
+  "Import trips from booking confirmations, which may only work for some bookings": [
+   "index.html"
+  ],
+  "A customisable checklist": [
+   "index.html"
+  ],
+  "Form helper, copy only: you submit on the official site. Some forms or sites do not allow a helper": [
    "index.html"
   ],
   "Offline travel wallet": [
@@ -552,10 +557,10 @@
   "Get Pro at launch": [
    "index.html"
   ],
-  "Prices are shown in your app store for your region. The US$ figures above are indicative. Land &amp; Sea is free in the main app. Both paid plans include a 14-day free trial. Launch price: subscribe early and you keep it. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends. Cancel anytime in your App Store or Google Play account.": [
+  "The US$ figures on this page are the United States Google Play list prices: US$4.99 a month and US$29.99 a year. Compared with each other, the yearly list price is about half of twelve monthly list prices. The price you pay, and whether a free trial applies, are whatever your Apple App Store or Google Play checkout shows for your account, region and currency. On Google Play, a 14-day free trial is offered only to eligible customers who have never subscribed. This page does not state an Apple price and does not promise an Apple trial. Subscriptions renew until you cancel in your Apple ID or Google Play account, in time for that store's rules to stop the next charge. There is no promise that a launch price lasts. Land &amp; Sea is free in the main app.": [
    "index.html"
   ],
-  "If Pro ends, you keep the free app. Anything you made with Pro stays viewable but is locked until you resubscribe, and nothing is deleted.": [
+  "If Pro ends, you keep the free app. Anything you made with Pro stays visible but read-only until you subscribe again, and nothing is deleted.": [
    "index.html"
   ],
   "Questions": [
@@ -594,13 +599,13 @@
   "Is the visa information up to date?": [
    "index.html"
   ],
-  "Updated regularly: links checked every week, and each country reviewed about once a month. Each country shows when it was last checked and links to the official site, because rules can change at short notice.": [
+  "We check official links on a regular cycle. A link check is not a legal review of a country's entry rules. A last-checked date is shown when one has been recorded. Always confirm with the official source before you travel.": [
    "index.html"
   ],
   "Does Tripveller submit forms for me?": [
    "index.html"
   ],
-  "No, and that's on purpose. The form helper shows your details in the order the official form asks for them, with copy buttons. You always submit on the government's own site.": [
+  "No, and that's on purpose. The form helper is part of Tripveller Pro. It shows details you have already saved so you can copy them and paste them yourself. You submit on the official site. Tripveller does not fill in or submit the form. Some forms or sites do not allow helpers. Where Tripveller can assist, it does.": [
    "index.html"
   ],
   "Do I need an account?": [
@@ -612,7 +617,7 @@
   "What's free and what's in Pro?": [
    "index.html"
   ],
-  "Free gives you entry rules and official links for any passport, Land &amp; Sea (land, ferry and sea crossings), the stamp map, 1 saved passport and 2 trips in any 12 months. Pro (US$4.99 a month or US$29.99 a year, with a 14-day free trial) adds up to 10 travellers with up to 3 passports each and the best one picked per country, unlimited trips, the copy-only form helper, the offline wallet, the Home Screen widget and Lock Screen countdown, reminders for optional forms, the Schengen 90/180 counter, every local service per country, and landing weather.": [
+  "Free gives you entry rules and official links for any passport, reminders for required forms, Land &amp; Sea (land, ferry and sea crossings), Qibla direction in Settings, the stamp map, 1 traveller with 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. A trip can include unlimited legs, and a multi-leg trip still counts as one Free slot. Typing a trip by hand stays free. Pro (United States Google Play list price US$4.99 a month or US$29.99 a year; a 14-day Google Play trial only for an eligible customer who has never subscribed) adds unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import, importing a trip from a booking confirmation (this may only work for some bookings), a customisable checklist, the copy-only form helper, the offline wallet, the Home Screen widget and Lock Screen countdown, reminders for optional forms, the Schengen 90/180 counter, every local service per country, and landing weather.": [
    "index.html"
   ],
   "What is Land &amp; Sea?": [
@@ -634,7 +639,7 @@
   "What else is in the app?": [
    "index.html"
   ],
-  "Details for over 1,100 airports with official terminal maps for over 180, a stamp map for each passport, a free emergency card and driver card, and ride, transit and SIM apps for over 180 countries and territories: 5 per country on Free, all of them on Pro. Pro can also import trips from your booking confirmations.": [
+  "Details for over 1,100 airports with official terminal maps for over 180, a stamp map for each passport, a free emergency card and driver card, and ride, transit and SIM apps for over 180 countries and territories: 5 per country on Free, all of them on Pro. Settings includes Move to a new phone: export trips and stamps on the old phone and import the file on the new one. Tripveller does not upload that file. The wallet and passport scans stay out of the file. Qibla direction is in Settings and is free.": [
    "index.html"
   ],
   "Which languages does it speak?": [
@@ -642,6 +647,13 @@
   ],
   "Twenty: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu and Filipino.": [
    "index.html"
+  ],
+  "How do invites work?": [
+   "index.html"
+  ],
+  "Settings has Invite a friend and Have an invite code?. The person who shares gets one free month of Pro for each friend who starts a paid subscription. A trial does not count. The reward is capped at 6 a year and is paid after the 14-day refund window. The friend gets only the normal trial.": [
+   "index.html",
+   "help.html"
   ],
   "How does Tripveller make money?": [
    "index.html"
@@ -652,10 +664,13 @@
   "Travelling for a while?": [
    "index.html"
   ],
-  "Travel medical insurance for nomads and long trips, from our partner SafetyWing.": [
+  "Travel medical insurance for nomads and long trips, from SafetyWing.": [
    "index.html"
   ],
-  "Nomad Insurance Essential <span>↗</span><span>(Partner link, opens in a new tab)</span>": [
+  "Nomad Insurance Essential <span>↗</span><span>(Opens in a new tab)</span>": [
+   "index.html"
+  ],
+  "If you buy through this link, Tripveller may earn a commission, at no extra cost to you. SafetyWing's own terms and privacy policy apply. This is not advice that the product is suitable for you, and it does not confirm that a commission programme is currently active.": [
    "index.html"
   ],
   "Be first through the gate": [
@@ -1416,9 +1431,8 @@
    "help.html",
    "creators/index.html"
   ],
-  "Illustrations created with AI. App screenshots show AI-generated illustrations. Created with Grok Imagine for Petros Codex.": [
-   "index.html",
-   "land/index.html"
+  "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Android screens.": [
+   "index.html"
   ],
   "General information, not legal advice. Rules can change at short notice: confirm with the official authority or your airline before you travel. Tripveller isn't affiliated with any government, never fills in or submits forms for you, and keeps your data on your phone.": [
    "index.html",
@@ -1559,16 +1573,16 @@
    "help.html",
    "creators/index.html"
   ],
-  "<a>hello@tripveller.com</a>": [
+  "<a>support@tripveller.com</a>": [
    "index.html"
   ],
   "Cruises coming later as an opt-in add-on": [
    "index.html"
   ],
-  "14-day free trial": [
+  "Trial if the store offers it": [
    "index.html"
   ],
-  "Partner": [
+  "External link": [
    "index.html"
   ],
   "Tripveller gets you ready for every arrival by air, land and sea: entry forms, visa steps and border crossings, in your language. Coming soon to Android and iOS.": [
@@ -1647,25 +1661,31 @@
    "help.html",
    "creators/index.html"
   ],
-  "A passenger jet flying over a calm sea at sunset": [
+  "A passenger jet flying over the sea at sunset": [
    "index.html"
   ],
   "A road winding through open country towards a border": [
    "index.html"
   ],
-  "A passenger ferry crossing calm open water at golden hour": [
+  "A passenger ferry crossing open water at golden hour": [
    "index.html"
   ],
-  "The start screen, Where to next?, with cards for flying and for crossing by land or sea": [
+  "The Tripveller start screen, Where to next?, with Plan a trip, Fly, and Land & Sea": [
    "index.html"
   ],
-  "Thailand entry requirements, with official eVisa and TDAC buttons and a Source line under each official link": [
+  "Book a flight, with search sites and official airline links, and a skip bar for the next step": [
    "index.html"
   ],
-  "The Land & Sea home in Tripveller: Crossing a border?, with a grid of tools for a crossing and tabs for Air and Land & Sea": [
+  "Book a stay, with Google Hotels, Booking.com labelled Partner offer, and Airbnb": [
    "index.html"
   ],
-  "The Just landed screen with official links and a Source line under each, landing weather and a terminal map button": [
+  "Book a stay in night mode, with the same stay links": [
+   "index.html"
+  ],
+  "Settings, including Tripveller Pro, Move to a new phone, Qibla direction, Invite a friend, and Email us": [
+   "index.html"
+  ],
+  "Privacy and terms, with crash reports, usage counts, and links to the privacy policy and terms": [
    "index.html"
   ],
   "Billing period": [
@@ -1917,13 +1937,16 @@
   "Data stays on your phone": [
    "index.html"
   ],
+  "United States Google Play list price. Checkout shows the price you pay. This is not an Apple price.": [
+   "index.html"
+  ],
   "We are detail-oriented solvers of problems; we provide apps that work well and provide tangible benefits.": [
    "index.html"
   ],
   "No. Tripveller helps with flights and, through Land & Sea, land, ferry and sea crossings. Land & Sea is free in the main app: opening hours, notes and the official links for each crossing. Rules and hours can change, so always check with the officials before you travel. Cruises and trip tracking are coming as optional, opt-in extras as we build them.": [
    "index.html"
   ],
-  "Free gives you entry rules and official links for any passport, Land & Sea (land, ferry and sea crossings), the stamp map, 1 saved passport and 2 trips in any 12 months. Pro (US$4.99 a month or US$29.99 a year, with a 14-day free trial) adds up to 10 travellers with up to 3 passports each and the best one picked per country, unlimited trips, the copy-only form helper, the offline wallet, the Home Screen widget and Lock Screen countdown, reminders for optional forms, the Schengen 90/180 counter, every local service per country, and landing weather.": [
+  "Free gives you entry rules and official links for any passport, reminders for required forms, Land & Sea (land, ferry and sea crossings), Qibla direction in Settings, the stamp map, 1 traveller with 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. A trip can include unlimited legs, and a multi-leg trip still counts as one Free slot. Typing a trip by hand stays free. Pro (United States Google Play list price US$4.99 a month or US$29.99 a year; a 14-day Google Play trial only for an eligible customer who has never subscribed) adds unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import, importing a trip from a booking confirmation (this may only work for some bookings), a customisable checklist, the copy-only form helper, the offline wallet, the Home Screen widget and Lock Screen countdown, reminders for optional forms, the Schengen 90/180 counter, every local service per country, and landing weather.": [
    "index.html"
   ],
   "What is Land & Sea?": [
@@ -3057,6 +3080,21 @@
   "Run by Australian Department of Home Affairs.": [
    "arrival/australia/index.html"
   ],
+  "Just landed": [
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html"
+  ],
   "From the airport into town": [
    "arrival/australia/index.html",
    "arrival/canada/index.html",
@@ -4085,7 +4123,7 @@
   "Cross by land or sea. Know what to check at the border.": [
    "land/index.html"
   ],
-  "Every busy border has its own rules, hours and official pages. Land &amp; Sea puts them in one calm place: over 1,000 road, rail, ferry and foot crossings in over 130 countries and territories.": [
+  "Every busy border has its own rules, hours and official pages. Land &amp; Sea puts them in one place: over 1,000 road, rail, ferry and foot crossings in over 130 countries and territories.": [
    "land/index.html"
   ],
   "Illustration created with AI (Created with Grok Imagine). App screenshots on this page show AI-generated illustrations too.": [
@@ -4229,10 +4267,19 @@
   "No. Border officers make that decision. Tripveller helps you know what to check and where the official sources are, so you can plan with confidence.": [
    "land/index.html"
   ],
+  "Illustrations created with AI. App screenshots show AI-generated illustrations. Created with Grok Imagine for Petros Codex.": [
+   "land/index.html"
+  ],
   "› Land & Sea": [
    "land/index.html"
   ],
+  "Over 1,000": [
+   "land/index.html"
+  ],
   "road, rail, ferry and foot crossings": [
+   "land/index.html"
+  ],
+  "Over 130": [
    "land/index.html"
   ],
   "countries and territories": [
@@ -4307,7 +4354,7 @@
   "How can we help?": [
    "help.html"
   ],
-  "Short, calm answers you can read anywhere, even at the gate.": [
+  "Short answers you can read anywhere, even at the gate.": [
    "help.html"
   ],
   "Search help": [
@@ -4343,19 +4390,19 @@
   "How do I cancel?": [
    "help.html"
   ],
-  "Settings › Tripveller Pro › Manage subscription takes you to your store. Cancel at least 24 hours before renewal.": [
+  "Settings › Tripveller Pro › Manage subscription takes you to your store. Cancel in that Apple ID or Google Play account in time for the store's rules to stop the next charge. This help page does not set a 24-hour deadline.": [
    "help.html"
   ],
   "What stays free if I cancel?": [
    "help.html"
   ],
-  "Entry rules, official links, Land &amp; Sea, advisories and your stamp map stay free. Free keeps 1 passport and 2 trips in any 12 months.": [
+  "Entry rules, official links, Land &amp; Sea, advisories, Qibla direction and your stamp map stay free. Free keeps 1 traveller with 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. Anything you added with Pro stays visible but read-only until you subscribe again. Nothing is deleted.": [
    "help.html"
   ],
   "Can I get a refund?": [
    "help.html"
   ],
-  "Refunds are handled by the App Store or Google Play.": [
+  "Apple and Google handle refunds for payments they process. Their policies do not replace any statutory withdrawal, cooling-off, or other mandatory consumer rights that apply where you live.": [
    "help.html"
   ],
   "Passport &amp; privacy": [
@@ -4382,7 +4429,7 @@
   "Why doesn't Tripveller submit forms?": [
    "help.html"
   ],
-  "On purpose. Government forms belong on government sites. Tripveller links you to the official site and gives you copy buttons for your details; you submit there yourself.": [
+  "On purpose. The form helper is part of Tripveller Pro. It shows details you have already saved so you can copy them and paste them yourself. You submit on the official site. Tripveller does not fill in or submit the form. Some forms or sites do not allow helpers. Where Tripveller can assist, it does.": [
    "help.html"
   ],
   "A site is charging me for an arrival card": [
@@ -4442,7 +4489,7 @@
   "Will my trips move to a new phone?": [
    "help.html"
   ],
-  "Your trips and stamps move with a manual export file: export them on the old phone and import the file on the new one. A Settings “Move to a new phone” screen is coming in an app update. Your wallet is never backed up or moved, so keep your originals safe, and you’ll need to scan your passport again. Restore purchases brings Pro back.": [
+  "Settings includes Move to a new phone. Export a file of your trips and stamps on the old phone and import that file on the new one. Tripveller does not upload the file. The file never includes your wallet or passport scans, so keep the originals and scan your passport again. Restore purchases brings Pro back.": [
    "help.html"
   ],
   "Is my wallet backed up?": [
@@ -4454,13 +4501,16 @@
   "How fresh is the data?": [
    "help.html"
   ],
+  "We check official links on a regular cycle. A link check is not a legal review of a country's entry rules. Last-checked dates are shown in the table when they have been recorded. Always confirm with the official source before you travel.": [
+   "help.html"
+  ],
   "Source": [
    "help.html"
   ],
-  "Refreshed": [
+  "Intended cadence": [
    "help.html"
   ],
-  "Last update": [
+  "Last recorded check": [
    "help.html"
   ],
   "Loading…": [
@@ -4481,31 +4531,37 @@
   "Release notes": [
    "help.html"
   ],
-  "Launch": [
+  "What the app includes": [
    "help.html"
   ],
-  "Entry rules for your passport across 250 countries and territories, with official links": [
+  "The apps are not in the stores yet, and there is no launch date.": [
    "help.html"
   ],
-  "Passport scanning on your phone; best passport per country (Pro)": [
+  "Entry rules for your passport across 250 countries and territories, with official links. Reminders for required forms stay free": [
    "help.html"
   ],
-  "Copy-only form helper for official arrival forms": [
+  "Free: 1 traveller, 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. Unlimited legs on one trip still count as one Free slot. Typing a trip by hand stays free": [
    "help.html"
   ],
-  "Just landed: driver card, phrases, ride apps, eSIM and money": [
+  "Pro: unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import, booking import that may only work for some bookings, a customisable checklist, the copy-only form helper, optional-form reminders, the offline wallet, and the Schengen 90/180 counter": [
    "help.html"
   ],
-  "Offline travel wallet and stamp map": [
+  "If Pro ends, the free app stays. What you added with Pro stays visible but read-only. Nothing is deleted": [
    "help.html"
   ],
-  "Land &amp; Sea: road, rail and ferry border crossings with official links, free": [
+  "Land &amp; Sea stays free. Qibla direction is in Settings and stays free": [
    "help.html"
   ],
-  "Plug types, tipping notes from official sources and local ride, transit and SIM apps": [
+  "Local arrival apps: 5 per country on Free, all of them on Pro": [
    "help.html"
   ],
-  "20 languages": [
+  "Settings, Move to a new phone: export and import trips and stamps. The wallet and passport scans stay out of the file": [
+   "help.html"
+  ],
+  "Invite a friend: one free Pro month for the sharer per friend who starts a paid subscription, not a trial, capped at 6 a year, paid after the 14-day refund window. The friend gets only the normal trial": [
+   "help.html"
+  ],
+  "20 languages. No account. Your data stays on the phone": [
    "help.html"
   ],
   "Talk to us": [
@@ -4517,13 +4573,10 @@
   "A real person reads every message. We reply within 3 working days.": [
    "help.html"
   ],
-  "Privacy: <a>privacy@tripveller.com</a><br>Partners &amp; press: <a>partners@tripveller.com</a>": [
+  "App: <a>support@tripveller.com</a><br>Privacy: <a>privacy@tripveller.com</a><br>Partners &amp; press: <a>partners@tripveller.com</a>": [
    "help.html"
   ],
   "Invites": [
-   "help.html"
-  ],
-  "Find your code in Profile › Tell a friend. When a friend subscribes and their first paid month starts, you get a free month of Pro. Free trials don't count.": [
    "help.html"
   ],
   "Follow the journey": [
@@ -4535,7 +4588,7 @@
   "ETIAS for Europe is not live yet": [
    "help.html"
   ],
-  "Version 1.0": [
+  "Coming soon": [
    "help.html"
   ],
   "Help for Tripveller: subscriptions, passport scanning, privacy, arrival forms, offline use and contact.": [
@@ -4787,7 +4840,9 @@
   "onPassport": "On your {p} passport",
   "priceYear": "US$29.99 <span>per year</span>",
   "priceMonth": "US$4.99 <span>per month</span>",
-  "noteYear": "That's about $2.50 a month.",
+  "noteYear": "About US$2.50 a month at the US yearly list price, not a separate charge.",
+  "statusNotRecorded": "Not recorded",
+  "statusUnavailable": "Last-checked dates are not available just now.",
   "noteMonth": "Switch to yearly any time.",
   "checkField": "Please check the highlighted field.",
   "signupSoon": "Sign-up opens soon.",
