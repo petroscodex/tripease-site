@@ -1180,7 +1180,14 @@
     "How do I get from the airport into the city in the United States?": "在美国，怎么从机场到市区？",
     "What currency and plugs does the United States use?": "美国用什么货币和插头？",
     "Can I use an eSIM in the United States?": "在美国能用 eSIM 吗？",
-    "Tripveller gets you ready for every arrival by air, land and sea: entry forms, visa steps and border crossings, in your language. Coming soon to iPhone, iPad and Android.": "Tripveller 让你从空路、陆路和海路抵达时都准备就绪：入境表格、签证步骤与过境信息，用你的语言呈现。即将在 iPhone、iPad 和 Android 上推出。"
+    "Tripveller gets you ready for every arrival by air, land and sea: entry forms, visa steps and border crossings, in your language. Coming soon to iPhone, iPad and Android.": "Tripveller 让你从空路、陆路和海路抵达时都准备就绪：入境表格、签证步骤与过境信息，用你的语言呈现。即将在 iPhone、iPad 和 Android 上推出。",
+    "The stamp map sits on an evening-warm desk, with a lamp and a globe in the setting. The flat map itself is your collection: each country is coloured by how many times you have been. A <strong>Globe</strong> button opens the interactive globe.": "足迹地图放在暖色黄昏的书桌上，场景里有一盏灯和一个地球仪。平面地图本身就是你的收藏：每个国家按你去过的次数着色。<strong>地球</strong>按钮会打开可交互的地球。",
+    "Just under Globe you will find <strong>+ Add a country</strong> and <strong>Import stamps</strong>. Those two actions are the way in, including when you have no stamps yet, and they sit on the wood with <strong>Along this journey</strong> below them. Finished trips appear in the collection on the same screen.": "就在地球下方，你会看到<strong>+ 添加国家</strong>和<strong>导入印章</strong>。还没有印章时，这两个操作也是入口，它们落在木纹上，下方是<strong>此程沿线</strong>。已完成的行程会出现在同一屏幕的收藏里。",
+    "Stamp map on an evening-warm desk: Tripveller, 10 countries, a flat map coloured by visit count, a visits key, flags, Globe, Add a country, Import stamps, and Along this journey.": "暖色黄昏书桌上的足迹地图：Tripveller、10 个国家、按到访次数着色的平面地图、到访图例、国旗、地球、添加国家、导入印章，以及此程沿线。",
+    "A live stamp map. Countries are coloured by how many times you have been.": "应用里的足迹地图。国家按你去过的次数着色。",
+    "When you have stamps, they can appear on the globe, coloured by how many times you have been, with a simple visit key underneath. The earth is the same instrument; only the collection on it has changed.": "有了印章之后，它们可以出现在地球上，按你去过的次数着色，下方有一个简单的到访图例。地球还是同一个仪器；变的只是上面的收藏。",
+    "Globe with gold scale banners marked N at the top and S at the bottom, countries coloured by visit count, a hint to drag to spin and pinch to zoom, and a visits key with flags.": "地球，顶部金色刻度条标有 N，底部标有 S，国家按到访次数着色，并有拖动旋转、双指缩放的提示，以及带国旗的到访图例。",
+    "The same banner look, with a live collection coloured by visit count.": "同样的刻度条外观，带有应用里按到访次数着色的收藏。"
   },
   "js": {
     "playVideo": "播放视频",

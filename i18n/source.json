@@ -2344,16 +2344,13 @@
   "The desk and the map": [
    "guide/index.html"
   ],
-  "The stamp map sits on an evening-warm desk, with a lamp and a globe in the setting. The flat map itself is your collection. A <strong>Globe</strong> button opens the interactive globe.": [
+  "The stamp map sits on an evening-warm desk, with a lamp and a globe in the setting. The flat map itself is your collection: each country is coloured by how many times you have been. A <strong>Globe</strong> button opens the interactive globe.": [
    "guide/index.html"
   ],
-  "Just under Globe you will find <strong>+ Add a country</strong> and <strong>Import stamps</strong>. Those two actions are the way in, including when you have no stamps yet. Finished trips appear in the collection on the same screen.": [
+  "Just under Globe you will find <strong>+ Add a country</strong> and <strong>Import stamps</strong>. Those two actions are the way in, including when you have no stamps yet, and they sit on the wood with <strong>Along this journey</strong> below them. Finished trips appear in the collection on the same screen.": [
    "guide/index.html"
   ],
-  "Add a country and Import stamps stay easy to read on the wood, with Along this journey placed below them. This guide uses the evening-warm map frame rather than a desk still of those actions.": [
-   "guide/index.html"
-  ],
-  "The evening-warm Stamp map frame.": [
+  "A live stamp map. Countries are coloured by how many times you have been.": [
    "guide/index.html"
   ],
   "Along this journey, and the collection": [
@@ -2392,13 +2389,13 @@
   "Stamps on the globe": [
    "guide/index.html"
   ],
-  "When you have stamps, they can appear on the globe, with a simple visit key underneath. The earth is the same instrument; only the collection on it has changed.": [
+  "When you have stamps, they can appear on the globe, coloured by how many times you have been, with a simple visit key underneath. The earth is the same instrument; only the collection on it has changed.": [
    "guide/index.html"
   ],
   "The close control and the “Drag to spin, pinch to zoom” hint stay in this frame. Nothing here is automatic arrival detection: stamps still come from finished trips, from countries you add, or from a file you import.": [
    "guide/index.html"
   ],
-  "The same banner look, with stamps on the globe.": [
+  "The same banner look, with a live collection coloured by visit count.": [
    "guide/index.html"
   ],
   "06 · Compass": [
@@ -2642,7 +2639,7 @@
   "Partner booking chips: Skyscanner, Google Flights, Trip.com, Kiwi and Aviasales, with a note about official airline sites.": [
    "guide/index.html"
   ],
-  "Evening-warm desk with a lamp, a globe and a typography-free world map.": [
+  "Stamp map on an evening-warm desk: Tripveller, 10 countries, a flat map coloured by visit count, a visits key, flags, Globe, Add a country, Import stamps, and Along this journey.": [
    "guide/index.html"
   ],
   "A trip card with journey badges, and a journey collection row with visit counts.": [
@@ -2651,7 +2648,7 @@
   "Globe on an evening-warm sky, with gold scale banners marked N at the top and S at the bottom, and a hint to drag to spin and pinch to zoom.": [
    "guide/index.html"
   ],
-  "The same Globe banners, with stamps on the sphere and a visits key at the bottom.": [
+  "Globe with gold scale banners marked N at the top and S at the bottom, countries coloured by visit count, a hint to drag to spin and pinch to zoom, and a visits key with flags.": [
    "guide/index.html"
   ],
   "Qibla start screen: Find qibla, or choose a city, airport or country, on an evening-warm interior.": [
