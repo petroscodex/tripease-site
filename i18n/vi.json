@@ -1180,7 +1180,14 @@
     "Arrive in the United States prepared.": "Đến Hoa Kỳ, sẵn sàng.",
     "How do I get from the airport into the city in the United States?": "Làm sao để từ sân bay vào thành phố ở Hoa Kỳ?",
     "What currency and plugs does the United States use?": "Hoa Kỳ dùng loại tiền tệ và ổ cắm nào?",
-    "Can I use an eSIM in the United States?": "Tôi có thể dùng eSIM ở Hoa Kỳ không?"
+    "Can I use an eSIM in the United States?": "Tôi có thể dùng eSIM ở Hoa Kỳ không?",
+    "The stamp map sits on an evening-warm desk, with a lamp and a globe in the setting. The flat map itself is your collection: each country is coloured by how many times you have been. A <strong>Globe</strong> button opens the interactive globe.": "Bản đồ con dấu nằm trên một bàn ấm sắc chiều, với một ngọn đèn và một quả địa cầu trong khung cảnh. Bản đồ phẳng chính là bộ sưu tập của bạn: mỗi quốc gia được tô màu theo số lần bạn đã đến. Nút <strong>Quả địa cầu</strong> mở quả địa cầu tương tác.",
+    "Just under Globe you will find <strong>+ Add a country</strong> and <strong>Import stamps</strong>. Those two actions are the way in, including when you have no stamps yet, and they sit on the wood with <strong>Along this journey</strong> below them. Finished trips appear in the collection on the same screen.": "Ngay dưới Quả địa cầu bạn sẽ thấy <strong>+ Thêm quốc gia</strong> và <strong>Nhập con dấu</strong>. Hai thao tác đó là lối vào, kể cả khi bạn chưa có con dấu, và chúng nằm trên mặt gỗ, với <strong>Dọc hành trình này</strong> bên dưới. Chuyến đã xong hiện trong bộ sưu tập trên cùng màn hình.",
+    "Stamp map on an evening-warm desk: Tripveller, 10 countries, a flat map coloured by visit count, a visits key, flags, Globe, Add a country, Import stamps, and Along this journey.": "Bản đồ con dấu trên bàn ấm sắc chiều: Tripveller, 10 quốc gia, bản đồ phẳng tô màu theo số lượt ghé, chú giải lượt ghé, cờ, Quả địa cầu, Thêm quốc gia, Nhập con dấu, và Dọc hành trình này.",
+    "A live stamp map. Countries are coloured by how many times you have been.": "Một bản đồ con dấu từ ứng dụng. Các quốc gia được tô màu theo số lần bạn đã đến.",
+    "When you have stamps, they can appear on the globe, coloured by how many times you have been, with a simple visit key underneath. The earth is the same instrument; only the collection on it has changed.": "Khi bạn có con dấu, chúng có thể hiện trên quả địa cầu, được tô màu theo số lần bạn đã đến, với một chú giải lượt ghé đơn giản bên dưới. Trái đất vẫn là dụng cụ ấy; chỉ bộ sưu tập trên đó đã đổi.",
+    "Globe with gold scale banners marked N at the top and S at the bottom, countries coloured by visit count, a hint to drag to spin and pinch to zoom, and a visits key with flags.": "Quả địa cầu với dải thước vàng đánh dấu N ở trên và S ở dưới, các quốc gia tô màu theo số lượt ghé, gợi ý kéo để xoay và chụm để phóng to, và chú giải lượt ghé kèm cờ.",
+    "The same banner look, with a live collection coloured by visit count.": "Cùng diện mạo dải, với một bộ sưu tập từ ứng dụng được tô màu theo số lượt ghé."
   },
   "js": {
     "playVideo": "Phát video",

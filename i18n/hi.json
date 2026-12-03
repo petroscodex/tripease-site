@@ -1397,7 +1397,14 @@
     "Arrive in the United States prepared.": "पूरी तैयारी के साथ संयुक्त राज्य अमेरिका पहुँचें।",
     "How do I get from the airport into the city in the United States?": "संयुक्त राज्य अमेरिका में हवाई अड्डे से शहर तक कैसे पहुँचूँ?",
     "What currency and plugs does the United States use?": "संयुक्त राज्य अमेरिका में कौन-सी मुद्रा और कौन-से प्लग चलते हैं?",
-    "Can I use an eSIM in the United States?": "क्या संयुक्त राज्य अमेरिका में eSIM इस्तेमाल किया जा सकता है?"
+    "Can I use an eSIM in the United States?": "क्या संयुक्त राज्य अमेरिका में eSIM इस्तेमाल किया जा सकता है?",
+    "The stamp map sits on an evening-warm desk, with a lamp and a globe in the setting. The flat map itself is your collection: each country is coloured by how many times you have been. A <strong>Globe</strong> button opens the interactive globe.": "स्टैम्प मैप गर्म शाम वाली डेस्क पर रहता है, सेटिंग में एक लैंप और एक ग्लोब के साथ। सपाट नक्शा ही आपका संग्रह है: हर देश इस आधार पर रंगा है कि आप कितनी बार गए हैं। <strong>ग्लोब</strong> बटन इंटरैक्टिव ग्लोब खोलता है।",
+    "Just under Globe you will find <strong>+ Add a country</strong> and <strong>Import stamps</strong>. Those two actions are the way in, including when you have no stamps yet, and they sit on the wood with <strong>Along this journey</strong> below them. Finished trips appear in the collection on the same screen.": "ग्लोब के ठीक नीचे <strong>+ देश जोड़ें</strong> और <strong>स्टैम्प आयात करें</strong> मिलेंगे। ये दो क्रियाएँ अंदर जाने का रास्ता हैं, तब भी जब आपके पास अभी कोई स्टैम्प न हो, और ये लकड़ी पर हैं, उनके नीचे <strong>इस यात्रा के साथ</strong>। पूरी यात्राएँ उसी स्क्रीन पर संग्रह में दिखती हैं।",
+    "Stamp map on an evening-warm desk: Tripveller, 10 countries, a flat map coloured by visit count, a visits key, flags, Globe, Add a country, Import stamps, and Along this journey.": "गर्म शाम वाली डेस्क पर स्टैम्प मैप: Tripveller, 10 देश, विज़िट संख्या के अनुसार रंगा सपाट नक्शा, एक विज़िट कुंजी, झंडे, ग्लोब, देश जोड़ें, स्टैम्प आयात करें, और इस यात्रा के साथ।",
+    "A live stamp map. Countries are coloured by how many times you have been.": "ऐप का एक स्टैम्प मैप। देश इस आधार पर रंगे हैं कि आप कितनी बार गए हैं।",
+    "When you have stamps, they can appear on the globe, coloured by how many times you have been, with a simple visit key underneath. The earth is the same instrument; only the collection on it has changed.": "जब आपके पास स्टैम्प हों, वे ग्लोब पर दिख सकते हैं, इस आधार पर रंगे कि आप कितनी बार गए हैं, नीचे एक सरल विज़िट कुंजी के साथ। पृथ्वी वही यंत्र है। उस पर संग्रह ही बदला है।",
+    "Globe with gold scale banners marked N at the top and S at the bottom, countries coloured by visit count, a hint to drag to spin and pinch to zoom, and a visits key with flags.": "ग्लोब, ऊपर N और नीचे S वाले सुनहरे स्केल बैनर, विज़िट संख्या के अनुसार रंगे देश, घुमाने के लिए खींचें व ज़ूम के लिए पिंच करें का संकेत, और झंडों वाली विज़िट कुंजी।",
+    "The same banner look, with a live collection coloured by visit count.": "वही बैनर रूप, ऐप के एक संग्रह के साथ, विज़िट संख्या के अनुसार रंगा।"
   },
   "js": {
     "playVideo": "वीडियो चलाएँ",
