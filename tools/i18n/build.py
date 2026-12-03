@@ -616,18 +616,37 @@ def write(doc: BeautifulSoup, path: Path) -> None:
 
 
 def sitemap() -> None:
+    """Rebuild locale sitemap URLs. Each one keeps the lastmod of its English page.
+
+    Guide URLs stay out: indexed() is false while they are noindex. Destination-guide
+    lastmod stays on the English entry (do not stamp every locale with the first date
+    in the file, which used to be the homepage).
+    """
     p = ROOT / "sitemap.xml"
     x = p.read_text(encoding="utf-8")
     x = re.sub(r"\n<url><loc>https://tripveller.com/(" + "|".join(LANGS) + r")/[^<]*</loc>.*?</url>", "", x, flags=re.S)
     if 'xmlns:xhtml' not in x:
         x = x.replace('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
                       'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">')
-    lastmod = re.search(r"<lastmod>([^<]+)</lastmod>", x)
-    lm = f"<lastmod>{lastmod.group(1)}</lastmod>" if lastmod else ""
-    alts = lambda page: "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE}{u}"/>' for c, u in
-                                [("en", url_for(page, None))] + [(LANGS[k][0], url_for(page, k)) for k in langs_for(page)])
-    add = "".join(f"\n<url><loc>{SITE}{url_for(page, k)}</loc>{lm}{alts(page)}</url>" for page in ALL_PAGES if indexed(page) for k in langs_for(page))
-    x = x.replace("\n</urlset>", add + "\n</urlset>")
+
+    def lastmod_for(page: str) -> str:
+        loc = SITE + url_for(page, None)
+        m = re.search(r"<loc>" + re.escape(loc) + r"</loc><lastmod>([^<]+)</lastmod>", x)
+        return m.group(1) if m else ""
+
+    def alts(page: str) -> str:
+        return "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE}{u}"/>' for c, u in
+                       [("en", url_for(page, None))] + [(LANGS[k][0], url_for(page, k)) for k in langs_for(page)])
+
+    add = []
+    for page in ALL_PAGES:
+        if not indexed(page):
+            continue
+        lm_date = lastmod_for(page)
+        lm = f"<lastmod>{lm_date}</lastmod>" if lm_date else ""
+        for k in langs_for(page):
+            add.append(f"\n<url><loc>{SITE}{url_for(page, k)}</loc>{lm}{alts(page)}</url>")
+    x = x.replace("\n</urlset>", "".join(add) + "\n</urlset>")
     p.write_text(x, encoding="utf-8")
 
 
