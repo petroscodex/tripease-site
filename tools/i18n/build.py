@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parents[2]
 I18N = ROOT / "i18n"
 SITE = "https://tripveller.com"
 # English source pages that have translations. Add more as their strings get translated.
-PAGES = ["index.html", "arrival-forms.html", "arrival/index.html"] + sorted(
+PAGES = ["index.html", "guide/index.html", "arrival-forms.html", "arrival/index.html"] + sorted(
     str(p.relative_to(ROOT)) for p in [*ROOT.glob("arrival-*.html"), *ROOT.glob("arrival/*/index.html")]
     if p.name != "arrival-forms.html")
 LANGS = {  # url folder: (BCP-47 code, menu label, html lang attribute)
