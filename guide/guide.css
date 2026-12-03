@@ -1,0 +1,173 @@
+/* Guide page only. Chrome, type, tokens, header and footer come from /home.css. */
+
+:root{
+  --line:#E4DDD4;
+}
+
+/* Dark hero (no photo): reuse help-hero padding and ground, keep crumbs readable. */
+.guide-page-hero{color:#fff}
+.guide-page-hero .lead{color:#E6ECEE;margin-bottom:16px}
+.guide-page-hero p{color:var(--on-dark);max-width:40em}
+.guide-page-hero p a{color:#fff;text-decoration:underline}
+.guide-page-hero p a:hover{color:var(--mint)}
+.guide-page-hero .btn-row{margin-top:28px}
+.guide-page-hero .btn-ghost:hover{background:rgba(255,255,255,.1);color:#fff}
+
+/* Contents and chapters: tighter than the default 96px marketing sections. */
+main section.contents,
+main section.chapter{padding:80px 0}
+main section.contents{background:var(--sand)}
+main section.chapter:nth-of-type(even){background:var(--sand)}
+main section.chapter.night{background:var(--night);color:#fff}
+main section.chapter.night .rule{background:var(--coral)}
+main section.chapter.night .kicker{color:var(--mint)}
+main section.chapter.night h2,
+main section.chapter.night h3{color:#fff}
+
+.contents ol{
+  list-style:none;margin:0;padding:0;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;
+}
+.contents a{
+  display:block;background:#fff;border-radius:16px;padding:18px 20px;
+  text-decoration:none;color:var(--ink);
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  min-height:100%;
+}
+.contents a:hover{border-color:var(--teal);color:var(--ink)}
+.contents .num{
+  font:700 13px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--teal);
+  display:block;margin-bottom:6px;
+}
+.contents strong{display:block;font-size:18px;margin:0 0 4px}
+.contents span{color:var(--muted);font-size:15px}
+
+.rule{
+  width:48px;height:4px;border-radius:2px;background:var(--coral);margin:0 0 28px;
+}
+
+.intro-copy{max-width:40em;margin:0 0 36px}
+.intro-copy p{margin:0 0 14px}
+.intro-copy ul{margin:8px 0 16px;padding:0 0 0 1.15em}
+.intro-copy li{margin:0 0 8px}
+
+.pair{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:40px 48px;
+  align-items:start;
+  margin:0 0 48px;
+}
+.pair.wide-fig{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.pair.reverse{direction:rtl}
+.pair.reverse > *{direction:ltr}
+.copy h3{margin-top:0}
+.copy p{margin:0 0 12px;color:var(--body2)}
+.copy li{color:var(--body2)}
+.night .copy p,
+.night .copy li,
+.night .intro-copy p,
+.night .intro-copy li{color:var(--on-dark)}
+
+.note{
+  font-size:14px;color:var(--muted);
+  border-left:3px solid var(--coral);
+  padding:8px 0 8px 14px;
+  margin:16px 0 0;
+}
+.night .note{color:var(--on-dark)}
+
+/* Phone frames: slightly larger than the marketing .device (240px) so pair layouts read well. */
+main .device{
+  margin:0 auto;
+  width:min(100%, 320px);
+  padding:10px;
+  background:#0B0E10;
+  border-radius:42px;
+  box-shadow:0 40px 90px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.1);
+}
+main .device img{border-radius:33px;width:100%;height:auto;display:block}
+
+/* Wide crops, plates and composites are not phone bezels. */
+main .device.wide,
+main .frame{
+  width:100%;max-width:720px;margin:0 auto;
+  padding:0;background:transparent;border-radius:0;box-shadow:none;
+}
+main .frame img,
+main .plate img{
+  width:100%;border-radius:18px;
+  box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.figure{margin:0}
+.cap{
+  font-size:13px;color:var(--muted);margin:12px auto 0;
+  text-align:center;max-width:36em;
+}
+.night .cap{color:var(--on-dark)}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:28px;
+  margin:12px 0 8px;
+}
+.gallery .device{width:min(100%, 300px)}
+.full-fig{margin:0 0 48px}
+.full-fig .frame{max-width:860px}
+
+.official-swatch{
+  display:inline-block;width:12px;height:12px;border-radius:3px;
+  background:var(--signal,#FFCC00);vertical-align:middle;margin-inline-end:6px;
+}
+
+@media (max-width:880px){
+  .pair, .pair.wide-fig, .pair.reverse{grid-template-columns:1fr;direction:ltr}
+  main .device{width:min(100%, 280px)}
+}
+@media (max-width:560px){
+  .contents ol{grid-template-columns:1fr}
+  main section.contents,
+  main section.chapter{padding:56px 0}
+}
+
+@page{size:A4;margin:16mm 14mm}
+@media print{
+  .skip, .site-header, .menu-btn, .lang, .lang-btn, .head-cta, .foot-signup, .btn-row{display:none !important}
+  body{orphans:4;widows:4;background:#fff}
+  p{orphans:4;widows:4}
+  .help-hero, .guide-page-hero, section.chapter.night, .foot{
+    -webkit-print-color-adjust:exact;print-color-adjust:exact;
+  }
+  .contents a{break-inside:avoid}
+  .contents ol{break-inside:auto}
+  main section.contents,
+  main section.chapter{padding:16px 0}
+  h2, .kicker, .rule, .intro-copy{break-after:avoid}
+  .pair, .pair.reverse, .pair.wide-fig{
+    display:block;
+    grid-template-columns:none;
+    break-inside:auto;
+  }
+  .pair .copy{margin-bottom:12px;break-after:avoid}
+  .pair .device, .pair .figure .device{margin-inline:auto}
+  main .device{width:220px;padding:7px;border-radius:32px;box-shadow:none;break-inside:avoid}
+  main .device img{border-radius:26px}
+  .gallery{grid-template-columns:1fr 1fr 1fr;gap:10px;break-inside:avoid}
+  .gallery .device{width:100%;max-width:175px}
+  .figure, .full-fig{break-inside:avoid;margin-bottom:16px}
+  .frame img, .full-fig img, .plate img{
+    max-height:160mm;
+    width:auto !important;
+    max-width:100%;
+    height:auto !important;
+    object-fit:contain;
+    object-position:top center;
+    margin-inline:auto;
+  }
+  .foot{break-inside:avoid;padding:28px 0 16px}
+  a{text-decoration:none}
+  .contents a{box-shadow:none}
+  .guide-page-hero{padding:40px 0 28px}
+  .chapter .kicker, .chapter h2, .chapter .rule{break-inside:avoid}
+}

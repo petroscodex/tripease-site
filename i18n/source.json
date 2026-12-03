@@ -6,6 +6,7 @@
   ],
   "Skip to content": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -41,6 +42,7 @@
   ],
   "How it works": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -75,6 +77,7 @@
   ],
   "Arrival guides": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -110,6 +113,7 @@
   ],
   "Land &amp; Sea": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -143,6 +147,42 @@
   ],
   "Pricing": [
    "index.html",
+   "guide/index.html",
+   "arrival-forms.html",
+   "arrival/index.html",
+   "arrival-all-indonesia-arrival-card.html",
+   "arrival-australia-eta.html",
+   "arrival-canada-eta.html",
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html",
+   "arrival-korea-k-eta.html",
+   "arrival-malaysia-mdac.html",
+   "arrival-nzeta.html",
+   "arrival-philippines-etravel.html",
+   "arrival-singapore-sg-arrival-card.html",
+   "arrival-thailand-tdac.html",
+   "arrival-uk-eta.html",
+   "arrival-us-esta.html",
+   "arrival-visit-japan-web.html",
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html",
+   "land/index.html",
+   "creators/index.html"
+  ],
+  "Guide": [
+   "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -177,6 +217,7 @@
   ],
   "Help": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -211,6 +252,7 @@
   ],
   "Get the app": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -246,6 +288,7 @@
   ],
   "One journey. Endless stories.": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -435,7 +478,8 @@
    "index.html"
   ],
   "Stamp map": [
-   "index.html"
+   "index.html",
+   "guide/index.html"
   ],
   "Every trip you finish adds a stamp, for each passport: a lifelong record of where you've been.": [
    "index.html"
@@ -510,7 +554,8 @@
    "index.html"
   ],
   "Tripveller Pro": [
-   "index.html"
+   "index.html",
+   "guide/index.html"
   ],
   "US$29.99 <span>per year</span>": [
    "index.html"
@@ -681,6 +726,7 @@
   ],
   "Email address": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -737,6 +783,7 @@
   ],
   "“We are detail-oriented solvers of problems; we provide apps that work well and provide tangible benefits.” <span>Petros Codex</span>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -772,6 +819,7 @@
   ],
   "<a>How it works</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -807,6 +855,7 @@
   ],
   "<a>Pricing</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -842,6 +891,7 @@
   ],
   "<a>Land &amp; Sea</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -876,6 +926,7 @@
   ],
   "<a>Official arrival forms</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -911,6 +962,7 @@
   ],
   "<a>Plug types</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -945,6 +997,7 @@
   ],
   "<a>Tipping guide</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -979,6 +1032,7 @@
   ],
   "<a>Local apps</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1013,6 +1067,7 @@
   ],
   "<a>Press kit</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1048,6 +1103,7 @@
   ],
   "<a>Japan arrival guide</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1083,6 +1139,7 @@
   ],
   "<a>Thailand arrival guide</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1118,6 +1175,7 @@
   ],
   "<a>South Korea arrival guide</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1153,6 +1211,7 @@
   ],
   "<a>All arrival guides</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1188,6 +1247,43 @@
   ],
   "<a>Help centre</a>": [
    "index.html",
+   "guide/index.html",
+   "arrival-forms.html",
+   "arrival/index.html",
+   "arrival-all-indonesia-arrival-card.html",
+   "arrival-australia-eta.html",
+   "arrival-canada-eta.html",
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html",
+   "arrival-korea-k-eta.html",
+   "arrival-malaysia-mdac.html",
+   "arrival-nzeta.html",
+   "arrival-philippines-etravel.html",
+   "arrival-singapore-sg-arrival-card.html",
+   "arrival-thailand-tdac.html",
+   "arrival-uk-eta.html",
+   "arrival-us-esta.html",
+   "arrival-visit-japan-web.html",
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html",
+   "land/index.html",
+   "help.html",
+   "creators/index.html"
+  ],
+  "<a>App guide</a>": [
+   "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1223,6 +1319,7 @@
   ],
   "<a>What's new</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1258,6 +1355,7 @@
   ],
   "<a>Privacy policy</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1293,6 +1391,7 @@
   ],
   "<a>Terms of use</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1328,6 +1427,7 @@
   ],
   "Be first to land": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1363,6 +1463,7 @@
   ],
   "Opening soon": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1398,6 +1499,7 @@
   ],
   "Be first to land: one email on launch day, nothing else. Sign-up opens soon.": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1436,6 +1538,7 @@
   ],
   "General information, not legal advice. Rules can change at short notice: confirm with the official authority or your airline before you travel. Tripveller isn't affiliated with any government, never fills in or submits forms for you, and keeps your data on your phone.": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1471,6 +1574,7 @@
   ],
   "Partner picks are labelled. Tripveller may earn a commission when you book through them, at no extra cost to you. Official visa and arrival-form links are never partner links.": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1506,6 +1610,7 @@
   ],
   "Entry data: <a>TravelRequirements.info Entry Requirements Dataset</a> (CC BY 4.0). Advisories: Government of Canada. Plug types and emergency numbers: Wikidata (CC0), with plugs checked against IEC World Plugs where noted. Tipping and land-border notes come from the official sources linked beside each note. Pictograms: AIGA/DOT symbols (public domain). Set in Atkinson Hyperlegible Next and Mono by the Braille Institute (<a>SIL Open Font License</a>).": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1540,6 +1645,7 @@
   ],
   "© 2026 Petros Codex · Made with care for travellers worldwide · <a>Sitemap</a>": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1593,6 +1699,7 @@
   ],
   "Primary": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1628,6 +1735,7 @@
   ],
   "Menu": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1696,6 +1804,7 @@
   ],
   "Tripveller on TikTok (@tripveller)": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1731,6 +1840,7 @@
   ],
   "Tripveller on Instagram (@tripveller)": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1766,6 +1876,7 @@
   ],
   "Tripveller on YouTube (@tripvellerapp)": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1801,6 +1912,7 @@
   ],
   "Tripveller on X (@Tripveller)": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1836,6 +1948,7 @@
   ],
   "Product": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1871,6 +1984,7 @@
   ],
   "Help and legal": [
    "index.html",
+   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -1955,6 +2069,627 @@
   "Land & Sea helps you cross borders by road, rail or ferry. It lists over 1,000 crossings in over 130 countries and territories with official opening hours where they are published, cautions where hours can change, and links to the official entry, customs and crossing pages. It is free, part of the main app.": [
    "index.html"
   ],
+  "A guide to Tripveller | How the app is laid out": [
+   "guide/index.html"
+  ],
+  "Home": [
+   "guide/index.html",
+   "arrival/index.html",
+   "arrival-all-indonesia-arrival-card.html",
+   "arrival-australia-eta.html",
+   "arrival-canada-eta.html",
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html",
+   "arrival-korea-k-eta.html",
+   "arrival-malaysia-mdac.html",
+   "arrival-nzeta.html",
+   "arrival-philippines-etravel.html",
+   "arrival-singapore-sg-arrival-card.html",
+   "arrival-thailand-tdac.html",
+   "arrival-uk-eta.html",
+   "arrival-us-esta.html",
+   "arrival-visit-japan-web.html",
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html",
+   "land/index.html"
+  ],
+  "App guide": [
+   "guide/index.html"
+  ],
+  "A guide to Tripveller": [
+   "guide/index.html"
+  ],
+  "How the app works, in one place.": [
+   "guide/index.html"
+  ],
+  "This is a product runthrough of the main parts of Tripveller. If you want to understand how a trip is built, where official links sit, and what the stamp map, globe, Qibla, profile and Pro screens are for, you can learn it here.": [
+   "guide/index.html"
+  ],
+  "This guide describes how the app is laid out. It is not a copy of the in-app tips. For subscriptions, restore purchases and legal questions, see the <a>Help centre</a>.": [
+   "guide/index.html"
+  ],
+  "On this page": [
+   "guide/index.html"
+  ],
+  "Contents": [
+   "guide/index.html"
+  ],
+  "<a><span>01</span><strong>Home and how you start</strong><span>Air or Land &amp; Sea, then the home tiles.</span></a>": [
+   "guide/index.html"
+  ],
+  "<a><span>02</span><strong>Building a trip</strong><span>Plan a trip, stretches, stops, transit, and edit or delete.</span></a>": [
+   "guide/index.html"
+  ],
+  "<a><span>03</span><strong>Booking paths</strong><span>Official and partner links. Tripveller does not take payment.</span></a>": [
+   "guide/index.html"
+  ],
+  "<a><span>04</span><strong>Stamp map</strong><span>The desk, adding a country, importing stamps, badges and the collection.</span></a>": [
+   "guide/index.html"
+  ],
+  "<a><span>05</span><strong>Globe</strong><span>Evening-warm sky with gold scale banners at the top and bottom.</span></a>": [
+   "guide/index.html"
+  ],
+  "<a><span>06</span><strong>Qibla and compass</strong><span>Evening warm toward Mecca; a map background when you point elsewhere.</span></a>": [
+   "guide/index.html"
+  ],
+  "<a><span>07</span><strong>Travel profile</strong><span>Travellers, passports, wallet, form helper and moving to a new phone.</span></a>": [
+   "guide/index.html"
+  ],
+  "<a><span>08</span><strong>Travel updates</strong><span>Advisories, holidays and country facts, always with a source.</span></a>": [
+   "guide/index.html"
+  ],
+  "<a><span>09</span><strong>Local services</strong><span>Rides, transit, SIM, stays, tours, the airport, and emergency and plug cards.</span></a>": [
+   "guide/index.html"
+  ],
+  "<a><span>10</span><strong>Tripveller Pro</strong><span>What Pro adds, at a high level. See Pricing and Help for plans.</span></a>": [
+   "guide/index.html"
+  ],
+  "01 · Home": [
+   "guide/index.html"
+  ],
+  "Home and how you start": [
+   "guide/index.html"
+  ],
+  "Tripveller opens with a simple choice: <strong>Air</strong> or <strong>Land &amp; Sea</strong>. Tap to begin. You do not need an account. Your passport, trips and documents stay on your phone.": [
+   "guide/index.html"
+  ],
+  "Air or Land &amp; Sea": [
+   "guide/index.html"
+  ],
+  "The start screen is the first thing you see. Choose how you are travelling. You can switch later with the Air and Land &amp; Sea tabs at the bottom of home.": [
+   "guide/index.html"
+  ],
+  "Both sides use your passport for entry rules. Both can hold a trip checklist, arrival forms, local apps, the wallet and the stamp map.": [
+   "guide/index.html"
+  ],
+  "Start screen from an Android walk still.": [
+   "guide/index.html"
+  ],
+  "Air home": [
+   "guide/index.html"
+  ],
+  "On Air, home asks “What do you need?” The tiles are the main doors into the app:": [
+   "guide/index.html"
+  ],
+  "<strong>Passport &amp; profile</strong> — add your passport to see entry rules.": [
+   "guide/index.html"
+  ],
+  "<strong>Plan a trip</strong> — visas, forms and a checklist for your dates.": [
+   "guide/index.html"
+  ],
+  "<strong>Top destinations</strong> — places and what you need to enter.": [
+   "guide/index.html"
+  ],
+  "<strong>Airports</strong> — terminal maps, arrival tips and ways into town.": [
+   "guide/index.html"
+  ],
+  "<strong>I’ve arrived</strong> — forms and emergency help after you land.": [
+   "guide/index.html"
+  ],
+  "<strong>Arrival apps</strong> — local apps for rides and similar needs.": [
+   "guide/index.html"
+  ],
+  "If you already have a trip under way, a trip card and a “Just landed” banner can sit above those tiles.": [
+   "guide/index.html"
+  ],
+  "Air home from a December 2026 Android still.": [
+   "guide/index.html"
+  ],
+  "Land &amp; Sea home": [
+   "guide/index.html"
+  ],
+  "Switch to Land &amp; Sea and the question becomes “Crossing a border?” The tiles change to match a road, rail or ferry crossing:": [
+   "guide/index.html"
+  ],
+  "<strong>Find a crossing</strong> — road, ferry or train, by country.": [
+   "guide/index.html"
+  ],
+  "<strong>Entry rules</strong> — official rules and links for your passport.": [
+   "guide/index.html"
+  ],
+  "<strong>Border checklist</strong> — documents and steps.": [
+   "guide/index.html"
+  ],
+  "<strong>Hours &amp; closures</strong> — published official status and hours.": [
+   "guide/index.html"
+  ],
+  "Land &amp; Sea is part of the main app and stays free. It lists crossings with official opening hours where they are published, cautions where hours can change, and a link to the official source for each one. It does not tell you that a crossing is open right now: check the official link before you travel.": [
+   "guide/index.html"
+  ],
+  "Land &amp; Sea home from an Android still.": [
+   "guide/index.html"
+  ],
+  "Find a crossing": [
+   "guide/index.html"
+  ],
+  "Find a crossing lets you search a country and browse busy routes. Each row is a named crossing, with the two sides and the mode (road, rail or ferry).": [
+   "guide/index.html"
+  ],
+  "Figures on a still can move as the bundled data is refreshed. The live site describes coverage as over 1,000 crossings in over 130 countries and territories. Always confirm hours and rules with the official source.": [
+   "guide/index.html"
+  ],
+  "Find a crossing from a December 2026 Android still. Counts on the still are what the app showed that day, not a promise of a fixed total.": [
+   "guide/index.html"
+  ],
+  "02 · Your trip": [
+   "guide/index.html"
+  ],
+  "Building a trip": [
+   "guide/index.html"
+  ],
+  "<strong>Plan a trip</strong> opens Your trips. A trip page keeps the before-you-land checklist, official steps, and the details you can copy into forms.": [
+   "guide/index.html"
+  ],
+  "Your trips": [
+   "guide/index.html"
+  ],
+  "Each saved trip appears as a card with its dates, how ready the checklist is, and any visa note the app already has for that passport and destination.": [
+   "guide/index.html"
+  ],
+  "On the free app, typing a trip by hand stays free, and one trip is allowed in any rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. A trip can include several stretches and still counts as one free slot. Pro lifts the trip limit; current plan details are on tripveller.com, not in this guide.": [
+   "guide/index.html"
+  ],
+  "Plan a trip from an Android still.": [
+   "guide/index.html"
+  ],
+  "The trip page": [
+   "guide/index.html"
+  ],
+  "Open a trip and you get the official steps for that arrival: visa, passport control, the entry checklist, crossings and airport details, plus “I’ve landed” when you need the arrival tools.": [
+   "guide/index.html"
+  ],
+  "Required forms already remind you for free. Further down, Trip details is the place to copy saved facts into official forms. Tripveller never fills in or submits a form for you.": [
+   "guide/index.html"
+  ],
+  "Trip page from an Android still, Japan as the destination.": [
+   "guide/index.html"
+  ],
+  "Checklist, reminders and details": [
+   "guide/index.html"
+  ],
+  "Scroll further and the same trip keeps reminders, an “I’ve landed” shortcut, and Trip details you can copy into official forms. You can edit the trip from here.": [
+   "guide/index.html"
+  ],
+  "Pro can add reminders for optional forms, plus the advisory and terminal map where those extras apply. The free app still reminds you about required forms.": [
+   "guide/index.html"
+  ],
+  "Lower trip page from the same walk.": [
+   "guide/index.html"
+  ],
+  "Stops, transit, and where you entered or left": [
+   "guide/index.html"
+  ],
+  "Each stretch of the journey is a card. You can mark it as a <strong>Stop</strong> or as <strong>Transit</strong>, and you can mark <strong>Entered here</strong> or <strong>Left from here</strong>. Those marks are how the route is described, not automatic arrival detection.": [
+   "guide/index.html"
+  ],
+  "A committed stretch can be edited or deleted. Edit reopens the same setup (origin, destination, date, and mode). Delete removes that stretch only, not the whole trip. If it was the only stretch, you can enter a new first leg. You can also add a stretch before the ones you already have.": [
+   "guide/index.html"
+  ],
+  "The still shows a saved car stretch and its marks. Edit and Delete sit on a committed stretch in the app; those two actions are not visible in this crop.": [
+   "guide/index.html"
+  ],
+  "Marks on a committed stretch, cropped from a walk still.": [
+   "guide/index.html"
+  ],
+  "Adding the next stretch": [
+   "guide/index.html"
+  ],
+  "Under the route you can add a next flight, add a train, ferry or drive, or add a stretch before the ones already saved. A land or car stretch does not lead with flight-booking links; those belong on a trip that includes a flight, or on an empty route that still needs a first stretch.": [
+   "guide/index.html"
+  ],
+  "The three add-a-stretch actions, as they appear in the app.": [
+   "guide/index.html"
+  ],
+  "03 · Official and partner links": [
+   "guide/index.html"
+  ],
+  "Booking paths": [
+   "guide/index.html"
+  ],
+  "Tripveller does not book a flight or a stay for you, and it does not take payment. When a trip includes a flight, the booking path lists partner sites and points you to official airline sites for your origin and destination.": [
+   "guide/index.html"
+  ],
+  "Partner links and official sites": [
+   "guide/index.html"
+  ],
+  "The still below shows the partner chips as they appeared on a current walk: Skyscanner, Google Flights, Trip.com, Kiwi and Aviasales. Under them the app says: “No single app lists every flight, which is why official airline sites for your origin and destination are listed here.”": [
+   "guide/index.html"
+  ],
+  "A yellow button in the app means an official link. Tripveller does not invent fares or official airline names; it only shows what the current screens already list.": [
+   "guide/index.html"
+  ],
+  "A Major airlines block can appear on this path. This guide does not show a chosen look for that card.": [
+   "guide/index.html"
+  ],
+  "Booking links cropped from a walk still. Partner names are those already on the still.": [
+   "guide/index.html"
+  ],
+  "04 · Collection": [
+   "guide/index.html"
+  ],
+  "The stamp map is a lifelong record of countries you have been to, kept on this phone, for each passport. Every trip you finish can add a stamp. You can also add countries you have been to before, or import stamps you already saved.": [
+   "guide/index.html"
+  ],
+  "The desk and the map": [
+   "guide/index.html"
+  ],
+  "The stamp map sits on an evening-warm desk, with a lamp and a globe in the setting. The flat map itself is your collection. A <strong>Globe</strong> button opens the interactive globe.": [
+   "guide/index.html"
+  ],
+  "Just under Globe you will find <strong>+ Add a country</strong> and <strong>Import stamps</strong>. Those two actions are the way in, including when you have no stamps yet. Finished trips appear in the collection on the same screen.": [
+   "guide/index.html"
+  ],
+  "Add a country and Import stamps stay easy to read on the wood, with Along this journey placed below them. This guide uses the evening-warm map frame rather than a desk still of those actions.": [
+   "guide/index.html"
+  ],
+  "The evening-warm Stamp map frame.": [
+   "guide/index.html"
+  ],
+  "Along this journey, and the collection": [
+   "guide/index.html"
+  ],
+  "<strong>Along this journey</strong> shows badges you pick up on the route you have planned: things such as the Equator, the Tropic of Capricorn, or distance marks. The app describes these as a straight-line estimate between published points, not exact tracking, and not a road or sailing distance.": [
+   "guide/index.html"
+  ],
+  "You can turn the journey path and notable places on or off. The collection holds the badges and countries you have gathered over time. A trip card can show a few of the badges from that journey, with a count for any others.": [
+   "guide/index.html"
+  ],
+  "Journey badges and collection. This is card art, not a live walk still.": [
+   "guide/index.html"
+  ],
+  "05 · Globe": [
+   "guide/index.html"
+  ],
+  "The globe": [
+   "guide/index.html"
+  ],
+  "From the stamp map, Globe opens a three-dimensional earth on the same evening-warm sky. Drag to spin, pinch to zoom, and close it when you are done.": [
+   "guide/index.html"
+  ],
+  "The intended frame is a gold scale banner at the top, marked <strong>N</strong>, and a matching banner at the bottom, marked <strong>S</strong>. Small <strong>W</strong> and <strong>E</strong> marks sit at the sides. This replaces a circular ring around the sphere.": [
+   "guide/index.html"
+  ],
+  "Gold scale banners": [
+   "guide/index.html"
+  ],
+  "The banners keep some of the gold tick and scale character of the older instrument ring, but only as a strip above and a strip below the sphere. The globe sits in the open space between them, on the evening-warm starfield.": [
+   "guide/index.html"
+  ],
+  "The intended Globe look: evening-warm sky and gold scale banners at the top and bottom.": [
+   "guide/index.html"
+  ],
+  "Stamps on the globe": [
+   "guide/index.html"
+  ],
+  "When you have stamps, they can appear on the globe, with a simple visit key underneath. The earth is the same instrument; only the collection on it has changed.": [
+   "guide/index.html"
+  ],
+  "The close control and the “Drag to spin, pinch to zoom” hint stay in this frame. Nothing here is automatic arrival detection: stamps still come from finished trips, from countries you add, or from a file you import.": [
+   "guide/index.html"
+  ],
+  "The same banner look, with stamps on the globe.": [
+   "guide/index.html"
+  ],
+  "06 · Compass": [
+   "guide/index.html"
+  ],
+  "Qibla and compass": [
+   "guide/index.html"
+  ],
+  "Qibla direction lives in Settings and is free. It shows which way Mecca is from where you are, or from a city, airport or country you choose. It works without internet. It is a direction guide only: Tripveller gives no prayer times and no religious advice.": [
+   "guide/index.html"
+  ],
+  "Start of Qibla direction, evening-warm interior.": [
+   "guide/index.html"
+  ],
+  "Evening warm when the compass is used toward Mecca.": [
+   "guide/index.html"
+  ],
+  "A geographical cartography background when you are pointing somewhere else.": [
+   "guide/index.html"
+  ],
+  "If you tap Find qibla, Tripveller asks your phone for your approximate location, once. That location is used on the phone only to work out the direction. It is never saved or sent anywhere. You can also choose a place, with no location permission needed.": [
+   "guide/index.html"
+  ],
+  "The screen is clear that this is a guide, not a precision instrument. Metal, magnets, electronics, thick cases, or a phone that needs calibrating can make the compass less accurate. If the phone reports a magnetic heading, Tripveller applies the World Magnetic Model 2025 so the bearing is from true north; if it already reports a true heading, that value is used as-is.": [
+   "guide/index.html"
+  ],
+  "07 · On your phone": [
+   "guide/index.html"
+  ],
+  "Travel profile": [
+   "guide/index.html"
+  ],
+  "Your travel profile is where travellers and passports live. Add the details printed in your passport, or scan the two lines at the bottom of the photo page, so you can copy them into official forms. The scan is read on the device. There is no server copy of your passport.": [
+   "guide/index.html"
+  ],
+  "Travellers and passports": [
+   "guide/index.html"
+  ],
+  "The free app keeps 1 traveller with 1 saved passport. Pro can add another passport (for dual nationals and family members you travel with) and add another traveller, and it can show the best passport for each country when you have more than one.": [
+   "guide/index.html"
+  ],
+  "The same profile has a door into the stamp map: countries you have visited, from your past trips, which you can share as an image.": [
+   "guide/index.html"
+  ],
+  "Travel profile from a walk still.": [
+   "guide/index.html"
+  ],
+  "Wallet, forms and sharing": [
+   "guide/index.html"
+  ],
+  "<strong>Schengen days</strong> (Pro) is a 90/180-day counter: days used, and whether your next trip fits.": [
+   "guide/index.html"
+  ],
+  "The <strong>travel wallet</strong> (Pro) holds a passport, flights, hotel and other documents offline. Wallet documents are encrypted on your phone, left out of backups and phone transfers, and never uploaded. Keep your originals safe.": [
+   "guide/index.html"
+  ],
+  "The <strong>form helper</strong> (Pro) is copy only. Open an arrival form from a trip’s checklist and Tripveller lists your saved details under that form’s own labels, ready to copy. You submit on the official site. Tripveller never fills in or sends a form. Some forms or sites do not allow a helper.": [
+   "guide/index.html"
+  ],
+  "<strong>Share Tripveller</strong> opens your phone’s share sheet. Tripveller does not read your contacts or send anything itself.": [
+   "guide/index.html"
+  ],
+  "Settings also includes Move to a new phone: export a file of your trips and stamps on the old phone and import it on the new one. Tripveller does not upload that file. The wallet and passport scans stay out of the file, so you will need to scan your passport again.": [
+   "guide/index.html"
+  ],
+  "Lower travel profile from the same walk.": [
+   "guide/index.html"
+  ],
+  "08 · Advisories and facts": [
+   "guide/index.html"
+  ],
+  "Travel updates": [
+   "guide/index.html"
+  ],
+  "Travel updates gathers holidays, alerts and travel news. Tap a card to read the source. Tripveller is independent and is not an official app of any government. Always confirm with the official source.": [
+   "guide/index.html"
+  ],
+  "Alerts with a source": [
+   "guide/index.html"
+  ],
+  "Each card shows the title, which source it came from, and a short note about what changed. The still here uses Government of Canada advisories, with a link to travel.gc.ca, as they appeared in the walk.": [
+   "guide/index.html"
+  ],
+  "A link check is not a legal review of a country’s entry rules. A last-checked date is shown when one has been recorded.": [
+   "guide/index.html"
+  ],
+  "Travel updates from a walk still.": [
+   "guide/index.html"
+  ],
+  "Country facts": [
+   "guide/index.html"
+  ],
+  "A country page can also show everyday facts alongside an advisory: currency, calling code, languages and capital, with a source line under the advisory.": [
+   "guide/index.html"
+  ],
+  "The card art here uses the Philippines as the example (peso, +63, English and Filipino, Manila). The advisory wording and the travel.gc.ca source are transcribed from that card, not rewritten.": [
+   "guide/index.html"
+  ],
+  "Country facts card art, with the source line and independence note as they appear on the card.": [
+   "guide/index.html"
+  ],
+  "09 · After you land": [
+   "guide/index.html"
+  ],
+  "Local services": [
+   "guide/index.html"
+  ],
+  "After you land, Tripveller can point you to local services: rides, transit and SIM or eSIM apps, and, where they are offered, accommodation and tours. Partner rows are labelled Partner. Official visa and arrival links are never partner links.": [
+   "guide/index.html"
+  ],
+  "Stays, tours and everyday apps": [
+   "guide/index.html"
+  ],
+  "The still shows Accommodation and Tours with partner names as they appear there: Agoda / Booking.com Manila, and Klook Philippines. The card also states that Tripveller may earn a small commission at no extra cost to you.": [
+   "guide/index.html"
+  ],
+  "On the free app, local arrival apps show 5 per country. Pro shows them all. Ride, transit and SIM rows already exist in the app; this still focuses on the accommodation and tours art.": [
+   "guide/index.html"
+  ],
+  "Local services, including Accommodation and Tours. Partner names are labelled as they appear in the app.": [
+   "guide/index.html"
+  ],
+  "Airport details": [
+   "guide/index.html"
+  ],
+  "Airport pages carry official terminal maps where Tripveller has them, with a yellow official-link button that opens the airport’s own site. You can also view the airport on Google Maps. Local services for that city sit on the same page.": [
+   "guide/index.html"
+  ],
+  "The still is Narita International Airport (NRT), Japan, including a ride-hailing row and a public-transport row as they appeared in the walk.": [
+   "guide/index.html"
+  ],
+  "Airport details from an Android still. The yellow button is an official link.": [
+   "guide/index.html"
+  ],
+  "Emergency card and plugs": [
+   "guide/index.html"
+  ],
+  "A free emergency card and a driver card are part of the main app: local emergency numbers, and your stay’s address shown large for a driver. Each destination can also show the plug types and voltage used there, with a picture of every type.": [
+   "guide/index.html"
+  ],
+  "The plates here are typography-free still-lifes for those cards, not the live typography of the app chrome.": [
+   "guide/index.html"
+  ],
+  "Emergency card still-life. The typography of the live app chrome is not shown.": [
+   "guide/index.html"
+  ],
+  "Plugs card still-life. The typography of the live app chrome is not shown.": [
+   "guide/index.html"
+  ],
+  "10 · Pro": [
+   "guide/index.html"
+  ],
+  "Entry rules and official links stay free for everyone. Land &amp; Sea, travel advisories, Qibla direction, the stamp map, the emergency card and the driver card stay in the free app too.": [
+   "guide/index.html"
+  ],
+  "Pro is for people who travel often, or who travel with others. It adds more room: unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import, importing a trip from a booking confirmation (this may only work for some bookings), a customisable checklist, the copy-only form helper, an offline travel wallet, reminders for optional forms, the Schengen 90/180-day counter, every local service for a country, landing weather, and a Home Screen widget and Lock Screen countdown.": [
+   "guide/index.html"
+  ],
+  "This guide does not list prices, plan names beyond Tripveller Pro, trial terms, or offers. Current plan details, including the price your store shows, are on the <a>Pricing</a> section of tripveller.com and in the <a>Help centre</a>.": [
+   "guide/index.html"
+  ],
+  "If Pro ends, you keep the free app. Anything you made with Pro stays visible but read-only until you subscribe again, and nothing is deleted. Restore purchases is in Settings if Pro is not showing on a new or reset phone.": [
+   "guide/index.html"
+  ],
+  "Stamp map card from the Pro section. Entry rules and official links stay free for everyone.": [
+   "guide/index.html"
+  ],
+  "Phone frames on this page are real Android screens from the app. Some still-lifes and card art are illustrations created with AI (Created with Grok Imagine for Petros Codex).": [
+   "guide/index.html"
+  ],
+  "› Guide": [
+   "guide/index.html"
+  ],
+  "A guide to the Tripveller app: how you start, how a trip is built, booking links, the stamp map, Globe, Qibla, your travel profile, local services and Pro.": [
+   "guide/index.html"
+  ],
+  "Tripveller logo: a globe with a plane, ship and car on a coral route, on a coral background": [
+   "guide/index.html",
+   "help.html",
+   "creators/index.html"
+  ],
+  "Breadcrumb": [
+   "guide/index.html",
+   "arrival/index.html",
+   "arrival-all-indonesia-arrival-card.html",
+   "arrival-australia-eta.html",
+   "arrival-canada-eta.html",
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html",
+   "arrival-korea-k-eta.html",
+   "arrival-malaysia-mdac.html",
+   "arrival-nzeta.html",
+   "arrival-philippines-etravel.html",
+   "arrival-singapore-sg-arrival-card.html",
+   "arrival-thailand-tdac.html",
+   "arrival-uk-eta.html",
+   "arrival-us-esta.html",
+   "arrival-visit-japan-web.html",
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html",
+   "land/index.html"
+  ],
+  "Tripveller start screen: Air or Land & Sea, with Tap to begin.": [
+   "guide/index.html"
+  ],
+  "Air home with a Japan trip card, Just landed banner, and Passport and Plan a trip tiles.": [
+   "guide/index.html"
+  ],
+  "Land & Sea home with Find a crossing, Entry rules, Border checklist, and Hours and closures tiles.": [
+   "guide/index.html"
+  ],
+  "Find a crossing: search a country, and a list of busy land and rail crossings.": [
+   "guide/index.html"
+  ],
+  "Plan a trip: a Japan trip card and a note that the free trip slot is in use.": [
+   "guide/index.html"
+  ],
+  "A Japan trip page with Just landed, visa, passport control, entry checklist, crossings and airport details.": [
+   "guide/index.html"
+  ],
+  "Lower part of a trip page: reminders, I’ve landed, and Trip details to copy into official forms.": [
+   "guide/index.html"
+  ],
+  "A car stretch from Singapore to Thailand, with Stop, Transit, Entered here and Left from here.": [
+   "guide/index.html"
+  ],
+  "Actions: Add a next flight; Add a train, ferry or drive; Add a stretch before.": [
+   "guide/index.html"
+  ],
+  "Partner booking chips: Skyscanner, Google Flights, Trip.com, Kiwi and Aviasales, with a note about official airline sites.": [
+   "guide/index.html"
+  ],
+  "Evening-warm desk with a lamp, a globe and a typography-free world map.": [
+   "guide/index.html"
+  ],
+  "A trip card with journey badges, and a journey collection row with visit counts.": [
+   "guide/index.html"
+  ],
+  "Globe on an evening-warm sky, with gold scale banners marked N at the top and S at the bottom, and a hint to drag to spin and pinch to zoom.": [
+   "guide/index.html"
+  ],
+  "The same Globe banners, with stamps on the sphere and a visits key at the bottom.": [
+   "guide/index.html"
+  ],
+  "Qibla start screen: Find qibla, or choose a city, airport or country, on an evening-warm interior.": [
+   "guide/index.html"
+  ],
+  "Qibla compass on an evening-warm background, with a bearing toward Mecca.": [
+   "guide/index.html"
+  ],
+  "The same Qibla compass on a geographical cartography background.": [
+   "guide/index.html"
+  ],
+  "Travel profile: a United Kingdom passport, with actions to add details or scan, and Pro rows for another passport or traveller.": [
+   "guide/index.html"
+  ],
+  "Profile rows for Schengen days, the travel wallet, the copy-only form helper, and Share Tripveller.": [
+   "guide/index.html"
+  ],
+  "Travel updates: Canada advisories for Singapore, the United States and Kenya, each with a source link.": [
+   "guide/index.html"
+  ],
+  "Country facts composite: currency, calling code, languages, capital and a Canada travel advisory for the Philippines.": [
+   "guide/index.html"
+  ],
+  "Local services: Accommodation and Tours rows, each labelled Partner.": [
+   "guide/index.html"
+  ],
+  "NRT Airport page with an official Open terminal map button and local ride and transit rows.": [
+   "guide/index.html"
+  ],
+  "Still-life plate for the emergency card.": [
+   "guide/index.html"
+  ],
+  "Still-life plate for plug types.": [
+   "guide/index.html"
+  ],
+  "A Pro screen card: Your stamp map on the evening-warm desk, with a line that entry rules and official links stay free for everyone.": [
+   "guide/index.html"
+  ],
   "Official arrival forms by country: TDAC, Visit Japan Web, K-ETA, ESTA | Tripveller": [
    "arrival-forms.html"
   ],
@@ -2018,37 +2753,6 @@
   "Arrival guides by country: entry forms, airport to city, eSIM &amp; money | Tripveller": [
    "arrival/index.html"
   ],
-  "Home": [
-   "arrival/index.html",
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-australia-eta.html",
-   "arrival-canada-eta.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-korea-k-eta.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-nzeta.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html",
-   "arrival-uk-eta.html",
-   "arrival-us-esta.html",
-   "arrival-visit-japan-web.html",
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html",
-   "land/index.html"
-  ],
   "Wherever you land, arrive prepared.": [
    "arrival/index.html"
   ],
@@ -2102,37 +2806,6 @@
   ],
   "Arrival guides by country: entry forms, airport to city, eSIM & money | Tripveller": [
    "arrival/index.html"
-  ],
-  "Breadcrumb": [
-   "arrival/index.html",
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-australia-eta.html",
-   "arrival-canada-eta.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-korea-k-eta.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-nzeta.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html",
-   "arrival-uk-eta.html",
-   "arrival-us-esta.html",
-   "arrival-visit-japan-web.html",
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html",
-   "land/index.html"
   ],
   "Japan arrival guide": [
    "arrival/index.html",
@@ -4372,6 +5045,9 @@
   "<b>Delete my data</b><span>Remove every detail from this phone</span>": [
    "help.html"
   ],
+  "For a walkthrough of how the app is laid out — home, trips, the stamp map, Globe, Qibla, your travel profile and Pro — see the <a>App guide</a>.": [
+   "help.html"
+  ],
   "Browse by topic": [
    "help.html"
   ],
@@ -4596,10 +5272,6 @@
   ],
   "Tripveller Help — answers for travellers": [
    "help.html"
-  ],
-  "Tripveller logo: a globe with a plane, ship and car on a coral route, on a coral background": [
-   "help.html",
-   "creators/index.html"
   ],
   "Try \"restore purchase\" or \"TDAC\"": [
    "help.html"

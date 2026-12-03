@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Un guide de Tripveller | Comment l'appli est organisée</title>
+<meta content="Un guide de l'appli Tripveller : comment vous commencez, comment un voyage se construit, les liens de réservation, la carte des tampons, Globe, Qibla, votre profil de voyage, les services locaux et Pro." name="description"/>
+<link href="https://tripveller.com/fr/guide/" rel="canonical"/>
+  <link href="https://tripveller.com/guide/" hreflang="en" rel="alternate"/>
+  <link href="https://tripveller.com/zh-hans/guide/" hreflang="zh-Hans" rel="alternate"/>
+  <link href="https://tripveller.com/zh-hant/guide/" hreflang="zh-Hant" rel="alternate"/>
+  <link href="https://tripveller.com/ja/guide/" hreflang="ja" rel="alternate"/>
+  <link href="https://tripveller.com/ko/guide/" hreflang="ko" rel="alternate"/>
+  <link href="https://tripveller.com/th/guide/" hreflang="th" rel="alternate"/>
+  <link href="https://tripveller.com/de/guide/" hreflang="de" rel="alternate"/>
+  <link href="https://tripveller.com/fr/guide/" hreflang="fr" rel="alternate"/>
+  <link href="https://tripveller.com/es/guide/" hreflang="es" rel="alternate"/>
+  <link href="https://tripveller.com/ar/guide/" hreflang="ar" rel="alternate"/>
+  <link href="https://tripveller.com/pt-br/guide/" hreflang="pt-BR" rel="alternate"/>
+  <link href="https://tripveller.com/hi/guide/" hreflang="hi" rel="alternate"/>
+  <link href="https://tripveller.com/id/guide/" hreflang="id" rel="alternate"/>
+  <link href="https://tripveller.com/ru/guide/" hreflang="ru" rel="alternate"/>
+  <link href="https://tripveller.com/tr/guide/" hreflang="tr" rel="alternate"/>
+  <link href="https://tripveller.com/it/guide/" hreflang="it" rel="alternate"/>
+  <link href="https://tripveller.com/vi/guide/" hreflang="vi" rel="alternate"/>
+  <link href="https://tripveller.com/bn/guide/" hreflang="bn" rel="alternate"/>
+  <link href="https://tripveller.com/ur/guide/" hreflang="ur" rel="alternate"/>
+  <link href="https://tripveller.com/fil/guide/" hreflang="fil" rel="alternate"/>
+  <link href="https://tripveller.com/guide/" hreflang="x-default" rel="alternate"/>
+<meta content="website" property="og:type"/>
+<meta content="Tripveller" property="og:site_name"/>
+<meta content="Un guide de Tripveller | Comment l'appli est organisée" property="og:title"/>
+<meta content="Un guide de l'appli Tripveller : comment vous commencez, comment un voyage se construit, les liens de réservation, la carte des tampons, Globe, Qibla, votre profil de voyage, les services locaux et Pro." property="og:description"/>
+<meta content="https://tripveller.com/fr/guide/" property="og:url"/>
+<meta content="https://tripveller.com/assets/og-image-tripveller.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Logo Tripveller : un globe avec un avion, un bateau et une voiture sur un itinéraire corail, sur fond corail" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://tripveller.com/assets/og-image-tripveller.jpg" name="twitter:image"/>
+<meta content="#121619" name="theme-color"/>
+<link href="/favicon.ico?v=v14" rel="icon" sizes="48x48"/>
+<link href="/favicon.svg?v=v14" rel="icon" type="image/svg+xml"/>
+<link href="/favicon-32x32.png?v=v14" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16x16.png?v=v14" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png?v=v14" rel="apple-touch-icon"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link href="/home.css" rel="stylesheet"/>
+<link href="/guide/guide.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "A guide to Tripveller", "description": "Un guide de l'appli Tripveller : comment vous commencez, comment un voyage se construit, les liens de réservation, la carte des tampons, Globe, Qibla, votre profil de voyage, les services locaux et Pro.", "url": "https://tripveller.com/fr/guide/", "isPartOf": {"@type": "WebSite", "name": "Tripveller", "url": "https://tripveller.com/fr/"}, "publisher": {"@type": "Organization", "name": "Petros Codex", "url": "https://tripveller.com/fr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tripveller.com/fr/"}, {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://tripveller.com/fr/guide/"}]}</script>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async="" src="https://plausible.io/js/pa-yEmekLdA3Vcj9GWeRgyBh.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+<script data-website-id="6e3b5dc3-0353-4ecc-9f30-58a6b7cd4384" defer="" src="https://cloud.umami.is/script.js"></script>
+<meta content="fr" property="og:locale"/></head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/fr/"><img alt="" height="36" src="/icon-192.png?v=v14" width="36"/><span>Tripveller</span></a>
+<nav aria-label="Principal"><a href="/fr/#how">Comment ça marche</a><a href="/fr/arrival/">Guides d'arrivée</a><a href="/land/">Terre et mer</a><a href="/fr/#pricing">Tarifs</a><a aria-current="page" href="/fr/guide/">Guide</a><a href="/help.html">Aide</a></nav>
+<details class="lang"><summary aria-label="Language">Français</summary><ul><li><a href="/guide/" hreflang="en" lang="en">English</a></li><li><a href="/zh-hans/guide/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/guide/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/ja/guide/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/guide/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/th/guide/" hreflang="th" lang="th">ไทย</a></li><li><a href="/de/guide/" hreflang="de" lang="de">Deutsch</a></li><li><a aria-current="true" href="/fr/guide/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/guide/" hreflang="es" lang="es">Español</a></li><li><a href="/ar/guide/" hreflang="ar" lang="ar">العربية</a></li><li><a href="/pt-br/guide/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/hi/guide/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/id/guide/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/ru/guide/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/tr/guide/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/it/guide/" hreflang="it" lang="it">Italiano</a></li><li><a href="/vi/guide/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/bn/guide/" hreflang="bn" lang="bn">বাংলা</a></li><li><a href="/ur/guide/" hreflang="ur" lang="ur">اردو</a></li><li><a href="/fil/guide/" hreflang="fil" lang="fil">Filipino</a></li></ul></details><button aria-expanded="false" aria-label="Langue" class="lang-btn" hidden="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="20"><circle cx="12" cy="12" r="9.5"></circle><path d="M2.5 12h19M12 2.5c-2.7 2.6-4 5.8-4 9.5s1.3 6.9 4 9.5c2.7-2.6 4-5.8 4-9.5s-1.3-6.9-4-9.5z"></path></svg><span aria-hidden="true" class="lang-code">FR</span></button>
+<a class="btn btn-primary head-cta" href="/fr/#get">Obtenir l'appli</a>
+<button aria-expanded="false" aria-label="Menu" class="menu-btn" hidden="" type="button"><span aria-hidden="true"></span></button>
+</div>
+</header>
+<main id="main">
+<section aria-labelledby="h1" class="help-hero guide-page-hero"><div class="wrap">
+<nav aria-label="Fil d'Ariane" class="crumbs"><a href="/fr/">Accueil</a> › Guide</nav>
+<p class="kicker" style="color:var(--mint)">Guide de l'appli</p>
+<h1 id="h1">Un guide de Tripveller</h1>
+<p class="lead">Comment l'appli fonctionne, au même endroit.</p>
+<p>Voici un parcours des parties principales de Tripveller. Pour comprendre comment un voyage se construit, où se trouvent les liens officiels, et à quoi servent les écrans de la carte des tampons, du globe, de la Qibla, du profil et de Pro, c'est ici.</p>
+<p>Ce guide décrit l'organisation de l'appli. Ce n'est pas une copie des conseils dans l'appli. Pour les abonnements, restaurer les achats et les questions juridiques, voir le <a href="/help.html">Centre d'aide</a>.</p>
+<div class="btn-row"><a class="btn btn-primary" href="/fr/#get">Obtenir l'appli</a><a class="btn btn-ghost" href="#contents" style="color:#fff">Sur cette page</a></div>
+</div></section>
+<section aria-labelledby="contents-h" class="contents" id="contents">
+<div class="wrap">
+<p class="kicker">Sur cette page</p>
+<h2 id="contents-h">Sommaire</h2>
+<div aria-hidden="true" class="rule"></div>
+<ol>
+<li><a href="#start"><span class="num">01</span><strong>Accueil et comment vous commencez</strong><span>Avion ou Terre et mer, puis les tuiles de l'accueil.</span></a></li>
+<li><a href="#trips"><span class="num">02</span><strong>Construire un voyage</strong><span>Planifier un voyage, tronçons, arrêts, transit, modifier ou supprimer.</span></a></li>
+<li><a href="#booking"><span class="num">03</span><strong>Parcours de réservation</strong><span>Liens officiels et partenaires. Tripveller n'encaisse pas.</span></a></li>
+<li><a href="#stamp-map"><span class="num">04</span><strong>Carte des tampons</strong><span>Le bureau, ajouter un pays, importer des tampons, badges et la collection.</span></a></li>
+<li><a href="#globe"><span class="num">05</span><strong>Globe</strong><span>Ciel chaud du soir, avec des bandeaux dorés d'échelle en haut et en bas.</span></a></li>
+<li><a href="#qibla"><span class="num">06</span><strong>Qibla et boussole</strong><span>Tons chauds du soir vers La Mecque ; un fond de carte si vous pointez ailleurs.</span></a></li>
+<li><a href="#profile"><span class="num">07</span><strong>Profil de voyage</strong><span>Voyageurs, passeports, portefeuille, assistant de formulaire et passage à un nouveau téléphone.</span></a></li>
+<li><a href="#updates"><span class="num">08</span><strong>Infos voyage</strong><span>Avis, jours fériés et faits pays, toujours avec une source.</span></a></li>
+<li><a href="#local"><span class="num">09</span><strong>Services locaux</strong><span>Trajets, transports, SIM, séjours, visites, l'aéroport, et cartes d'urgence et de prises.</span></a></li>
+<li><a href="#pro"><span class="num">10</span><strong>Tripveller Pro</strong><span>Ce que Pro ajoute, dans les grandes lignes. Voir Tarifs et Aide pour les formules.</span></a></li>
+</ol>
+</div>
+</section>
+<!-- 1. Start -->
+<section aria-labelledby="start-h" class="chapter" id="start">
+<div class="wrap">
+<p class="kicker">01 · Accueil</p>
+<h2 id="start-h">Accueil et comment vous commencez</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p>Tripveller s'ouvre sur un choix simple : <strong>Avion</strong> ou <strong>Terre et mer</strong>. Touchez pour commencer. Vous n'avez pas besoin de compte. Votre passeport, vos voyages et vos documents restent sur votre téléphone.</p>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Avion ou Terre et mer</h3>
+<p>L'écran de départ est la première chose que vous voyez. Choisissez comment vous voyagez. Vous pourrez changer plus tard avec les onglets Avion et Terre et mer en bas de l'accueil.</p>
+<p>Les deux côtés utilisent votre passeport pour les règles d'entrée. Les deux peuvent contenir une check-list de voyage, des formulaires d'arrivée, des applis locales, le portefeuille et la carte des tampons.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Écran de départ de Tripveller : Avion ou Terre et mer, avec Touchez pour commencer." decoding="async" height="2400" loading="eager" src="/guide/assets/screens/01-start-air-land-sea.jpg" width="1080"/></div>
+<figcaption class="cap">Écran de départ, image fixe d'un parcours Android.</figcaption>
+</figure>
+</div>
+<div class="pair reverse">
+<div class="copy">
+<h3>Accueil Avion</h3>
+<p>En Avion, l'accueil demande « De quoi avez-vous besoin ? » Les tuiles sont les portes principales de l'appli :</p>
+<ul>
+<li><strong>Passeport et profil</strong> — ajoutez votre passeport pour voir les règles d'entrée.</li>
+<li><strong>Planifier un voyage</strong> — visas, formulaires et une check-list pour vos dates.</li>
+<li><strong>Destinations phares</strong> — des lieux, et ce qu'il faut pour entrer.</li>
+<li><strong>Aéroports</strong> — plans des terminaux, conseils d'arrivée et trajets vers la ville.</li>
+<li><strong>Je suis arrivé</strong> — formulaires et aide d'urgence après l'atterrissage.</li>
+<li><strong>Applis d'arrivée</strong> — applis locales pour les trajets et les besoins du même ordre.</li>
+</ul>
+<p>Si un voyage est déjà en cours, une carte de voyage et une bannière « À peine arrivé » peuvent se placer au-dessus de ces tuiles.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Accueil Avion avec une carte de voyage pour le Japon, une bannière À peine arrivé, et les tuiles Passeport et Planifier un voyage." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/02-air-home.jpg" width="1080"/></div>
+<figcaption class="cap">Accueil Avion, image fixe Android de décembre 2026.</figcaption>
+</figure>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Accueil Terre et mer</h3>
+<p>Passez à Terre et mer et la question devient « Vous passez une frontière ? » Les tuiles changent pour un passage par la route, le rail ou le ferry :</p>
+<ul>
+<li><strong>Trouver un passage</strong> — route, ferry ou train, par pays.</li>
+<li><strong>Règles d'entrée</strong> — règles officielles et liens pour votre passeport.</li>
+<li><strong>Check-list frontière</strong> — documents et étapes.</li>
+<li><strong>Horaires et fermetures</strong> — statut officiel publié et horaires.</li>
+</ul>
+<p>Terre et mer fait partie de l'appli principale et reste gratuit. Le mode liste les passages avec les horaires d'ouverture officiels là où ils sont publiés, des avis là où les horaires peuvent changer, et un lien vers la source officielle pour chacun. Il ne vous dit pas qu'un passage est ouvert en ce moment : vérifiez le lien officiel avant de voyager.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Accueil Terre et mer avec les tuiles Trouver un passage, Règles d'entrée, Check-list frontière, et Horaires et fermetures." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/03-land-home.jpg" width="1080"/></div>
+<figcaption class="cap">Accueil Terre et mer, image fixe Android.</figcaption>
+</figure>
+</div>
+<div class="pair reverse">
+<div class="copy">
+<h3>Trouver un passage</h3>
+<p>Trouver un passage vous permet de chercher un pays et de parcourir les itinéraires fréquentés. Chaque ligne est un passage nommé, avec les deux côtés et le mode (route, rail ou ferry).</p>
+<p>Les chiffres d'une image fixe peuvent bouger quand les données intégrées sont actualisées. Le site en ligne décrit la couverture comme plus de 1 000 passages dans plus de 130 pays et territoires. Confirmez toujours les horaires et les règles auprès de la source officielle.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Trouver un passage : chercher un pays, et une liste de passages terrestres et ferroviaires fréquentés." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/04-find-a-crossing.jpg" width="1080"/></div>
+<figcaption class="cap">Trouver un passage, image fixe Android de décembre 2026. Les totaux sur l'image sont ce que l'appli montrait ce jour-là, pas la promesse d'un total fixe.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- 2. Trips -->
+<section aria-labelledby="trips-h" class="chapter" id="trips">
+<div class="wrap">
+<p class="kicker">02 · Votre voyage</p>
+<h2 id="trips-h">Construire un voyage</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p><strong>Planifier un voyage</strong> ouvre Vos voyages. Une page de voyage garde la check-list d'avant l'arrivée, les étapes officielles et les détails que vous pouvez copier dans les formulaires.</p>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Vos voyages</h3>
+<p>Chaque voyage enregistré apparaît comme une carte avec ses dates, l'avancement de la check-list, et toute note de visa que l'appli a déjà pour ce passeport et cette destination.</p>
+<p>Dans l'appli gratuite, saisir un voyage à la main reste gratuit, et un voyage est autorisé sur toute période glissante de 12 mois. Un retour sur le même planning compte comme ce seul voyage. Supprimer un voyage à venir libère la place. Un voyage terminé compte encore jusqu'à 12 mois après son dernier jour. Un voyage peut compter plusieurs tronçons et reste une seule place gratuite. Pro lève la limite de voyages ; le détail des formules actuelles est sur tripveller.com, pas dans ce guide.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Planifier un voyage : une carte de voyage pour le Japon et une note indiquant que la place de voyage gratuite est prise." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/05-plan-a-trip.jpg" width="1080"/></div>
+<figcaption class="cap">Planifier un voyage, image fixe Android.</figcaption>
+</figure>
+</div>
+<div class="pair reverse">
+<div class="copy">
+<h3>La page du voyage</h3>
+<p>Ouvrez un voyage et vous obtenez les étapes officielles de cette arrivée : visa, contrôle des passeports, la check-list d'entrée, les passages et les détails de l'aéroport, plus « Je suis arrivé » quand vous avez besoin des outils d'arrivée.</p>
+<p>Les formulaires obligatoires vous sont déjà rappelés gratuitement. Plus bas, Détails du voyage est l'endroit pour copier les informations enregistrées dans les formulaires officiels. Tripveller ne remplit ni n'envoie jamais un formulaire à votre place.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Une page de voyage pour le Japon avec À peine arrivé, visa, contrôle des passeports, check-list d'entrée, passages et détails de l'aéroport." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/06-trip-page.jpg" width="1080"/></div>
+<figcaption class="cap">Page de voyage, image fixe Android, le Japon comme destination.</figcaption>
+</figure>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Check-list, rappels et détails</h3>
+<p>Plus bas, le même voyage garde les rappels, un raccourci « Je suis arrivé », et Détails du voyage à copier dans les formulaires officiels. Vous pouvez modifier le voyage depuis ici.</p>
+<p>Pro peut ajouter des rappels pour les formulaires facultatifs, plus l'avis aux voyageurs et le plan du terminal là où ces extras s'appliquent. L'appli gratuite vous rappelle toujours les formulaires obligatoires.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Bas d'une page de voyage : rappels, Je suis arrivé, et Détails du voyage à copier dans les formulaires officiels." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/07-trip-page-lower.jpg" width="1080"/></div>
+<figcaption class="cap">Bas de la page de voyage, issu du même parcours.</figcaption>
+</figure>
+</div>
+<div class="pair reverse">
+<div class="copy">
+<h3>Arrêts, transit, et où vous êtes entré ou parti</h3>
+<p>Chaque tronçon du trajet est une carte. Vous pouvez le marquer comme <strong>Arrêt</strong> ou comme <strong>Transit</strong>, et marquer <strong>Entré ici</strong> ou <strong>Parti d'ici</strong>. Ces marques décrivent l'itinéraire ; ce n'est pas une détection automatique de l'arrivée.</p>
+<p>Un tronçon confirmé peut être modifié ou supprimé. Modifier rouvre la même préparation (origine, destination, date et mode). Supprimer retire seulement ce tronçon, pas tout le voyage. S'il était le seul, vous pouvez saisir un nouveau premier tronçon. Vous pouvez aussi ajouter un tronçon avant ceux que vous avez déjà.</p>
+<p class="note">L'image montre un tronçon voiture enregistré et ses marques. Modifier et Supprimer se trouvent sur un tronçon confirmé dans l'appli ; ces deux actions ne sont pas visibles dans ce cadrage.</p>
+</div>
+<figure class="figure">
+<div class="frame"><img alt="Un tronçon voiture de Singapour vers la Thaïlande, avec Arrêt, Transit, Entré ici et Parti d'ici." decoding="async" height="349" loading="lazy" src="/guide/assets/screens/08-stretch-marks.jpg" width="748"/></div>
+<figcaption class="cap">Marques sur un tronçon confirmé, recadrées depuis une image de parcours.</figcaption>
+</figure>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Ajouter le tronçon suivant</h3>
+<p>Sous l'itinéraire, vous pouvez ajouter un vol suivant, ajouter un train, un ferry ou un trajet en voiture, ou ajouter un tronçon avant ceux déjà enregistrés. Un tronçon terrestre ou en voiture ne met pas en avant les liens de réservation de vol ; ils appartiennent à un voyage qui comprend un vol, ou à un itinéraire vide qui attend encore un premier tronçon.</p>
+</div>
+<figure class="figure">
+<div class="frame"><img alt="Actions : Ajouter un vol suivant ; Ajouter un train, un ferry ou un trajet ; Ajouter un tronçon avant." decoding="async" height="280" loading="lazy" src="/guide/assets/screens/09-add-a-stretch.jpg" width="748"/></div>
+<figcaption class="cap">Les trois actions pour ajouter un tronçon, telles qu'elles apparaissent dans l'appli.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- 3. Booking -->
+<section aria-labelledby="booking-h" class="chapter" id="booking">
+<div class="wrap">
+<p class="kicker">03 · Liens officiels et partenaires</p>
+<h2 id="booking-h">Parcours de réservation</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p>Tripveller ne réserve ni un vol ni un séjour pour vous, et n'encaisse pas. Quand un voyage comprend un vol, le parcours de réservation liste des sites partenaires et vous oriente vers les sites officiels des compagnies pour votre origine et votre destination.</p>
+</div>
+<div class="pair wide-fig">
+<div class="copy">
+<h3>Liens partenaires et sites officiels</h3>
+<p>L'image ci-dessous montre les puces partenaires telles qu'elles apparaissaient lors d'un parcours récent : Skyscanner, Google Flights, Trip.com, Kiwi et Aviasales. En dessous, l'appli dit : « Aucune appli ne liste tous les vols, c'est pourquoi les sites officiels des compagnies pour votre origine et votre destination sont indiqués ici. »</p>
+<p>Les recommandations partenaires sont signalées. Tripveller peut percevoir une commission si vous réservez par leur intermédiaire, sans surcoût pour vous. Les liens officiels de visa et de formulaires d'arrivée ne sont jamais des liens partenaires.</p>
+<p>Un bouton jaune dans l'appli signifie un lien officiel. Tripveller n'invente ni les prix des billets ni les noms officiels des compagnies ; il montre seulement ce que les écrans actuels listent déjà.</p>
+<p>Un bloc Grandes compagnies peut apparaître sur ce parcours. Ce guide ne montre pas un aspect retenu pour cette carte.</p>
+</div>
+<figure class="figure">
+<div class="frame"><img alt="Puces de réservation partenaires : Skyscanner, Google Flights, Trip.com, Kiwi et Aviasales, avec une note sur les sites officiels des compagnies." decoding="async" height="350" loading="lazy" src="/guide/assets/screens/10-booking-links.jpg" width="748"/></div>
+<figcaption class="cap">Liens de réservation recadrés depuis une image de parcours. Les noms de partenaires sont ceux déjà présents sur l'image.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- 4. Stamp map -->
+<section aria-labelledby="stamp-h" class="chapter night" id="stamp-map">
+<div class="wrap">
+<p class="kicker">04 · Collection</p>
+<h2 id="stamp-h">Carte des tampons</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p>La carte des tampons est le registre, pour toute une vie, des pays où vous êtes allé, gardé sur ce téléphone, pour chaque passeport. Chaque voyage que vous terminez peut ajouter un tampon. Vous pouvez aussi ajouter des pays où vous êtes déjà allé, ou importer des tampons déjà enregistrés.</p>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Le bureau et la carte</h3>
+<p>La carte des tampons repose sur un bureau aux tons chauds du soir, avec une lampe et un globe dans le décor. La carte à plat est votre collection. Un bouton <strong>Globe</strong> ouvre le globe interactif.</p>
+<p>Juste sous Globe, vous trouverez <strong>+ Ajouter un pays</strong> et <strong>Importer des tampons</strong>. Ces deux actions sont l'entrée, y compris quand vous n'avez encore aucun tampon. Les voyages terminés apparaissent dans la collection, sur le même écran.</p>
+<p class="note">Ajouter un pays et Importer des tampons restent faciles à lire sur le bois, avec Le long de ce trajet placé en dessous. Ce guide utilise le cadre de carte aux tons chauds du soir plutôt qu'une image de bureau de ces actions.</p>
+</div>
+<figure class="figure">
+<div class="frame"><img alt="Bureau aux tons chauds du soir, avec une lampe, un globe et une carte du monde sans typographie." decoding="async" height="400" loading="lazy" src="/guide/assets/screens/11-stamp-map-desk-frame.jpg" width="948"/></div>
+<figcaption class="cap">Le cadre de la carte des tampons, aux tons chauds du soir.</figcaption>
+</figure>
+</div>
+<div class="pair reverse">
+<div class="copy">
+<h3>Le long de ce trajet, et la collection</h3>
+<p><strong>Le long de ce trajet</strong> montre les badges que vous ramassez sur l'itinéraire prévu : par exemple l'équateur, le tropique du Capricorne ou des marques de distance. L'appli les décrit comme une estimation en ligne droite entre des points publiés, pas un suivi exact, et pas une distance par la route ou en navigation.</p>
+<p>Vous pouvez afficher ou masquer le tracé du trajet et les lieux notables. La collection garde les badges et les pays rassemblés au fil du temps. Une carte de voyage peut montrer quelques badges de ce trajet, avec un compte pour les autres.</p>
+</div>
+<figure class="figure">
+<div class="frame"><img alt="Une carte de voyage avec des badges de trajet, et une ligne de collection avec le nombre de visites." decoding="async" height="720" loading="lazy" src="/guide/assets/screens/13-journey-collection.jpg" width="1080"/></div>
+<figcaption class="cap">Badges de trajet et collection. C'est une illustration de carte, pas une image en direct d'un parcours.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- 5. Globe -->
+<section aria-labelledby="globe-h" class="chapter" id="globe">
+<div class="wrap">
+<p class="kicker">05 · Globe</p>
+<h2 id="globe-h">Le globe</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p>Depuis la carte des tampons, Globe ouvre une terre en trois dimensions sous le même ciel chaud du soir. Faites glisser pour tourner, pincez pour zoomer, et fermez quand vous avez fini.</p>
+<p>Le cadre prévu est un bandeau doré d'échelle en haut, marqué <strong>N</strong>, et un bandeau correspondant en bas, marqué <strong>S</strong>. De petites marques <strong>W</strong> et <strong>E</strong> se trouvent sur les côtés. Cela remplace un anneau circulaire autour de la sphère.</p>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Bandeaux dorés d'échelle</h3>
+<p>Les bandeaux gardent une part du caractère de graduation dorée de l'ancien anneau d'instrument, mais seulement comme une bande au-dessus et une bande au-dessous de la sphère. Le globe occupe l'espace ouvert entre les deux, sur le champ d'étoiles aux tons chauds du soir.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Globe sous un ciel chaud du soir, avec des bandeaux dorés d'échelle marqués N en haut et S en bas, et une indication pour glisser afin de tourner et pincer afin de zoomer." decoding="async" height="2473" loading="lazy" src="/guide/assets/screens/14-globe-banners-option-b.jpg" width="1080"/></div>
+<figcaption class="cap">L'aspect prévu du Globe : ciel chaud du soir et bandeaux dorés d'échelle en haut et en bas.</figcaption>
+</figure>
+</div>
+<div class="pair reverse">
+<div class="copy">
+<h3>Tampons sur le globe</h3>
+<p>Quand vous avez des tampons, ils peuvent apparaître sur le globe, avec une simple légende des visites en dessous. La terre est le même instrument ; seule la collection qui s'y trouve a changé.</p>
+<p>La commande de fermeture et l'indication « Glisser pour tourner, pincer pour zoomer » restent dans ce cadre. Rien ici n'est une détection automatique de l'arrivée : les tampons viennent toujours des voyages terminés, des pays que vous ajoutez, ou d'un fichier que vous importez.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Les mêmes bandeaux du Globe, avec des tampons sur la sphère et une légende des visites en bas." decoding="async" height="2473" loading="lazy" src="/guide/assets/screens/14b-globe-banners-option-b-visits.jpg" width="1080"/></div>
+<figcaption class="cap">Le même aspect de bandeaux, avec des tampons sur le globe.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- 6. Qibla -->
+<section aria-labelledby="qibla-h" class="chapter night" id="qibla">
+<div class="wrap">
+<p class="kicker">06 · Boussole</p>
+<h2 id="qibla-h">Qibla et boussole</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p>La direction de la Qibla se trouve dans les Réglages et elle est gratuite. Elle montre de quel côté se trouve La Mecque depuis l'endroit où vous êtes, ou depuis une ville, un aéroport ou un pays que vous choisissez. Elle fonctionne sans internet. C'est seulement un guide de direction : Tripveller ne donne ni horaires de prière ni conseil religieux.</p>
+</div>
+<div class="gallery">
+<figure class="figure">
+<div class="device"><img alt="Écran de départ de la Qibla : Trouver la Qibla, ou choisir une ville, un aéroport ou un pays, sur un intérieur aux tons chauds du soir." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/15-qibla-start.jpg" width="1080"/></div>
+<figcaption class="cap">Début de la direction de la Qibla, intérieur aux tons chauds du soir.</figcaption>
+</figure>
+<figure class="figure">
+<div class="device"><img alt="Boussole Qibla sur un fond aux tons chauds du soir, avec un relèvement vers La Mecque." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/16-qibla-mecca.jpg" width="1080"/></div>
+<figcaption class="cap">Tons chauds du soir quand la boussole sert vers La Mecque.</figcaption>
+</figure>
+<figure class="figure">
+<div class="device"><img alt="La même boussole Qibla sur un fond de cartographie géographique." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/17-qibla-cartography.jpg" width="1080"/></div>
+<figcaption class="cap">Un fond de cartographie géographique quand vous pointez ailleurs.</figcaption>
+</figure>
+</div>
+<div class="intro-copy" style="margin-top:36px">
+<p>Si vous touchez Trouver la Qibla, Tripveller demande une fois à votre téléphone votre position approximative. Cette position sert sur le téléphone seulement à calculer la direction. Elle n'est jamais enregistrée ni envoyée où que ce soit. Vous pouvez aussi choisir un lieu, sans autorisation de localisation.</p>
+<p>L'écran indique clairement qu'il s'agit d'un guide, pas d'un instrument de précision. Le métal, les aimants, l'électronique, les coques épaisses ou un téléphone à calibrer peuvent rendre la boussole moins précise. Si le téléphone indique un cap magnétique, Tripveller applique le World Magnetic Model 2025 pour que le relèvement parte du nord géographique ; s'il indique déjà un cap vrai, cette valeur est utilisée telle quelle.</p>
+</div>
+</div>
+</section>
+<!-- 7. Profile -->
+<section aria-labelledby="profile-h" class="chapter" id="profile">
+<div class="wrap">
+<p class="kicker">07 · Sur votre téléphone</p>
+<h2 id="profile-h">Profil de voyage</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p>Votre profil de voyage est l'endroit des voyageurs et des passeports. Ajoutez les informations imprimées dans votre passeport, ou scannez les deux lignes en bas de la page photo, afin de les copier dans les formulaires officiels. Le scan est lu sur l'appareil. Il n'existe pas de copie de votre passeport sur un serveur.</p>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Voyageurs et passeports</h3>
+<p>L'appli gratuite garde 1 voyageur avec 1 passeport enregistré. Pro peut ajouter un autre passeport (pour les binationaux et les membres de la famille avec qui vous voyagez) et un autre voyageur, et montrer le meilleur passeport pour chaque pays quand vous en avez plusieurs.</p>
+<p>Le même profil ouvre sur la carte des tampons : les pays visités, tirés de vos voyages passés, que vous pouvez partager en image.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Profil de voyage : un passeport du Royaume-Uni, avec des actions pour ajouter des détails ou scanner, et des lignes Pro pour un autre passeport ou un autre voyageur." decoding="async" height="1618" loading="lazy" src="/guide/assets/screens/18-travel-profile.jpg" width="734"/></div>
+<figcaption class="cap">Profil de voyage, image fixe d'un parcours.</figcaption>
+</figure>
+</div>
+<div class="pair reverse">
+<div class="copy">
+<h3>Portefeuille, formulaires et partage</h3>
+<p><strong>Jours Schengen</strong> (Pro) est un compteur 90/180 jours : jours utilisés, et si votre prochain voyage y tient.</p>
+<p>Le <strong>portefeuille de voyage</strong> (Pro) garde un passeport, des vols, un hôtel et d'autres documents hors ligne. Les documents du portefeuille sont chiffrés sur votre téléphone, exclus des sauvegardes et des transferts, et jamais envoyés. Gardez vos originaux en lieu sûr.</p>
+<p>L'<strong>assistant de formulaire</strong> (Pro) sert seulement à copier. Ouvrez un formulaire d'arrivée depuis la check-list d'un voyage et Tripveller liste vos informations enregistrées sous les libellés de ce formulaire, prêtes à copier. Vous envoyez sur le site officiel. Tripveller ne remplit ni n'envoie jamais un formulaire. Certains formulaires ou sites n'autorisent pas d'assistant.</p>
+<p><strong>Partager Tripveller</strong> ouvre la feuille de partage de votre téléphone. Tripveller ne lit pas vos contacts et n'envoie rien lui-même.</p>
+<p>Les Réglages comprennent aussi Passer à un nouveau téléphone : exportez un fichier de vos voyages et tampons sur l'ancien téléphone et importez-le sur le nouveau. Tripveller ne téléverse pas ce fichier. Le portefeuille et les scans de passeport restent hors du fichier : vous devrez scanner votre passeport à nouveau.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Lignes du profil pour les jours Schengen, le portefeuille de voyage, l'assistant de formulaire seulement pour copier, et Partager Tripveller." decoding="async" height="1310" loading="lazy" src="/guide/assets/screens/19-profile-wallet-and-forms.jpg" width="740"/></div>
+<figcaption class="cap">Bas du profil de voyage, issu du même parcours.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- 8. Updates -->
+<section aria-labelledby="updates-h" class="chapter" id="updates">
+<div class="wrap">
+<p class="kicker">08 · Avis et faits</p>
+<h2 id="updates-h">Infos voyage</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p>Infos voyage rassemble les jours fériés, les alertes et les nouvelles de voyage. Touchez une carte pour lire la source. Tripveller est indépendant et n'est l'appli officielle d'aucun gouvernement. Confirmez toujours auprès de la source officielle.</p>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Alertes avec une source</h3>
+<p>Chaque carte montre le titre, la source dont elle vient, et une courte note sur ce qui a changé. L'image ici utilise les avis du gouvernement du Canada, avec un lien vers travel.gc.ca, tels qu'ils apparaissaient dans le parcours.</p>
+<p>Une vérification de lien n'est pas un examen juridique des règles d'entrée d'un pays. Une date de dernière vérification s'affiche lorsqu'une date a été enregistrée.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Infos voyage : avis du Canada pour Singapour, les États-Unis et le Kenya, chacun avec un lien vers la source." decoding="async" height="1630" loading="lazy" src="/guide/assets/screens/20-travel-updates.jpg" width="736"/></div>
+<figcaption class="cap">Infos voyage, image fixe d'un parcours.</figcaption>
+</figure>
+</div>
+<div class="pair reverse">
+<div class="copy">
+<h3>Faits pays</h3>
+<p>Une page pays peut aussi montrer des faits du quotidien à côté d'un avis : monnaie, indicatif, langues et capitale, avec une ligne de source sous l'avis.</p>
+<p>L'illustration prend ici les Philippines comme exemple (peso, +63, anglais et filipino, Manille). Le texte de l'avis et la source travel.gc.ca sont repris de cette carte, pas réécrits.</p>
+</div>
+<figure class="figure">
+<div class="frame"><img alt="Montage de faits pays : monnaie, indicatif, langues, capitale et un avis aux voyageurs du Canada pour les Philippines." decoding="async" height="2118" loading="lazy" src="/guide/assets/screens/21-country-facts.jpg" width="1080"/></div>
+<figcaption class="cap">Illustration de faits pays, avec la ligne de source et la note d'indépendance telles qu'elles apparaissent sur la carte.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<!-- 9. Local -->
+<section aria-labelledby="local-h" class="chapter" id="local">
+<div class="wrap">
+<p class="kicker">09 · Après l'atterrissage</p>
+<h2 id="local-h">Services locaux</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p>Après l'atterrissage, Tripveller peut vous orienter vers des services locaux : trajets, transports et applis SIM ou eSIM, et, là où ils sont proposés, hébergement et visites. Les lignes partenaires sont marquées Partenaire. Les liens officiels de visa et d'arrivée ne sont jamais des liens partenaires.</p>
+</div>
+<div class="pair wide-fig">
+<div class="copy">
+<h3>Séjours, visites et applis du quotidien</h3>
+<p>L'image montre Hébergement et Visites avec les noms de partenaires tels qu'ils y apparaissent : Agoda / Booking.com Manille, et Klook Philippines. La carte précise aussi que Tripveller peut recevoir une petite commission, sans frais en plus pour vous.</p>
+<p>Dans l'appli gratuite, les applis locales d'arrivée en montrent 5 par pays. Pro les montre toutes. Les lignes trajet, transport et SIM existent déjà dans l'appli ; cette image se concentre sur l'illustration hébergement et visites.</p>
+</div>
+<figure class="figure">
+<div class="frame"><img alt="Services locaux : lignes Hébergement et Visites, chacune marquée Partenaire." decoding="async" height="1082" loading="lazy" src="/guide/assets/screens/22-local-services.jpg" width="1080"/></div>
+<figcaption class="cap">Services locaux, y compris Hébergement et Visites. Les noms de partenaires sont marqués tels qu'ils apparaissent dans l'appli.</figcaption>
+</figure>
+</div>
+<div class="pair reverse">
+<div class="copy">
+<h3>Détails de l'aéroport</h3>
+<p>Les pages d'aéroport portent les plans officiels des terminaux quand Tripveller les a, avec un bouton jaune de lien officiel qui ouvre le propre site de l'aéroport. Vous pouvez aussi voir l'aéroport sur Google Maps. Les services locaux de cette ville sont sur la même page.</p>
+<p>L'image est l'aéroport international de Narita (NRT), au Japon, avec une ligne de VTC et une ligne de transports en commun telles qu'elles apparaissaient dans le parcours.</p>
+</div>
+<figure class="figure">
+<div class="device"><img alt="Page de l'aéroport NRT avec un bouton officiel Ouvrir le plan du terminal, et des lignes locales de trajet et de transport." decoding="async" height="2400" loading="lazy" src="/guide/assets/screens/23-airport-details.jpg" width="1080"/></div>
+<figcaption class="cap">Détails de l'aéroport, image fixe Android. Le bouton jaune est un lien officiel.</figcaption>
+</figure>
+</div>
+<div class="pair">
+<div class="copy">
+<h3>Carte d'urgence et prises</h3>
+<p>Une carte d'urgence gratuite et une carte conducteur font partie de l'appli principale : numéros d'urgence locaux, et l'adresse de votre séjour affichée en grand pour un conducteur. Chaque destination peut aussi montrer les types de prises et la tension utilisés sur place, avec une image de chaque type.</p>
+<p>Les planches ici sont des natures mortes sans typographie pour ces cartes, pas la typographie réelle de l'habillage de l'appli.</p>
+</div>
+<div>
+<figure class="figure" style="margin-bottom:20px">
+<div class="plate"><img alt="Planche nature morte pour la carte d'urgence." decoding="async" height="533" loading="lazy" src="/guide/assets/screens/25-emergency-card-plate.jpg" width="1600"/></div>
+<figcaption class="cap">Nature morte de la carte d'urgence. La typographie de l'habillage réel de l'appli n'est pas montrée.</figcaption>
+</figure>
+<figure class="figure">
+<div class="plate"><img alt="Planche nature morte pour les types de prises." decoding="async" height="533" loading="lazy" src="/guide/assets/screens/26-plugs-card-plate.jpg" width="1600"/></div>
+<figcaption class="cap">Nature morte de la carte des prises. La typographie de l'habillage réel de l'appli n'est pas montrée.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Pro -->
+<section aria-labelledby="pro-h" class="chapter" id="pro">
+<div class="wrap">
+<p class="kicker">10 · Pro</p>
+<h2 id="pro-h">Tripveller Pro</h2>
+<div aria-hidden="true" class="rule"></div>
+<div class="intro-copy">
+<p>Les règles d'entrée et les liens officiels restent gratuits pour tout le monde. Terre et mer, les avis aux voyageurs, la direction de la Qibla, la carte des tampons, la carte d'urgence et la carte conducteur restent aussi dans l'appli gratuite.</p>
+<p>Pro est fait pour les personnes qui voyagent souvent, ou qui voyagent avec d'autres. Il ajoute de la place : voyages illimités, jusqu'à 10 voyageurs avec jusqu'à 3 passeports chacun et le meilleur choisi pour chaque pays, import du calendrier, import d'un voyage depuis une confirmation de réservation (cela peut ne marcher que pour certaines réservations), une check-list personnalisable, l'assistant de formulaire seulement pour copier, un portefeuille de voyage hors ligne, des rappels pour les formulaires facultatifs, le compteur Schengen 90/180 jours, tous les services locaux d'un pays, la météo à l'atterrissage, ainsi qu'un widget d'écran d'accueil et un compte à rebours sur l'écran verrouillé.</p>
+<p>Ce guide ne liste pas les prix, les noms de formules au-delà de Tripveller Pro, les conditions d'essai ni les offres. Le détail des formules actuelles, y compris le prix affiché par votre boutique, se trouve dans la section <a href="/fr/#pricing">Tarifs</a> de tripveller.com et dans le <a href="/help.html">Centre d'aide</a>.</p>
+<p>Si Pro s'arrête, vous gardez l'appli gratuite. Tout ce que vous avez créé avec Pro reste visible, mais en lecture seule, jusqu'à ce que vous vous abonniez de nouveau, et rien n'est supprimé. Restaurer les achats se trouve dans les Réglages si Pro n'apparaît pas sur un téléphone neuf ou réinitialisé.</p>
+</div>
+<figure class="full-fig figure">
+<div class="frame"><img alt="Une carte de l'écran Pro : Votre carte des tampons sur le bureau aux tons chauds du soir, avec une ligne indiquant que les règles d'entrée et les liens officiels restent gratuits pour tout le monde." decoding="async" height="1058" loading="lazy" src="/guide/assets/screens/24-pro-stamp-map.jpg" width="1080"/></div>
+<figcaption class="cap">Carte de la carte des tampons, dans la section Pro. Les règles d'entrée et les liens officiels restent gratuits pour tout le monde.</figcaption>
+</figure>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand">
+<a class="brand" href="/fr/"><img alt="" height="32" loading="lazy" src="/icon-192.png?v=v14" width="32"/><span>Tripveller</span></a>
+<p class="foot-tag">Un voyage. Des histoires à l'infini.</p>
+<p class="motto">« Nous résolvons les problèmes avec le souci du détail ; nous créons des applis qui fonctionnent bien et apportent de vrais bénéfices. » <span>Petros Codex</span></p>
+<p class="foot-soc"><a aria-label="Tripveller sur TikTok (@tripveller)" href="https://www.tiktok.com/@tripveller" rel="me noopener">TikTok</a> · <a aria-label="Tripveller sur Instagram (@tripveller)" href="https://www.instagram.com/tripveller/" rel="me noopener">Instagram</a> · <a aria-label="Tripveller sur YouTube (@tripvellerapp)" href="https://www.youtube.com/@tripvellerapp" rel="me noopener">YouTube</a> · <a aria-label="Tripveller sur X (@Tripveller)" href="https://x.com/Tripveller" rel="me noopener">X</a></p>
+</div>
+<ul aria-label="Produit"><li><a href="/fr/#how">Comment ça marche</a></li><li><a href="/fr/#pricing">Tarifs</a></li><li><a href="/land/">Terre et mer</a></li><li><a href="/fr/arrival-forms.html">Formulaires d'arrivée officiels</a></li><li><a href="/plugs/">Types de prises</a></li><li><a href="/tipping/">Guide des pourboires</a></li><li><a href="/local-apps/">Applis locales</a></li><li><a href="/press.html">Kit presse</a></li></ul>
+<ul aria-label="Guides d'arrivée"><li><a href="/fr/arrival/japan/">Guide d'arrivée au Japon</a></li><li><a href="/fr/arrival/thailand/">Guide d'arrivée en Thaïlande</a></li><li><a href="/fr/arrival/south-korea/">Guide d'arrivée en Corée du Sud</a></li><li><a href="/fr/arrival/">Tous les guides d'arrivée</a></li></ul>
+<ul aria-label="Aide et mentions légales"><li><a href="/help.html">Centre d'aide</a></li><li><a href="/fr/guide/">Guide de l'appli</a></li><li><a href="/help.html#new">Nouveautés</a></li><li><a href="/privacy.html">Politique de confidentialité</a></li><li><a href="/terms.html">Conditions d'utilisation</a></li></ul>
+</div>
+<div class="foot-signup"><p class="foot-signup-h">Soyez les premiers informés</p><form action="" aria-describedby="foot-note" class="wl signup" data-todo="email-provider">
+<!-- TODO(Peter): pick an email provider (no tracking scripts), set the form action, then enable the input and button. -->
+<label for="foot-email">Adresse e-mail</label>
+<input autocomplete="email" disabled="" id="foot-email" name="email" placeholder="you@example.com" type="email"/>
+<button class="btn btn-primary" disabled="" type="submit">Bientôt disponible</button>
+</form>
+<p class="small signup-note" id="foot-note">Soyez les premiers informés : un seul e-mail le jour du lancement, rien d'autre. Inscriptions bientôt ouvertes.</p></div>
+
+<nav aria-label="Language" class="foot-langs" id="languages"><a href="/guide/" hreflang="en" lang="en">English</a> · <a href="/zh-hans/guide/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="/zh-hant/guide/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="/ja/guide/" hreflang="ja" lang="ja">日本語</a> · <a href="/ko/guide/" hreflang="ko" lang="ko">한국어</a> · <a href="/th/guide/" hreflang="th" lang="th">ไทย</a> · <a href="/de/guide/" hreflang="de" lang="de">Deutsch</a> · <a aria-current="true" href="/fr/guide/" hreflang="fr" lang="fr">Français</a> · <a href="/es/guide/" hreflang="es" lang="es">Español</a> · <a href="/ar/guide/" hreflang="ar" lang="ar">العربية</a> · <a href="/pt-br/guide/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="/hi/guide/" hreflang="hi" lang="hi">हिन्दी</a> · <a href="/id/guide/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/ru/guide/" hreflang="ru" lang="ru">Русский</a> · <a href="/tr/guide/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/it/guide/" hreflang="it" lang="it">Italiano</a> · <a href="/vi/guide/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="/bn/guide/" hreflang="bn" lang="bn">বাংলা</a> · <a href="/ur/guide/" hreflang="ur" lang="ur">اردو</a> · <a href="/fil/guide/" hreflang="fil" lang="fil">Filipino</a></nav><div class="legal-lines">
+<p>Les cadres de téléphone sur cette page sont de vrais écrans Android de l'appli. Certaines natures mortes et illustrations de carte sont des illustrations créées par IA (Créé avec Grok Imagine pour Petros Codex).</p>
+<p>Informations générales, pas un conseil juridique. Les règles peuvent changer à tout moment : vérifiez auprès de l'autorité officielle ou de votre compagnie aérienne avant de voyager. Tripveller n'est affilié à aucun gouvernement, ne remplit ni n'envoie jamais de formulaires à votre place, et garde vos données sur votre téléphone.</p>
+<p>Les recommandations partenaires sont signalées. Tripveller peut percevoir une commission si vous réservez par leur intermédiaire, sans surcoût pour vous. Les liens officiels de visa et de formulaires d'arrivée ne sont jamais des liens partenaires.</p>
+<p>Données d'entrée : <a href="https://travelrequirements.info/data/">TravelRequirements.info Entry Requirements Dataset</a> (CC BY 4.0). Avis aux voyageurs : gouvernement du Canada. Types de prises et numéros d'urgence : Wikidata (CC0), prises vérifiées avec IEC World Plugs lorsque c'est indiqué. Les notes sur les pourboires et les frontières terrestres proviennent des sources officielles liées à côté de chaque note. Pictogrammes : symboles AIGA/DOT (domaine public). Composé en Atkinson Hyperlegible Next et Mono par le Braille Institute (<a href="/fonts/OFL.txt">SIL Open Font License</a>).</p>
+<p>© 2026 Petros Codex · Fait avec soin pour les voyageurs du monde entier · <a href="/sitemap.xml">Plan du site</a></p>
+</div>
+</div>
+</footer>
+<script>window.TE_L10N={"playVideo": "Lire la vidéo", "pauseVideo": "Mettre la vidéo en pause", "pp_MY": "Malaisie", "pp_US": "États-Unis", "pp_IN": "Inde", "pp_VN": "Viêt Nam", "to_JP": "Japon", "to_TH": "Thaïlande", "to_GB": "Royaume-Uni", "to_KR": "Corée du Sud", "to_US": "États-Unis", "form_JP": "Visit Japan Web", "note_JP": "Facultatif. Inscrivez-vous avant le départ. Tripveller garde les informations de votre passeport et de votre voyage prêtes à copier.", "form_TH": "Carte d'arrivée numérique de la Thaïlande (TDAC)", "note_TH": "Obligatoire pour tous les visiteurs. Gratuite sur le site officiel ; à envoyer dans les 3 jours précédant l'arrivée.", "form_GB": "Autorisation de voyage électronique du Royaume-Uni (ETA)", "note_GB": "Si votre passeport en a besoin, faites la demande sur GOV.UK avant de partir.", "form_KR": "Carte e-Arrival de Corée", "note_KR": "À envoyer en ligne jusqu'à 3 jours avant l'arrivée. Certains passeports nécessitent aussi une K-ETA.", "form_US": "ESTA", "note_US": "Obligatoire avant l'embarquement pour les passeports du Visa Waiver Program.", "home_k": "Bienvenue chez vous", "home_t": "Votre propre pays", "home_b": "Aucun visa nécessaire.", "ok_k": "Vous pouvez y aller", "ok_t": "Sans visa", "ok_b": "Séjour jusqu'à {d} jours en tant que visiteur.", "warn_k": "Avant de partir", "eta_t": "Autorisation de voyage requise", "eta_b": "Faites la demande en ligne avant l'embarquement ; séjours jusqu'à {d} jours.", "evisa_t": "Visa électronique", "evisa_b": "Faites la demande sur le portail officiel ; séjours jusqu'à {d} jours.", "stop_k": "Anticipez", "stop_t": "Visa requis", "stop_b": "Faites la demande auprès de l'ambassade ou sur le site officiel des visas, bien avant le voyage.", "entry": "ENTRÉE · {c}", "onPassport": "Avec votre passeport : {p}", "priceYear": "29,99 US$ <span>par an</span>", "priceMonth": "4,99 US$ <span>par mois</span>", "noteYear": "Environ 2,50 US$ par mois à partir du prix catalogue annuel aux États-Unis, pas un prélèvement distinct.", "noteMonth": "Passez à l'annuel quand vous voulez.", "checkField": "Veuillez vérifier le champ en surbrillance.", "signupSoon": "Inscriptions bientôt ouvertes.", "wentWrong": "Un problème est survenu. Veuillez réessayer.", "statusNotRecorded": "Non enregistrée", "statusUnavailable": "Les dates de vérification ne sont pas disponibles pour le moment."};</script><script defer="" src="/site.js"></script>
+<script defer="" src="/menu.js"></script>
+</body>
+</html>
