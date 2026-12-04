@@ -4,7 +4,7 @@
   --line:#E4DDD4;
 }
 
-/* Dark hero (no photo): reuse help-hero padding and ground, keep crumbs readable. */
+/* Dark hero (no photo): reuse help-hero padding and ground. */
 .guide-page-hero{color:#fff}
 .guide-page-hero .lead{color:#E6ECEE;margin-bottom:16px}
 .guide-page-hero p{color:var(--on-dark);max-width:40em}

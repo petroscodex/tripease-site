@@ -1397,7 +1397,11 @@
     "Arrive in the United States prepared.": "Прибывайте в США подготовленными.",
     "How do I get from the airport into the city in the United States?": "Как добраться из аэропорта до города в США?",
     "What currency and plugs does the United States use?": "Какая валюта и какие розетки в США?",
-    "Can I use an eSIM in the United States?": "Можно ли пользоваться eSIM в США?"
+    "Can I use an eSIM in the United States?": "Можно ли пользоваться eSIM в США?",
+    "The app guide": "Гид по приложению",
+    "Use it now": "Можно пользоваться сейчас",
+    "The <a>guide to Tripveller</a> is a product runthrough of how the app is laid out. It is live. You can open it now and share the link: how a trip is built, where official links sit, and what the stamp map, globe, Qibla, profile and Pro screens are for.": "<a>Гид по Tripveller</a> — это обзор того, как устроено приложение. Он уже опубликован. Его можно открыть сейчас и отправить ссылку: как собирается поездка, где лежат официальные ссылки и для чего экраны карты штампов, глобуса, Qibla, профиля и Pro.",
+    "<a>Open the guide</a>": "<a>Открыть гид</a>"
   },
   "js": {
     "playVideo": "Воспроизвести видео",
