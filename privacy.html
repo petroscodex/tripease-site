@@ -48,7 +48,7 @@
 
   <main class="wrap legal">
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: 7 October 2026 · Last updated: 1 December 2026</p>
+    <p class="meta">Effective date: 7 October 2026 · Last updated: 5 December 2026</p>
 
     <div class="toc">
       <strong>Contents</strong>
@@ -88,7 +88,7 @@
       <li>Tripveller never fills in, sends or stores a government form for you. Visa and arrival-form buttons open the official sites.</li>
       <li>Travel content (countries, airports, forms, advisories) is loaded from Firebase / Firestore operated by Google. App settings such as partner link IDs are loaded from Firebase Remote Config.</li>
       <li>If the app crashes, a crash report is sent to Firebase Crashlytics (Google) so we can fix it. It contains technical details only, with no name, passport, trip or account details and no identifier we assign to you. You can turn crash reports off in Settings → Privacy.</li>
-      <li>Optional Tripveller Pro subscriptions are processed by Apple or Google via RevenueCat. We receive an anonymous purchase identifier and purchase status — not your full payment card details.</li>
+      <li>Optional Tripveller Pro subscriptions are processed by Apple or Google via RevenueCat. We receive a purchase identifier and purchase status — not your full payment card details. That purchase identifier is pseudonymous (it can distinguish installs or purchase records without being your name).</li>
       <li>Landing weather (Tripveller Pro): to show the forecast, the app sends the destination airport’s coordinates (a public place, not your position) to MET Norway (the Norwegian Meteorological Institute). The request does not include your name, passport or trip details. MET Norway logs the request’s IP address in Oslo, Norway. The forecast stays on your device.</li>
       <li>Map tiles may be requested from OpenStreetMap (which can see your IP address).</li>
       <li>If you open a partner recommendation, you leave Tripveller and that partner’s own privacy policy applies.</li>
@@ -135,12 +135,25 @@
       The camera is used only when you tap “Scan passport”, to read the two machine-readable lines at the bottom of your passport photo page. Recognition runs entirely on your device: on iPhone and iPad with Apple’s built-in Vision text recognition, and on Android with the open-source Tesseract OCR engine bundled in the app. The scanner makes no network requests and sends nothing to us, Google, Apple or anyone else: no images, no recognised text and no diagnostic or usage data. No photo is taken, saved or uploaded; camera frames are processed in memory and discarded. You review and edit every field before anything is saved, and you can always type the details instead. Tripveller does not record audio and does not read the passport chip (NFC).
     </p>
 
+    <h3>3.4b Qibla and approximate location (optional)</h3>
+    <p>
+      Qibla direction is free. When you tap Find qibla, Tripveller may ask your phone for your approximate location once, only while that screen is open, so it can work out the direction on your device. That reading is not stored in your travel profile, not uploaded, and not sent to Tripveller or to a location server of ours. You can instead choose a city, airport or country and allow no location. The compass uses your phone’s motion and magnetic sensors and can work offline. Tripveller shows direction only; it does not give prayer times or religious advice.
+    </p>
+    <p>
+      Tripveller does not continuously track your device location and does not log GPS in the background.
+    </p>
+
+    <h3>3.4c Just Landed — optional alarm in Clock</h3>
+    <p>
+      An optional Just Landed control can open your phone’s Clock app with an alarm time filled in. You confirm (or cancel) the alarm in Clock. Tripveller does not set an alarm by itself, does not read your other alarms, and does not collect alarm data. On Android this uses the SET_ALARM permission so the Clock app can be opened with a prefilled alarm.
+    </p>
+
     <h3>3.5 Purchases (Tripveller Pro)</h3>
     <p>
       If you subscribe to Tripveller Pro, Apple App Store or Google Play processes the payment. We use RevenueCat to manage entitlements. In connection with that, we may process:
     </p>
     <ul>
-      <li>An anonymous app user / purchase identifier</li>
+      <li>A purchase / app-user identifier used to recognise the subscription on this installation (pseudonymous, not your name or email)</li>
       <li>Subscription product, status, renewal, and expiration information</li>
       <li>Platform (Apple or Google) and related purchase metadata needed to unlock Pro features</li>
     </ul>
@@ -217,10 +230,13 @@
     <p>
       Used only as described in section 3.9, and only where usage counts are on, outside the European Economic Area, the United Kingdom and Switzerland. Google processes this data as our service provider. This is not used in the EEA, the UK or Switzerland, or when we cannot tell your region.
     </p>
+    <p>
+      On Android, the package may include the Privacy Sandbox attribution permission (<code>ACCESS_ADSERVICES_ATTRIBUTION</code>) used with Google’s measurement stack for Firebase Analytics. This is not an Advertising ID permission. The app does not include the Advertising ID permissions (<code>AD_ID</code> / <code>ACCESS_ADSERVICES_AD_ID</code>).
+    </p>
 
     <h3>5.2 RevenueCat, Apple, and Google Play</h3>
     <p>
-      Used for subscription management and payment processing for Tripveller Pro. RevenueCat receives anonymous identifiers and purchase history needed for entitlements. Apple and Google process payments under their own policies.
+      Used for subscription management and payment processing for Tripveller Pro. RevenueCat receives a purchase identifier and purchase history needed for entitlements. That identifier is pseudonymous. Apple and Google process payments under their own policies. We do not receive your full payment card number.
     </p>
 
     <h3>5.3 OpenStreetMap</h3>
@@ -273,7 +289,7 @@
     <ul>
       <li><strong>Email us</strong> at <a href="mailto:privacy@tripveller.com">privacy@tripveller.com</a> to access, correct, or delete personal information we hold about you from support correspondence, subject to legal exceptions.</li>
       <li><strong>Your on-device data:</strong> view, edit or delete your passport and trip details in the app at any time (Your travel profile → Delete all details). Because we never receive this data, we cannot access or delete it for you — it is fully under your control on your device.</li>
-      <li><strong>Permissions:</strong> camera (only for scanning), notifications (only for reminders) and Face ID / biometrics (only for the optional lock) are each optional and can be turned off in your device settings. Tripveller works without them; you can always type details by hand.</li>
+      <li><strong>Permissions:</strong> camera (only for scanning), notifications (only for reminders), Face ID / biometrics (only for the optional lock), approximate location (only if you tap Find qibla and allow it), and opening Clock with a prefilled alarm (only if you use that Just Landed control) are each optional and can be refused or turned off in your device settings. Tripveller works without them.</li>
       <li><strong>Crash reports:</strong> turn them off in the app under Settings → Privacy → “Send crash reports”.</li>
       <li><strong>Usage counts:</strong> where they are collected, turn them off in the app under Settings → Privacy → "Usage counts". In the EEA, the UK and Switzerland, and if we cannot tell your region, usage counts with Google Firebase Analytics are not collected.</li>
       <li><strong>Subscriptions:</strong> manage or cancel Tripveller Pro in your Apple ID or Google Play subscription settings.</li>

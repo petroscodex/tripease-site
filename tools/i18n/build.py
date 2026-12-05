@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parents[2]
 I18N = ROOT / "i18n"
 SITE = "https://tripveller.com"
 # English source pages that have translations. Add more as their strings get translated.
-PAGES = ["index.html", "guide/index.html", "arrival-forms.html", "arrival/index.html"] + sorted(
+PAGES = ["index.html", "guide/index.html", "arrival-forms.html", "arrival/index.html", "creators/index.html"] + sorted(
     str(p.relative_to(ROOT)) for p in [*ROOT.glob("arrival-*.html"), *ROOT.glob("arrival/*/index.html")]
     if p.name != "arrival-forms.html")
 LANGS = {  # url folder: (BCP-47 code, menu label, html lang attribute)
@@ -69,10 +69,11 @@ LANG_CSS = set(OPTIONAL)
 # English-only pages that still get the language menu (header and footer), with links to each language's home page.
 STATIC_EN = ["press.html", "404.html", "tipping/index.html", "plugs/index.html", "local-apps/index.html"]
 RTL = {"ar", "ur"}  # right-to-left: the build adds dir="rtl" and /rtl.css
-# Pages that exist in one language only (besides PAGES). Arabic also has the land page, the help page and
-# the creators page. The legal pages (privacy, terms) stay English until a lawyer or native speaker has checked a translation.
-EXTRA = {"ar": ["land/index.html", "help.html", "creators/index.html"],
-         "pt-br": ["land/index.html", "help.html", "creators/index.html"]}
+# Pages that exist in some languages only (besides PAGES). Arabic and Brazilian Portuguese also have
+# the land page and the help page. creators/ is in PAGES, so every language has it. The legal pages
+# (privacy, terms) stay English until a lawyer or native speaker has checked a translation.
+EXTRA = {"ar": ["land/index.html", "help.html"],
+         "pt-br": ["land/index.html", "help.html"]}
 ALL_PAGES = PAGES + list(dict.fromkeys(p for ps in EXTRA.values() for p in ps if p not in PAGES))  # each extra page once, even if several languages have it
 
 

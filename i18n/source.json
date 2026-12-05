@@ -182,7 +182,6 @@
   ],
   "Guide": [
    "index.html",
-   "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
@@ -2073,7 +2072,6 @@
    "guide/index.html"
   ],
   "Home": [
-   "guide/index.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
@@ -2566,9 +2564,6 @@
   "Phone frames on this page are real Android screens from the app. Some still-lifes and card art are illustrations created with AI (Created with Grok Imagine for Petros Codex).": [
    "guide/index.html"
   ],
-  "› Guide": [
-   "guide/index.html"
-  ],
   "A guide to the Tripveller app: how you start, how a trip is built, booking links, the stamp map, Globe, Qibla, your travel profile, local services and Pro.": [
    "guide/index.html"
   ],
@@ -2578,7 +2573,6 @@
    "creators/index.html"
   ],
   "Breadcrumb": [
-   "guide/index.html",
    "arrival/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
@@ -5466,6 +5460,18 @@
    "creators/index.html"
   ],
   "How to work with Tripveller as a creator: choose cash affiliate rewards or free Pro months. Clear rules, honest disclosure.": [
+   "creators/index.html"
+  ],
+  "The app guide": [
+   "creators/index.html"
+  ],
+  "Use it now": [
+   "creators/index.html"
+  ],
+  "The <a>guide to Tripveller</a> is a product runthrough of how the app is laid out. It is live. You can open it now and share the link: how a trip is built, where official links sit, and what the stamp map, globe, Qibla, profile and Pro screens are for.": [
+   "creators/index.html"
+  ],
+  "<a>Open the guide</a>": [
    "creators/index.html"
   ]
  },
