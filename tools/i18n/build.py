@@ -122,6 +122,18 @@ KEEP = re.compile(r"^(?:[A-Z]{3}(?: · [A-Z]{3})*|" + SOCIAL + r"(?: · " + SOCI
 LANG_UI = ("lang", "foot-langs", "lang-btn")  # the language menu itself is never translated
 
 
+ENGLISH_ONLY_ATTR = "data-english-only"  # links that exist only on the English site (e.g. the English-only Updates page)
+
+
+def english_only_parent(el) -> bool:
+    return any(p.has_attr(ENGLISH_ONLY_ATTR) for p in el.parents if getattr(p, "has_attr", None))
+
+
+def english_only(el) -> bool:
+    """True for an element marked data-english-only, or inside one: it is left out of translations."""
+    return any(p.has_attr(ENGLISH_ONLY_ATTR) for p in [el, *el.parents] if getattr(p, "has_attr", None))
+
+
 def norm(s: str) -> str:
     return " ".join(s.split())
 
@@ -178,7 +190,7 @@ def restore_attrs(src_el, frag) -> bool:
 def segments(doc: BeautifulSoup):
     """Innermost text-holding blocks, in document order."""
     for el in doc.find_all(SEG):
-        if el.find_parent(["script", "style"]) or el.find(BLOCK) or in_lang_ui(el):
+        if el.find_parent(["script", "style"]) or el.find(BLOCK) or in_lang_ui(el) or english_only(el):
             continue
         if el.name == "a" and el.find_parent(BLOCK):
             continue
@@ -193,7 +205,7 @@ def loose_texts(doc: BeautifulSoup):
         if any(p.name in BLOCK for p in t.parents if p.name) or t.find_parent("a"):
             continue
         x = norm(t)
-        if not skip(x) and not in_lang_ui(t.parent):
+        if not skip(x) and not in_lang_ui(t.parent) and not english_only(t.parent):
             yield t, x
 
 
@@ -225,7 +237,7 @@ def strings(doc: BeautifulSoup) -> list[str]:
     out = [inner(el) for el in segments(doc)]
     out += [x for _, x in loose_texts(doc)]
     for el in doc.find_all(True):
-        if in_lang_ui(el):
+        if in_lang_ui(el) or english_only(el):
             continue
         out += [norm(el[a]) for a in ATTRS if el.get(a) and not skip_attr(a, norm(el[a]))]
         if el.name == "meta" and any(el.get(k) == v for k, v in META) and el.get("content"):
@@ -469,6 +481,9 @@ def localize_shots(doc: BeautifulSoup, lang: str) -> None:
 def translate_page(page: str, lang: str, tr: dict, missing: set) -> BeautifulSoup:
     doc = soup(ROOT / page)
     code, _, html_lang = LANGS[lang]
+    for el in doc.find_all(attrs={ENGLISH_ONLY_ATTR: True}):
+        if not english_only_parent(el):
+            el.decompose()
 
     def t(s: str) -> str:
         if s in tr:
