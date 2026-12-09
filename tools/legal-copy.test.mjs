@@ -82,6 +82,7 @@ test("published HTML keeps Plausible and Umami and has no emrldco loader", () =>
     if (text.includes("emrldco.com")) misses.push(`${rel}: emrldco.com`);
     if (!text.includes("https://plausible.io/js/pa-yEmekLdA3Vcj9GWeRgyBh.js")) misses.push(`${rel}: missing Plausible`);
     if (!text.includes("https://cloud.umami.is/script.js")) misses.push(`${rel}: missing Umami`);
+    if (!text.includes("https://tripveller-analytics-trial.apptripease.workers.dev/tv.js")) misses.push(`${rel}: missing Petros Codex collector`);
     if (!text.includes('data-website-id="6e3b5dc3-0353-4ecc-9f30-58a6b7cd4384"')) misses.push(`${rel}: missing Umami id`);
   }
   assert.deepEqual(misses, []);
