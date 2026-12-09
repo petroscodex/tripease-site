@@ -105,6 +105,27 @@
 }
 </style>
 
+
+  <!-- OneSignal web push SDK (public app ID). Custom Code integration: prompt behaviour is set here, not in the dashboard.
+       No prompt is configured, so nothing asks for notification permission on page load.
+       The subscribe click is what asks, and only if Push notifications is ticked.
+       Service worker lives under /push/onesignal/ so it does not control the site root. -->
+  <script>window.TRIPVELLER_ONESIGNAL_APP_ID = "0172aef9-077b-448f-bbfa-e98454fe76b9";</script>
+  <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+  <script>
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    OneSignalDeferred.push(async function(OneSignal) {
+      try{
+        await OneSignal.init({
+          appId: window.TRIPVELLER_ONESIGNAL_APP_ID,
+          serviceWorkerPath: "push/onesignal/OneSignalSDKWorker.js",
+          serviceWorkerParam: { scope: "/push/onesignal/" }
+        });
+      }catch(err){ window.TRIPVELLER_ONESIGNAL_INIT_ERROR = err; }
+      window.TRIPVELLER_ONESIGNAL = OneSignal;
+    });
+  </script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -215,7 +236,69 @@
       }
       push.addEventListener("change",sync);news.addEventListener("change",sync);
       email.addEventListener("input",function(){if(noteFor==="email"&&email.value.trim()){email.removeAttribute("aria-invalid");setNote("");}});
-      // Design draft only: never submits, stores or sends anything, and never asks for notification permission.
+      // Newsletter: a hidden form posts the email to the Kit form "Tripveller weekly newsletter"
+      // (Kit form id 10308095, from the Kit form builder URL /forms/designers/10308095/edit).
+      // It posts to the Kit form endpoint, not the Kit API, so the form's double opt-in applies.
+      // The post goes into a hidden iframe, so the page does not navigate away.
+      var KIT_FORM_ID = "10308095";
+
+      var kitFrame = document.createElement("iframe");
+      kitFrame.name = "nsb-kit-frame";
+      kitFrame.title = "Newsletter confirmation";
+      kitFrame.hidden = true;
+      kitFrame.setAttribute("aria-hidden","true");
+      kitFrame.setAttribute("tabindex","-1");
+      box.appendChild(kitFrame);
+
+      var kitForm = document.createElement("form");
+      kitForm.method = "post";
+      kitForm.action = "https://app.kit.com/forms/" + encodeURIComponent(KIT_FORM_ID) + "/subscriptions";
+      kitForm.target = "nsb-kit-frame";
+      kitForm.hidden = true;
+      var kitEmail = document.createElement("input");
+      kitEmail.type = "email";
+      kitEmail.name = "email_address";
+      kitForm.appendChild(kitEmail);
+      box.appendChild(kitForm);
+
+      function postToKit(v){
+        kitEmail.value = v;
+        kitForm.submit();
+      }
+
+      // Push: called synchronously from the Subscribe click so the browser still treats it as a user gesture.
+      // done(state): "granted" | "denied" | "default" | "unsupported" | "error"
+      function requestPushFromClick(done){
+        var finished=false;
+        function finish(state){ if(finished)return; finished=true; done(state); }
+        if(!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)){ finish("unsupported"); return; }
+        if(Notification.permission==="denied"){ finish("denied"); return; }
+        if(window.TRIPVELLER_ONESIGNAL_INIT_ERROR){ finish("error"); return; }
+        // If the SDK never loads (blocked or offline), say so. Cleared once the SDK hands over.
+        var loadTimer=setTimeout(function(){ finish("error"); }, 10000);
+        window.OneSignalDeferred = window.OneSignalDeferred || [];
+        OneSignalDeferred.push(async function(OneSignal) {
+          clearTimeout(loadTimer);
+          try{
+            if(window.TRIPVELLER_ONESIGNAL_INIT_ERROR){ finish("error"); return; }
+            if(!OneSignal.Notifications.isPushSupported()){ finish("unsupported"); return; }
+            await OneSignal.Notifications.requestPermission();
+            finish(Notification.permission);
+          }catch(err){ finish("error"); }
+        });
+      }
+
+      function showResult(pushState, newsPosted){
+        var parts=[];
+        if(newsPosted){ parts.push("Check your email to confirm the weekly newsletter."); }
+        if(pushState==="granted"){ parts.push("Push notifications are on for this browser."); }
+        else if(pushState==="denied"){ parts.push("Push notifications are blocked for this site in your browser. You can allow them in your browser settings."); }
+        else if(pushState==="default"){ parts.push("If your browser asks, allow notifications for the heads-up."); }
+        else if(pushState==="unsupported"){ parts.push("This browser does not support push notifications, so no heads-up was set up."); }
+        else if(pushState==="error"){ parts.push("Push notifications could not be set up just now. Please try again later."); }
+        setNote(parts.join(" "), pushState==="error"||pushState==="unsupported"||pushState==="denied" ? "warn" : "ok");
+      }
+
       form.addEventListener("submit",function(e){
         e.preventDefault();
         if(!push.checked&&!news.checked){setNote("Choose push, the weekly newsletter, or both.","choose");return;}
@@ -227,7 +310,17 @@
             return;
           }
         }
-        email.removeAttribute("aria-invalid");setNote("");
+        email.removeAttribute("aria-invalid");
+
+        var newsPosted=false;
+        if(news.checked){ postToKit(email.value.trim()); newsPosted=true; }
+
+        if(push.checked){
+          if(newsPosted){ setNote("Check your email to confirm the weekly newsletter.", "ok"); }
+          requestPushFromClick(function(state){ showResult(state, newsPosted); });
+          return;
+        }
+        showResult(null, newsPosted);
       });
       sync();
     })();
