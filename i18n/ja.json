@@ -1252,7 +1252,8 @@
     "The app guide": "アプリガイド",
     "Use it now": "今すぐ使えます",
     "The <a>guide to Tripveller</a> is a product runthrough of how the app is laid out. It is live. You can open it now and share the link: how a trip is built, where official links sit, and what the stamp map, globe, Qibla, profile and Pro screens are for.": "<a>Tripveller のガイド</a>は、アプリの画面がどう並んでいるかを通して見る製品ガイドです。すでに公開されています。今すぐ開いて、リンクを共有できます。旅行の作り方、公式リンクの位置、スタンプマップ、地球、Qibla（キブラ）、プロフィール、Pro の各画面が何のためかを説明しています。",
-    "<a>Open the guide</a>": "<a>ガイドを開く</a>"
+    "<a>Open the guide</a>": "<a>ガイドを開く</a>",
+    "Coming in January.": "1月に登場予定。"
   },
   "js": {
     "playVideo": "動画を再生",

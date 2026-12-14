@@ -1408,7 +1408,8 @@
     "The app guide": "ऐप गाइड",
     "Use it now": "अभी इस्तेमाल करें",
     "The <a>guide to Tripveller</a> is a product runthrough of how the app is laid out. It is live. You can open it now and share the link: how a trip is built, where official links sit, and what the stamp map, globe, Qibla, profile and Pro screens are for.": "<a>Tripveller की गाइड</a> ऐप की बनावट का एक उत्पाद-गाइड है। यह अभी उपलब्ध है। आप इसे अभी खोल सकते हैं और लिंक साझा कर सकते हैं: यात्रा कैसे बनती है, आधिकारिक लिंक कहाँ रहते हैं, और स्टैम्प मैप, ग्लोब, Qibla, प्रोफ़ाइल और Pro की स्क्रीन किस काम की हैं।",
-    "<a>Open the guide</a>": "<a>गाइड खोलें</a>"
+    "<a>Open the guide</a>": "<a>गाइड खोलें</a>",
+    "Coming in January.": "जनवरी में आ रहा है।"
   },
   "js": {
     "playVideo": "वीडियो चलाएँ",

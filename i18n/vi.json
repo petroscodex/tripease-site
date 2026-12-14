@@ -1256,7 +1256,8 @@
     "The app guide": "Hướng dẫn ứng dụng",
     "Use it now": "Dùng được ngay",
     "The <a>guide to Tripveller</a> is a product runthrough of how the app is laid out. It is live. You can open it now and share the link: how a trip is built, where official links sit, and what the stamp map, globe, Qibla, profile and Pro screens are for.": "<a>Hướng dẫn Tripveller</a> là một lượt xem cách ứng dụng được bố trí. Trang này đã có. Bạn có thể mở ngay và chia sẻ liên kết: một chuyến đi được dựng thế nào, liên kết chính thức nằm ở đâu, và màn hình bản đồ con dấu, quả địa cầu, Qibla, hồ sơ cùng Pro dùng để làm gì.",
-    "<a>Open the guide</a>": "<a>Mở hướng dẫn</a>"
+    "<a>Open the guide</a>": "<a>Mở hướng dẫn</a>",
+    "Coming in January.": "Ra mắt vào tháng 1."
   },
   "js": {
     "playVideo": "Phát video",

@@ -1408,7 +1408,8 @@
     "The app guide": "Гид по приложению",
     "Use it now": "Можно пользоваться сейчас",
     "The <a>guide to Tripveller</a> is a product runthrough of how the app is laid out. It is live. You can open it now and share the link: how a trip is built, where official links sit, and what the stamp map, globe, Qibla, profile and Pro screens are for.": "<a>Гид по Tripveller</a> — это обзор того, как устроено приложение. Он уже опубликован. Его можно открыть сейчас и отправить ссылку: как собирается поездка, где лежат официальные ссылки и для чего экраны карты штампов, глобуса, Qibla, профиля и Pro.",
-    "<a>Open the guide</a>": "<a>Открыть гид</a>"
+    "<a>Open the guide</a>": "<a>Открыть гид</a>",
+    "Coming in January.": "Выход в январе."
   },
   "js": {
     "playVideo": "Воспроизвести видео",
