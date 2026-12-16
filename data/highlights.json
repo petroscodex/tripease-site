@@ -1,0 +1,17 @@
+{
+  "_note": "Homepage highlights ticker. Add or remove items here; the first-page ticker reads this file. Items with an ends date in the past are hidden automatically. tone: note | warn. Do not put held drafts here until they are cleared to publish.",
+  "updated": "2026-12-16",
+  "items": [
+    {
+      "id": "kr-e-arrival-suspend-2026-12",
+      "kicker": "South Korea",
+      "title": "e-Arrival Card suspended until 6 January 2027",
+      "summary": "The online card is unavailable for maintenance from 22:30 on 14 December 2026 until 6 January 2027. Fill in a paper arrival card on your flight or when you arrive.",
+      "href": "https://www.e-arrivalcard.go.kr/",
+      "hrefLabel": "Official e-Arrival Card site",
+      "tone": "warn",
+      "starts": "2026-12-14",
+      "ends": "2027-01-06"
+    }
+  ]
+}
