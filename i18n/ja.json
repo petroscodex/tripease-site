@@ -1302,7 +1302,11 @@
     "e‑Arrival Card suspended until 6 January 2027": "e‑Arrival Card は2027年1月6日まで停止",
     "Air home with a France trip card, Schengen 90/180 days, “Where else can I go?”, and Top destinations.": "空路のホーム。フランスの旅行カード、シェンゲン90/180日、「ほかにどこへ行ける？」、人気の目的地。",
     "Air home from the Tripveller 1.0 app.": "空路のホーム。Tripveller 1.0 アプリより。",
-    "Find a crossing from the Tripveller 1.0 app. Counts on the still are what the app showed that day, not a promise of a fixed total.": "国境を探す。Tripveller 1.0 静止画より。画面上の件数は、その日アプリが表示した数であり、固定の総数を約束するものではありません。"
+    "Find a crossing from the Tripveller 1.0 app. Counts on the still are what the app showed that day, not a promise of a fixed total.": "国境を探す。Tripveller 1.0 静止画より。画面上の件数は、その日アプリが表示した数であり、固定の総数を約束するものではありません。",
+    "Welcome": "ようこそ",
+    "The Tripveller welcome screen: a plane climbing over a golden airport at sunset, with Fly and the Tap to begin button": "Tripveller のようこそ画面。夕焼けの金色の空港の上空を上昇する飛行機と、「飛ぶ」「タップして開始」ボタン",
+    "The Tripveller Home screen with an upcoming France trip, Visa and forms, the Schengen 90/180 days counter, and Where else can I go?": "Tripveller のホーム画面。近日出発のフランス旅行、ビザと書類、シェンゲン 90/180 日カウンター、「ほかにどこへ行ける？」",
+    "The Stamp map on a warm evening desk, with 10 countries shaded on the world map, country flags, Globe, Add a country and Import stamps": "夕方の暖かい机の上のスタンプマップ。世界地図で 10 か国が色付き、国旗、地球儀、国を追加、スタンプを読み込む"
   },
   "js": {
     "playVideo": "動画を再生",
