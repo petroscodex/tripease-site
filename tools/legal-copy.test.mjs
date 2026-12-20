@@ -72,7 +72,7 @@ test("status loader does not invent a date or leave a failed fetch on Loading", 
   assert.doesNotMatch(JSON.stringify(data), /\[DATE\]/);
 });
 
-test("published HTML keeps Plausible and Umami and has no emrldco loader", () => {
+test("published HTML keeps Umami Cloud and Cairn, has no Plausible and no emrldco loader", () => {
   const html = walk(root).filter((file) => file.endsWith(".html"));
   assert.ok(html.length > 100);
   const misses = [];
@@ -80,7 +80,7 @@ test("published HTML keeps Plausible and Umami and has no emrldco loader", () =>
     const text = fs.readFileSync(file, "utf8");
     const rel = path.relative(root, file);
     if (text.includes("emrldco.com")) misses.push(`${rel}: emrldco.com`);
-    if (!text.includes("https://plausible.io/js/pa-yEmekLdA3Vcj9GWeRgyBh.js")) misses.push(`${rel}: missing Plausible`);
+    if (/plausible/i.test(text)) misses.push(`${rel}: Plausible reference`);
     if (!text.includes("https://cloud.umami.is/script.js")) misses.push(`${rel}: missing Umami`);
     if (!text.includes("https://tripveller-analytics-trial.apptripease.workers.dev/tv.js")) misses.push(`${rel}: missing Petros Codex collector`);
     if (!text.includes('data-website-id="6e3b5dc3-0353-4ecc-9f30-58a6b7cd4384"')) misses.push(`${rel}: missing Umami id`);
@@ -121,7 +121,9 @@ test("English pages do not keep the absolute claims this fix removes", () => {
   const privacy = fs.readFileSync(path.join(root, "privacy.html"), "utf8");
   assert.match(privacy, /does not claim that no personal data is processed/);
   assert.match(privacy, /section 5\.4a/);
-  assert.match(privacy, /https:\/\/plausible\.io\/data-policy/);
+  assert.doesNotMatch(privacy, /plausible/i);
+  assert.match(privacy, /Umami Cloud and Cairn/);
+  assert.match(privacy, /https:\/\/www\.cloudflare\.com\/privacypolicy\//);
   assert.match(privacy, /https:\/\/umami\.is\/privacy/);
   const home = fs.readFileSync(path.join(root, "index.html"), "utf8");
   assert.match(home, /does not promise an Apple trial/);

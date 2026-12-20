@@ -8,4 +8,4 @@ Public landing page, privacy policy, and terms of use for [Tripveller](https://t
 
 Hosted on GitHub Pages from the `main` branch (root).
 
-**Analytics:** cookieless Plausible Analytics on every page. Tag locations, setup and UTM notes are in [docs/analytics.md](docs/analytics.md).
+**Analytics:** Umami Cloud and the first-party Cairn collector on every page; no other analytics script. Tag locations, setup and UTM notes are in [docs/analytics.md](docs/analytics.md).
