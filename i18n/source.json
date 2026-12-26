@@ -9,6 +9,7 @@
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -37,14 +38,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "How it works": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -72,14 +73,14 @@
    "arrival/thailand/index.html",
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
-   "land/index.html",
-   "creators/index.html"
+   "land/index.html"
   ],
   "Arrival guides": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -108,8 +109,7 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Land &amp; Sea": [
    "index.html",
@@ -150,6 +150,7 @@
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -177,48 +178,14 @@
    "arrival/thailand/index.html",
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
-   "land/index.html",
-   "creators/index.html"
-  ],
-  "Guide": [
-   "index.html",
-   "arrival-forms.html",
-   "arrival/index.html",
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-australia-eta.html",
-   "arrival-canada-eta.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-korea-k-eta.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-nzeta.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html",
-   "arrival-uk-eta.html",
-   "arrival-us-esta.html",
-   "arrival-visit-japan-web.html",
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html",
-   "land/index.html",
-   "creators/index.html"
+   "land/index.html"
   ],
   "Help": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -246,14 +213,14 @@
    "arrival/thailand/index.html",
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
-   "land/index.html",
-   "creators/index.html"
+   "land/index.html"
   ],
-  "Get the app": [
+  "Coming soon": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -282,14 +249,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "One journey. Endless stories.": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -318,8 +285,7 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Arrive <em>prepared.</em>": [
    "index.html"
@@ -327,14 +293,42 @@
   "Entry forms, visa steps and border crossings for your passport, by air, land and sea. Always linked to the official source, in your language.": [
    "index.html"
   ],
-  "Join the early list": [
+  "See pricing": [
    "index.html"
   ],
   "See how it works ↓": [
    "index.html"
   ],
-  "Coming soon to Android and iOS": [
-   "index.html"
+  "Coming soon to iPhone, iPad and Android.": [
+   "index.html",
+   "arrival-all-indonesia-arrival-card.html",
+   "arrival-australia-eta.html",
+   "arrival-canada-eta.html",
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html",
+   "arrival-korea-k-eta.html",
+   "arrival-malaysia-mdac.html",
+   "arrival-nzeta.html",
+   "arrival-philippines-etravel.html",
+   "arrival-singapore-sg-arrival-card.html",
+   "arrival-thailand-tdac.html",
+   "arrival-uk-eta.html",
+   "arrival-us-esta.html",
+   "arrival-visit-japan-web.html",
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html",
+   "help.html"
   ],
   "<span>Air</span>": [
    "index.html"
@@ -343,6 +337,18 @@
    "index.html"
   ],
   "<span>Ferries</span>": [
+   "index.html"
+  ],
+  "Travel note · South Korea": [
+   "index.html"
+  ],
+  "e‑Arrival Card suspended until 6 January 2027": [
+   "index.html"
+  ],
+  "The online card is unavailable for maintenance from 22:30 on 14 December 2026 until 6 January 2027. Fill in a paper arrival card on your flight or when you arrive.": [
+   "index.html"
+  ],
+  "<a>Official e‑Arrival Card site <span>↗</span></a>": [
    "index.html"
   ],
   "Three ways to travel. <u>One app.</u>": [
@@ -393,10 +399,7 @@
   "Sail Easy": [
    "index.html"
   ],
-  "Ferry and cruise routes and ports": [
-   "index.html"
-  ],
-  "Cruise routes are part of the package": [
+  "Ferry routes and cruise ports, including 186 cruise ports": [
    "index.html"
   ],
   "Documents for sea-border crossings": [
@@ -408,28 +411,65 @@
   "Your trip, <u>in your language</u>": [
    "index.html"
   ],
-  "These frames are English captures from the Android app on 28 November 2026. In the app, the screens follow the language you choose: 20 languages at launch.": [
+  "These frames are real Tripveller 1.0 app screens. In the app, the screens follow the language you choose: 21 languages at launch.": [
    "index.html"
   ],
-  "Where to next?": [
+  "Welcome": [
    "index.html"
   ],
-  "Book a flight": [
+  "Home": [
+   "index.html",
+   "arrival/index.html",
+   "arrival-all-indonesia-arrival-card.html",
+   "arrival-australia-eta.html",
+   "arrival-canada-eta.html",
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html",
+   "arrival-korea-k-eta.html",
+   "arrival-malaysia-mdac.html",
+   "arrival-nzeta.html",
+   "arrival-philippines-etravel.html",
+   "arrival-singapore-sg-arrival-card.html",
+   "arrival-thailand-tdac.html",
+   "arrival-uk-eta.html",
+   "arrival-us-esta.html",
+   "arrival-visit-japan-web.html",
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html",
+   "land/index.html"
+  ],
+  "Stamp map": [
+   "index.html",
+   "guide/index.html"
+  ],
+  "Smart Drop Box": [
    "index.html"
   ],
-  "Book a stay": [
+  "Paste text": [
    "index.html"
   ],
-  "Book a stay at night": [
+  "Travel Wallet text": [
    "index.html"
   ],
-  "Settings": [
+  "Tripveller Pro": [
+   "index.html",
+   "guide/index.html"
+  ],
+  "Pro Active": [
    "index.html"
   ],
-  "Privacy and terms": [
-   "index.html"
-  ],
-  "The travel photos above are illustrations created with AI (Created with Grok Imagine). The phone frames in this section are real Android screens, not illustrations.": [
+  "The travel photos above are illustrations created with AI (Created with Grok Imagine). The phone frames in this section are real Tripveller 1.0 app screens, not illustrations.": [
    "index.html"
   ],
   "Built on <u>official sources</u>": [
@@ -478,10 +518,6 @@
   ],
   "Details for over 1,100 airports, with official terminal maps for over 180 of them.": [
    "index.html"
-  ],
-  "Stamp map": [
-   "index.html",
-   "guide/index.html"
   ],
   "Every trip you finish adds a stamp, for each passport: a lifelong record of where you've been.": [
    "index.html"
@@ -537,8 +573,9 @@
   "Reminders for required forms": [
    "index.html"
   ],
-  "Qibla direction in Settings": [
-   "index.html"
+  "Compass (Qibla and Places)": [
+   "index.html",
+   "guide/index.html"
   ],
   "Your stamp map": [
    "index.html"
@@ -552,13 +589,6 @@
   "Your data stays on your phone": [
    "index.html"
   ],
-  "Start free": [
-   "index.html"
-  ],
-  "Tripveller Pro": [
-   "index.html",
-   "guide/index.html"
-  ],
   "US$29.99 <span>per year</span>": [
    "index.html"
   ],
@@ -568,10 +598,13 @@
   "Up to 10 travellers, up to 3 passports each, with the best one picked per country": [
    "index.html"
   ],
-  "Unlimited trips": [
+  "Unlimited trips and multi-stop planning": [
    "index.html"
   ],
-  "Calendar import": [
+  "Smart Drop Box: paste text, choose a file, or Share from Mail or Gmail": [
+   "index.html"
+  ],
+  "Offline Travel Wallet, with a text viewer and Copy text": [
    "index.html"
   ],
   "Import trips from booking confirmations, which may only work for some bookings": [
@@ -583,7 +616,7 @@
   "Form helper, copy only: you submit on the official site. Some forms or sites do not allow a helper": [
    "index.html"
   ],
-  "Offline travel wallet": [
+  "Schengen 90/180 day counter": [
    "index.html"
   ],
   "Home Screen widget and Lock Screen countdown": [
@@ -592,19 +625,13 @@
   "Reminders when optional forms open": [
    "index.html"
   ],
-  "Schengen 90/180 day counter": [
-   "index.html"
-  ],
   "Every local service per country": [
    "index.html"
   ],
   "Landing weather": [
    "index.html"
   ],
-  "Get Pro at launch": [
-   "index.html"
-  ],
-  "The US$ figures on this page are the United States Google Play list prices: US$4.99 a month and US$29.99 a year. Compared with each other, the yearly list price is about half of twelve monthly list prices. The price you pay, and whether a free trial applies, are whatever your Apple App Store or Google Play checkout shows for your account, region and currency. On Google Play, a 14-day free trial is offered only to eligible customers who have never subscribed. This page does not state an Apple price and does not promise an Apple trial. Subscriptions renew until you cancel in your Apple ID or Google Play account, in time for that store's rules to stop the next charge. There is no promise that a launch price lasts. Land &amp; Sea is free in the main app.": [
+  "The US$ figures on this page are the United States Google Play list prices: US$4.99 a month and US$29.99 a year. Compared with each other, the yearly list price is about half of twelve monthly list prices. The price you pay, and whether a free trial applies, are whatever your Apple App Store or Google Play checkout shows for your account, region and currency. A 14-day free trial is offered on the Yearly plan only, to eligible customers who have never subscribed. Monthly and Weekly plans do not include a free trial. This page does not state an Apple price and does not promise an Apple trial. Subscriptions renew until you cancel in your Apple ID or Google Play account, in time for that store's rules to stop the next charge. There is no promise that a launch price lasts. Land &amp; Sea is free in the main app.": [
    "index.html"
   ],
   "If Pro ends, you keep the free app. Anything you made with Pro stays visible but read-only until you subscribe again, and nothing is deleted.": [
@@ -660,7 +687,7 @@
   "What's free and what's in Pro?": [
    "index.html"
   ],
-  "Free gives you entry rules and official links for any passport, reminders for required forms, Land &amp; Sea (land, ferry and sea crossings), Qibla direction in Settings, the stamp map, 1 traveller with 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. A trip can include unlimited legs, and a multi-leg trip still counts as one Free slot. Typing a trip by hand stays free. Pro (United States Google Play list price US$4.99 a month or US$29.99 a year; a 14-day Google Play trial only for an eligible customer who has never subscribed) adds unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import, importing a trip from a booking confirmation (this may only work for some bookings), a customisable checklist, the copy-only form helper, the offline wallet, the Home Screen widget and Lock Screen countdown, reminders for optional forms, the Schengen 90/180 counter, every local service per country, and landing weather.": [
+  "Free gives you entry rules and official links for any passport, reminders for required forms, Land &amp; Sea (land, ferry and sea crossings), Compass (Qibla and Places) in Settings, the stamp map, 1 traveller with 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. A trip can include unlimited legs, and a multi-leg trip still counts as one Free slot. Typing a trip by hand stays free. Pro (United States Google Play list price US$4.99 a month or US$29.99 a year; a 14-day free trial on the Yearly plan only, for an eligible customer who has never subscribed; Monthly has no trial) adds unlimited trips and multi-stop planning, up to 10 travellers with up to 3 passports each and the best one picked per country, importing a trip from a booking confirmation (this may only work for some bookings), a customisable checklist, the copy-only form helper, the Smart Drop Box (paste text, choose a file, or Share from Mail or Gmail) and the offline Travel Wallet, where saved text opens in a viewer with Copy text, the Home Screen widget and Lock Screen countdown, reminders for optional forms, the Schengen 90/180 counter, every local service per country, and landing weather.": [
    "index.html"
   ],
   "What is Land &amp; Sea?": [
@@ -682,21 +709,14 @@
   "What else is in the app?": [
    "index.html"
   ],
-  "Details for over 1,100 airports with official terminal maps for over 180, a stamp map for each passport, a free emergency card and driver card, and ride, transit and SIM apps for over 180 countries and territories: 5 per country on Free, all of them on Pro. Settings includes Move to a new phone: export trips and stamps on the old phone and import the file on the new one. Tripveller does not upload that file. The wallet and passport scans stay out of the file. Qibla direction is in Settings and is free.": [
+  "Details for over 1,100 airports with official terminal maps for over 180, a stamp map for each passport, a free emergency card and driver card, and ride, transit and SIM apps for over 180 countries and territories: 5 per country on Free, all of them on Pro. Settings includes Move to a new phone: export trips and stamps on the old phone and import the file on the new one. Tripveller does not upload that file. The wallet and passport scans stay out of the file. Compass (Qibla and Places) is in Settings and is free.": [
    "index.html"
   ],
   "Which languages does it speak?": [
    "index.html"
   ],
-  "Twenty: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu and Filipino.": [
+  "Twenty-one: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu, Filipino and Malay.": [
    "index.html"
-  ],
-  "How do invites work?": [
-   "index.html"
-  ],
-  "Settings has Invite a friend and Have an invite code?. The person who shares gets one free month of Pro for each friend who starts a paid subscription. A trial does not count. The reward is capped at 6 a year and is paid after the 14-day refund window. The friend gets only the normal trial.": [
-   "index.html",
-   "help.html"
   ],
   "How does Tripveller make money?": [
    "index.html"
@@ -716,17 +736,12 @@
   "If you buy through this link, Tripveller may earn a commission, at no extra cost to you. SafetyWing's own terms and privacy policy apply. This is not advice that the product is suitable for you, and it does not confirm that a commission programme is currently active.": [
    "index.html"
   ],
-  "Be first through the gate": [
-   "index.html"
-  ],
-  "Coming soon to Android and iOS. <span>We'll email you once, on launch day.</span>": [
-   "index.html"
-  ],
-  "Email address": [
+  "Coming in January.": [
    "index.html",
-   "guide/index.html",
-   "arrival-forms.html",
-   "arrival/index.html",
+   "help.html"
+  ],
+  "<a>See pricing</a>": [
+   "index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -753,30 +768,12 @@
    "arrival/south-korea/index.html",
    "arrival/thailand/index.html",
    "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html",
-   "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "arrival/united-states/index.html"
   ],
-  "Phone": [
+  "App Store": [
    "index.html"
   ],
-  "Android": [
-   "index.html"
-  ],
-  "iPhone": [
-   "index.html"
-  ],
-  "Both": [
-   "index.html"
-  ],
-  "Notify me": [
-   "index.html"
-  ],
-  "App Store · coming soon": [
-   "index.html"
-  ],
-  "Google Play · coming soon": [
+  "Google Play": [
    "index.html"
   ],
   "“We are detail-oriented solvers of problems; we provide apps that work well and provide tangible benefits.” <span>Petros Codex</span>": [
@@ -784,6 +781,7 @@
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -812,14 +810,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>How it works</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -848,14 +846,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>Pricing</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -884,8 +882,7 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>Land &amp; Sea</a>": [
    "index.html",
@@ -927,6 +924,7 @@
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -955,8 +953,7 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>Plug types</a>": [
    "index.html",
@@ -1068,6 +1065,7 @@
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1096,14 +1094,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>Japan arrival guide</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1132,14 +1130,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>Thailand arrival guide</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1168,14 +1166,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>South Korea arrival guide</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1204,14 +1202,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>All arrival guides</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1240,14 +1238,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>Help centre</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1276,50 +1274,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
-  ],
-  "<a>App guide</a>": [
-   "index.html",
-   "guide/index.html",
-   "arrival-forms.html",
-   "arrival/index.html",
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-australia-eta.html",
-   "arrival-canada-eta.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-korea-k-eta.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-nzeta.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html",
-   "arrival-uk-eta.html",
-   "arrival-us-esta.html",
-   "arrival-visit-japan-web.html",
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html",
-   "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>What's new</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1348,14 +1310,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>Privacy policy</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1384,14 +1346,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>Terms of use</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1420,14 +1382,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
-  "Be first to land": [
+  "Coming soon to iPhone, iPad and Android. <a>See pricing</a>": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1456,82 +1418,9 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
-  "Opening soon": [
-   "index.html",
-   "guide/index.html",
-   "arrival-forms.html",
-   "arrival/index.html",
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-australia-eta.html",
-   "arrival-canada-eta.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-korea-k-eta.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-nzeta.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html",
-   "arrival-uk-eta.html",
-   "arrival-us-esta.html",
-   "arrival-visit-japan-web.html",
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html",
-   "land/index.html",
-   "help.html",
-   "creators/index.html"
-  ],
-  "Be first to land: one email on launch day, nothing else. Sign-up opens soon.": [
-   "index.html",
-   "guide/index.html",
-   "arrival-forms.html",
-   "arrival/index.html",
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-australia-eta.html",
-   "arrival-canada-eta.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-korea-k-eta.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-nzeta.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html",
-   "arrival-uk-eta.html",
-   "arrival-us-esta.html",
-   "arrival-visit-japan-web.html",
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html",
-   "land/index.html",
-   "help.html",
-   "creators/index.html"
-  ],
-  "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Android screens.": [
+  "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Tripveller 1.0 app screens.": [
    "index.html"
   ],
   "General information, not legal advice. Rules can change at short notice: confirm with the official authority or your airline before you travel. Tripveller isn't affiliated with any government, never fills in or submits forms for you, and keeps your data on your phone.": [
@@ -1539,6 +1428,7 @@
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1567,14 +1457,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Partner picks are labelled. Tripveller may earn a commission when you book through them, at no extra cost to you. Official visa and arrival-form links are never partner links.": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1603,8 +1493,7 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Entry data: <a>TravelRequirements.info Entry Requirements Dataset</a> (CC BY 4.0). Advisories: Government of Canada. Plug types and emergency numbers: Wikidata (CC0), with plugs checked against IEC World Plugs where noted. Tipping and land-border notes come from the official sources linked beside each note. Pictograms: AIGA/DOT symbols (public domain). Set in Atkinson Hyperlegible Next and Mono by the Braille Institute (<a>SIL Open Font License</a>).": [
    "index.html",
@@ -1646,6 +1535,7 @@
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1674,19 +1564,21 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "<a>support@tripveller.com</a>": [
    "index.html"
   ],
-  "Trial if the store offers it": [
+  "Cruise routes are part of the package": [
+   "index.html"
+  ],
+  "14-day free trial on Yearly": [
    "index.html"
   ],
   "External link": [
    "index.html"
   ],
-  "Tripveller gets you ready for every arrival by air, land and sea: entry forms, visa steps and border crossings, in your language. Coming soon to Android and iOS.": [
+  "Tripveller gets you ready for every arrival by air, land and sea: entry forms, visa steps and border crossings, in your language. Coming soon to iPhone, iPad and Android.": [
    "index.html"
   ],
   "Tripveller: Arrive prepared. Entry forms, visa steps and border crossings by air, land and sea": [
@@ -1697,6 +1589,7 @@
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1725,14 +1618,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Menu": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1761,8 +1654,10 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
+  ],
+  "Travel highlights": [
+   "index.html"
   ],
   "A passenger jet flying over the sea at sunset": [
    "index.html"
@@ -1773,22 +1668,28 @@
   "A passenger ferry crossing open water at golden hour": [
    "index.html"
   ],
-  "The Tripveller start screen, Where to next?, with Plan a trip, Fly, and Land & Sea": [
+  "The Tripveller welcome screen: a plane climbing over a golden airport at sunset, with Fly and the Tap to begin button": [
    "index.html"
   ],
-  "Book a flight, with search sites and official airline links, and a skip bar for the next step": [
+  "The Tripveller Home screen with an upcoming France trip, Visa and forms, the Schengen 90/180 days counter, and Where else can I go?": [
    "index.html"
   ],
-  "Book a stay, with Google Hotels, Booking.com labelled Partner offer, and Airbnb": [
+  "The Stamp map on a warm evening desk, with 10 countries shaded on the world map, country flags, Globe, Add a country and Import stamps": [
    "index.html"
   ],
-  "Book a stay in night mode, with the same stay links": [
+  "The Smart Drop Box sheet in the Travel wallet, with Choose a file and Paste text, and a note that you can Share from Mail or Gmail into Tripveller": [
    "index.html"
   ],
-  "Settings, including Tripveller Pro, Move to a new phone, Qibla direction, Invite a friend, and Email us": [
+  "Paste your confirmation: pasted Air France booking text, Paste from clipboard, and Read details": [
    "index.html"
   ],
-  "Privacy and terms, with crash reports, usage counts, and links to the privacy policy and terms": [
+  "A saved booking confirmation opened as text in the offline Travel Wallet, with a Copy text button": [
+   "index.html"
+  ],
+  "Tripveller Pro plans: Yearly with Best value and a 14-day free trial on yearly, and Monthly": [
+   "index.html"
+  ],
+  "Tripveller Pro Active: every Pro feature is unlocked on this phone, and official links and entry rules stay free for everyone": [
    "index.html"
   ],
   "Billing period": [
@@ -1802,6 +1703,7 @@
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1830,14 +1732,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Tripveller on Instagram (@tripveller)": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1866,14 +1768,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Tripveller on YouTube (@tripvellerapp)": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1902,14 +1804,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Tripveller on X (@Tripveller)": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1938,14 +1840,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Product": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -1974,14 +1876,14 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Help and legal": [
    "index.html",
    "guide/index.html",
    "arrival-forms.html",
    "arrival/index.html",
+   "creators/index.html",
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
    "arrival-canada-eta.html",
@@ -2010,8 +1912,7 @@
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html",
    "land/index.html",
-   "help.html",
-   "creators/index.html"
+   "help.html"
   ],
   "Tripveller: Arrive prepared": [
    "index.html"
@@ -2055,7 +1956,7 @@
   "No. Tripveller helps with flights and, through Land & Sea, land, ferry and sea crossings. Land & Sea is free in the main app: opening hours, notes and the official links for each crossing. Rules and hours can change, so always check with the officials before you travel.": [
    "index.html"
   ],
-  "Free gives you entry rules and official links for any passport, reminders for required forms, Land & Sea (land, ferry and sea crossings), Qibla direction in Settings, the stamp map, 1 traveller with 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. A trip can include unlimited legs, and a multi-leg trip still counts as one Free slot. Typing a trip by hand stays free. Pro (United States Google Play list price US$4.99 a month or US$29.99 a year; a 14-day Google Play trial only for an eligible customer who has never subscribed) adds unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import, importing a trip from a booking confirmation (this may only work for some bookings), a customisable checklist, the copy-only form helper, the offline wallet, the Home Screen widget and Lock Screen countdown, reminders for optional forms, the Schengen 90/180 counter, every local service per country, and landing weather.": [
+  "Free gives you entry rules and official links for any passport, reminders for required forms, Land & Sea (land, ferry and sea crossings), Compass (Qibla and Places) in Settings, the stamp map, 1 traveller with 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. A trip can include unlimited legs, and a multi-leg trip still counts as one Free slot. Typing a trip by hand stays free. Pro (United States Google Play list price US$4.99 a month or US$29.99 a year; a 14-day free trial on the Yearly plan only, for an eligible customer who has never subscribed; Monthly has no trial) adds unlimited trips and multi-stop planning, up to 10 travellers with up to 3 passports each and the best one picked per country, importing a trip from a booking confirmation (this may only work for some bookings), a customisable checklist, the copy-only form helper, the Smart Drop Box (paste text, choose a file, or Share from Mail or Gmail) and the offline Travel Wallet, where saved text opens in a viewer with Copy text, the Home Screen widget and Lock Screen countdown, reminders for optional forms, the Schengen 90/180 counter, every local service per country, and landing weather.": [
    "index.html"
   ],
   "What is Land & Sea?": [
@@ -2066,37 +1967,6 @@
   ],
   "A guide to Tripveller | How the app is laid out": [
    "guide/index.html"
-  ],
-  "Home": [
-   "arrival/index.html",
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-australia-eta.html",
-   "arrival-canada-eta.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-korea-k-eta.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-nzeta.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html",
-   "arrival-uk-eta.html",
-   "arrival-us-esta.html",
-   "arrival-visit-japan-web.html",
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html",
-   "land/index.html"
   ],
   "App guide": [
    "guide/index.html"
@@ -2134,7 +2004,7 @@
   "<a><span>05</span><strong>Globe</strong><span>Evening-warm sky with gold scale banners at the top and bottom.</span></a>": [
    "guide/index.html"
   ],
-  "<a><span>06</span><strong>Qibla and compass</strong><span>Evening warm toward Mecca; a map background when you point elsewhere.</span></a>": [
+  "<a><span>06</span><strong>Compass (Qibla and Places)</strong><span>Evening warm toward Mecca; a map background when you point elsewhere.</span></a>": [
    "guide/index.html"
   ],
   "<a><span>07</span><strong>Travel profile</strong><span>Travellers, passports, wallet, form helper and moving to a new phone.</span></a>": [
@@ -2197,7 +2067,7 @@
   "If you already have a trip under way, a trip card and a “Just landed” banner can sit above those tiles.": [
    "guide/index.html"
   ],
-  "Air home from a December 2026 Android still.": [
+  "Air home from the Tripveller 1.0 app.": [
    "guide/index.html"
   ],
   "Land &amp; Sea home": [
@@ -2233,7 +2103,7 @@
   "Figures on a still can move as the bundled data is refreshed. The live site describes coverage as over 1,000 crossings in over 130 countries and territories. Always confirm hours and rules with the official source.": [
    "guide/index.html"
   ],
-  "Find a crossing from a December 2026 Android still. Counts on the still are what the app showed that day, not a promise of a fixed total.": [
+  "Find a crossing from the Tripveller 1.0 app. Counts on the still are what the app showed that day, not a promise of a fixed total.": [
    "guide/index.html"
   ],
   "02 · Your trip": [
@@ -2395,10 +2265,7 @@
   "06 · Compass": [
    "guide/index.html"
   ],
-  "Qibla and compass": [
-   "guide/index.html"
-  ],
-  "Qibla direction lives in Settings and is free. It shows which way Mecca is from where you are, or from a city, airport or country you choose. It works without internet. It is a direction guide only: Tripveller gives no prayer times and no religious advice.": [
+  "Compass (Qibla and Places) lives in Settings and is free. It shows which way Mecca is from where you are, or from a city, airport or country you choose. It works without internet. It is a direction guide only: Tripveller gives no prayer times and no religious advice.": [
    "guide/index.html"
   ],
   "Start of Qibla direction, evening-warm interior.": [
@@ -2443,7 +2310,7 @@
   "<strong>Schengen days</strong> (Pro) is a 90/180-day counter: days used, and whether your next trip fits.": [
    "guide/index.html"
   ],
-  "The <strong>travel wallet</strong> (Pro) holds a passport, flights, hotel and other documents offline. Wallet documents are encrypted on your phone, left out of backups and phone transfers, and never uploaded. Keep your originals safe.": [
+  "The <strong>Smart Drop Box</strong> and <strong>Offline Travel Wallet</strong> (Pro) hold a passport, flights, hotel and other documents offline. You can paste text, choose a file such as a PDF, .eml or screenshot, or Share a confirmation from Mail or Gmail into Tripveller. Nothing is filed until you confirm it. Saved text opens in a viewer with <strong>Copy text</strong>. Wallet documents are encrypted on your phone, left out of backups and phone transfers, and never uploaded. Keep your originals safe.": [
    "guide/index.html"
   ],
   "The <strong>form helper</strong> (Pro) is copy only. Open an arrival form from a trip’s checklist and Tripveller lists your saved details under that form’s own labels, ready to copy. You submit on the official site. Tripveller never fills in or sends a form. Some forms or sites do not allow a helper.": [
@@ -2455,7 +2322,19 @@
   "Settings also includes Move to a new phone: export a file of your trips and stamps on the old phone and import it on the new one. Tripveller does not upload that file. The wallet and passport scans stay out of the file, so you will need to scan your passport again.": [
    "guide/index.html"
   ],
-  "Lower travel profile from the same walk.": [
+  "Travel wallet with the Drop box, from a December 2026 Android still.": [
+   "guide/index.html"
+  ],
+  "Smart Drop Box: choose a file or paste text.": [
+   "guide/index.html"
+  ],
+  "Paste text from a booking confirmation.": [
+   "guide/index.html"
+  ],
+  "Saved text in the Travel wallet, with Copy text.": [
+   "guide/index.html"
+  ],
+  "Documents saved offline in the Travel wallet.": [
    "guide/index.html"
   ],
   "08 · Advisories and facts": [
@@ -2542,10 +2421,10 @@
   "10 · Pro": [
    "guide/index.html"
   ],
-  "Entry rules and official links stay free for everyone. Land &amp; Sea, travel advisories, Qibla direction, the stamp map, the emergency card and the driver card stay in the free app too.": [
+  "Entry rules and official links stay free for everyone. Land &amp; Sea, travel advisories, Compass (Qibla and Places), the stamp map, the emergency card and the driver card stay in the free app too.": [
    "guide/index.html"
   ],
-  "Pro is for people who travel often, or who travel with others. It adds more room: unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import, importing a trip from a booking confirmation (this may only work for some bookings), a customisable checklist, the copy-only form helper, an offline travel wallet, reminders for optional forms, the Schengen 90/180-day counter, every local service for a country, landing weather, and a Home Screen widget and Lock Screen countdown.": [
+  "Pro is for people who travel often, or who travel with others. It adds more room: unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import where available, importing a trip from a booking confirmation (this may only work for some bookings), a customisable checklist, the copy-only form helper, the Smart Drop Box (paste text, choose a file, or Share from Mail or Gmail) and an offline Travel Wallet, where saved text opens in a viewer with Copy text, reminders for optional forms, the Schengen 90/180-day counter, every local service for a country, landing weather, and a Home Screen widget and Lock Screen countdown.": [
    "guide/index.html"
   ],
   "This guide does not list prices, plan names beyond Tripveller Pro, trial terms, or offers. Current plan details, including the price your store shows, are on the <a>Pricing</a> section of tripveller.com and in the <a>Help centre</a>.": [
@@ -2554,7 +2433,10 @@
   "If Pro ends, you keep the free app. Anything you made with Pro stays visible but read-only until you subscribe again, and nothing is deleted. Restore purchases is in Settings if Pro is not showing on a new or reset phone.": [
    "guide/index.html"
   ],
-  "Stamp map card from the Pro section. Entry rules and official links stay free for everyone.": [
+  "Tripveller Pro Active. Entry rules and official links stay free for everyone.": [
+   "guide/index.html"
+  ],
+  "Tripveller Pro plans. The 14-day free trial is on the Yearly plan.": [
    "guide/index.html"
   ],
   "Phone frames on this page are real Android screens from the app. Some still-lifes and card art are illustrations created with AI (Created with Grok Imagine for Petros Codex).": [
@@ -2565,44 +2447,13 @@
   ],
   "Tripveller logo: a globe with a plane, ship and car on a coral route, on a coral background": [
    "guide/index.html",
-   "help.html",
-   "creators/index.html"
-  ],
-  "Breadcrumb": [
-   "arrival/index.html",
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-australia-eta.html",
-   "arrival-canada-eta.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-korea-k-eta.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-nzeta.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html",
-   "arrival-uk-eta.html",
-   "arrival-us-esta.html",
-   "arrival-visit-japan-web.html",
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html",
-   "land/index.html"
+   "creators/index.html",
+   "help.html"
   ],
   "Tripveller start screen: Air or Land & Sea, with Tap to begin.": [
    "guide/index.html"
   ],
-  "Air home with a Japan trip card, Just landed banner, and Passport and Plan a trip tiles.": [
+  "Air home with a France trip card, Schengen 90/180 days, “Where else can I go?”, and Top destinations.": [
    "guide/index.html"
   ],
   "Land & Sea home with Find a crossing, Entry rules, Border checklist, and Hours and closures tiles.": [
@@ -2653,7 +2504,19 @@
   "Travel profile: a United Kingdom passport, with actions to add details or scan, and Pro rows for another passport or traveller.": [
    "guide/index.html"
   ],
-  "Profile rows for Schengen days, the travel wallet, the copy-only form helper, and Share Tripveller.": [
+  "Travel wallet: the Drop box card with Open drop box, the passport, upcoming trips, and saved documents.": [
+   "guide/index.html"
+  ],
+  "The Drop box sheet: Choose a file or Paste text, with notes that Tripveller never opens your mailbox and that you can Share from Mail or Gmail into Tripveller.": [
+   "guide/index.html"
+  ],
+  "Paste your confirmation: pasted booking text, Paste from clipboard, and Read details.": [
+   "guide/index.html"
+  ],
+  "A saved booking confirmation shown as text in the Travel wallet, with a Copy text button.": [
+   "guide/index.html"
+  ],
+  "Travel wallet documents: an Air France booking confirmation and a travel insurance certificate, with Lock the wallet and Add document.": [
    "guide/index.html"
   ],
   "Travel updates: Canada advisories for Singapore, the United States and Kenya, each with a source link.": [
@@ -2674,7 +2537,10 @@
   "Still-life plate for plug types.": [
    "guide/index.html"
   ],
-  "A Pro screen card: Your stamp map on the evening-warm desk, with a line that entry rules and official links stay free for everyone.": [
+  "Tripveller Pro Active: thank you, every Pro feature is unlocked on this phone. Official links and entry rules stay free for everyone.": [
+   "guide/index.html"
+  ],
+  "Tripveller Pro plans: Yearly with Best value and a 14-day free trial on yearly, Monthly, and Start 14-day free trial.": [
    "guide/index.html"
   ],
   "Official arrival forms by country: TDAC, Visit Japan Web, K-ETA, ESTA | Tripveller": [
@@ -2686,49 +2552,52 @@
   "Arrival cards and travel authorisations, with the real government link, when to submit and who needs it. Most arrival cards are free. If a site asks you to pay for one, it isn't the official site.": [
    "arrival-forms.html"
   ],
-  "<a><span>🇦🇺</span><span><b>Electronic Travel Authority (subclass 601)</b><br><span>Australia · Required for covered passports</span></span></a>": [
+  "<a><span>🇦🇺</span><span><b>Electronic Travel Authority (subclass 601)</b><br><span>Australia · Required for covered passports</span></span></a> <a>Australia arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇨🇦</span><span><b>Electronic Travel Authorization (eTA)</b><br><span>Canada · Required for covered passports</span></span></a>": [
+  "<a><span>🇨🇦</span><span><b>Electronic Travel Authorization (eTA)</b><br><span>Canada · Required for covered passports</span></span></a> <a>Canada arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇮🇳</span><span><b>e-Arrival Card</b><br><span>India · Required</span></span></a>": [
+  "<a><span>🇮🇳</span><span><b>e-Arrival Card</b><br><span>India · Required</span></span></a> <a>India arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇮🇩</span><span><b>All Indonesia arrival card</b><br><span>Indonesia · Required</span></span></a>": [
+  "<a><span>🇮🇩</span><span><b>All Indonesia arrival card</b><br><span>Indonesia · Required</span></span></a> <a>Indonesia arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇯🇵</span><span><b>Visit Japan Web</b><br><span>Japan · Optional</span></span></a>": [
+  "<a><span>🇯🇵</span><span><b>Visit Japan Web</b><br><span>Japan · Optional</span></span></a> <a>Japan arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇲🇾</span><span><b>Malaysia Digital Arrival Card (MDAC)</b><br><span>Malaysia · Required</span></span></a>": [
+  "<a><span>🇲🇾</span><span><b>Malaysia Digital Arrival Card (MDAC)</b><br><span>Malaysia · Required</span></span></a> <a>Malaysia arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇳🇿</span><span><b>New Zealand Electronic Travel Authority (NZeTA)</b><br><span>New Zealand · Required for covered passports</span></span></a>": [
+  "<a><span>🇳🇿</span><span><b>New Zealand Electronic Travel Authority (NZeTA)</b><br><span>New Zealand · Required for covered passports</span></span></a> <a>New Zealand arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇵🇭</span><span><b>eTravel Registration</b><br><span>Philippines · Required</span></span></a>": [
+  "<a><span>🇵🇭</span><span><b>eTravel Registration</b><br><span>Philippines · Required</span></span></a> <a>Philippines arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇸🇬</span><span><b>SG Arrival Card (SGAC)</b><br><span>Singapore · Required</span></span></a>": [
+  "<a><span>🇸🇬</span><span><b>SG Arrival Card (SGAC)</b><br><span>Singapore · Required</span></span></a> <a>Singapore arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇰🇷</span><span><b>e-Arrival Card</b><br><span>South Korea · Optional</span></span></a>": [
+  "<a><span>🇰🇷</span><span><b>e-Arrival Card</b><br><span>South Korea · Optional</span></span></a> <a>South Korea arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇰🇷</span><span><b>K-ETA (Korea Electronic Travel Authorization)</b><br><span>South Korea · Required for covered passports</span></span></a>": [
+  "<a><span>🇰🇷</span><span><b>K-ETA (Korea Electronic Travel Authorization)</b><br><span>South Korea · Required for covered passports</span></span></a> <a>South Korea arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇹🇭</span><span><b>Thailand Digital Arrival Card (TDAC)</b><br><span>Thailand · Required</span></span></a>": [
+  "<a><span>🇹🇭</span><span><b>Thailand Digital Arrival Card (TDAC)</b><br><span>Thailand · Required</span></span></a> <a>Thailand arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇬🇧</span><span><b>Electronic Travel Authorisation (ETA)</b><br><span>United Kingdom · Required for covered passports</span></span></a>": [
+  "<a><span>🇬🇧</span><span><b>Electronic Travel Authorisation (ETA)</b><br><span>United Kingdom · Required for covered passports</span></span></a> <a>United Kingdom arrival guide</a>": [
    "arrival-forms.html"
   ],
-  "<a><span>🇺🇸</span><span><b>ESTA — Electronic System for Travel Authorization</b><br><span>United States · Required for covered passports</span></span></a>": [
+  "<a><span>🇺🇸</span><span><b>ESTA — Electronic System for Travel Authorization</b><br><span>United States · Required for covered passports</span></span></a> <a>United States arrival guide</a>": [
    "arrival-forms.html"
   ],
   "Tripveller covers over 50 official arrival forms in 250 countries and territories. The app shows the ones your trip needs.": [
+   "arrival-forms.html"
+  ],
+  "These pages give the official link, timing, and lookalike warnings. In the app, Tripveller shows the forms your trip actually needs.": [
    "arrival-forms.html"
   ],
   "Official links, timing and what you need for arrival cards and travel authorisations: Thailand TDAC, Visit Japan Web, Korea K-ETA, US ESTA, UK ETA and more.": [
@@ -2745,6 +2614,22 @@
   ],
   "Official entry links, the way into town, and the eSIM and money basics for the places travellers love most. More countries are on the way.": [
    "arrival/index.html"
+  ],
+  "The app applies the rule to your passport and keeps the checklist with you at the gate.": [
+   "arrival/index.html",
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html"
   ],
   "<a><span>🇯🇵</span><span><b>Japan</b><br><span>Official links, airport to city, eSIM &amp; money</span></span></a>": [
    "arrival/index.html"
@@ -2793,6 +2678,37 @@
   ],
   "Arrival guides by country: entry forms, airport to city, eSIM & money | Tripveller": [
    "arrival/index.html"
+  ],
+  "Breadcrumb": [
+   "arrival/index.html",
+   "arrival-all-indonesia-arrival-card.html",
+   "arrival-australia-eta.html",
+   "arrival-canada-eta.html",
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html",
+   "arrival-korea-k-eta.html",
+   "arrival-malaysia-mdac.html",
+   "arrival-nzeta.html",
+   "arrival-philippines-etravel.html",
+   "arrival-singapore-sg-arrival-card.html",
+   "arrival-thailand-tdac.html",
+   "arrival-uk-eta.html",
+   "arrival-us-esta.html",
+   "arrival-visit-japan-web.html",
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html",
+   "land/index.html"
   ],
   "Japan arrival guide": [
    "arrival/index.html",
@@ -2846,6 +2762,213 @@
    "arrival/index.html",
    "arrival/canada/index.html"
   ],
+  "Creator programme | Tripveller": [
+   "creators/index.html"
+  ],
+  "Privacy": [
+   "creators/index.html"
+  ],
+  "Tripveller for creators": [
+   "creators/index.html"
+  ],
+  "Share Tripveller. Get rewarded.": [
+   "creators/index.html"
+  ],
+  "Tripveller is a travel app for travellers worldwide. It's free for flights and for Land &amp; Sea (land, ferry and sea crossings), and it links to the official government sites instead of replacing them. Tripveller Pro is an optional subscription. If you'd like to tell your audience about it, here's how we'd work together.": [
+   "creators/index.html"
+  ],
+  "<a>Email creators-site@tripveller.com</a>": [
+   "creators/index.html"
+  ],
+  "The app guide": [
+   "creators/index.html"
+  ],
+  "Use it now": [
+   "creators/index.html"
+  ],
+  "The <a>guide to Tripveller</a> is a product runthrough of how the app is laid out. It is live. You can open it now and share the link: how a trip is built, where official links sit, and what the stamp map, globe, Qibla, profile and Pro screens are for.": [
+   "creators/index.html"
+  ],
+  "<a>Open the guide</a>": [
+   "creators/index.html"
+  ],
+  "Your choice": [
+   "creators/index.html"
+  ],
+  "Two ways to work with us: pick one": [
+   "creators/index.html"
+  ],
+  "Choose the reward that suits you. Everything below is about people who move from the free app to Pro.": [
+   "creators/index.html"
+  ],
+  "Affiliate: cash": [
+   "creators/index.html"
+  ],
+  "Earn a percentage of what Tripveller receives from each customer you bring, for that customer's first year. The rate depends on how many confirmed customers you've brought in so far:": [
+   "creators/index.html"
+  ],
+  "Each rate applies only to the customers in its band.": [
+   "creators/index.html"
+  ],
+  "Only each customer's first year of net receipts counts.": [
+   "creators/index.html"
+  ],
+  "Only free-to-Pro conversions count.": [
+   "creators/index.html"
+  ],
+  "Paid once your accrued net-receipts earnings reach US$100, by PayPal, Wise or Payoneer. The payment provider's transfer fee is deducted from your payout.": [
+   "creators/index.html"
+  ],
+  "Affiliates are confirmed for creators with an established audience: roughly 50,000 followers or roughly 10,000 average views per recent post, to be confirmed. See \"How to join\" below.": [
+   "creators/index.html"
+  ],
+  "Referrer: free Pro months": [
+   "creators/index.html"
+  ],
+  "Earn one free month of Tripveller Pro for every confirmed sale, with no cap. Use the months yourself or gift them to friends.": [
+   "creators/index.html"
+  ],
+  "No limit: 20 confirmed sales is 20 free months.": [
+   "creators/index.html"
+  ],
+  "After 10 confirmed sales you can switch to the Affiliate track.": [
+   "creators/index.html"
+  ],
+  "You can change track once a year. Your audience gets a welcome offer on Pro with your code or link; the details are confirmed when you join.": [
+   "creators/index.html"
+  ],
+  "The one rule that matters": [
+   "creators/index.html"
+  ],
+  "What counts as a confirmed sale": [
+   "creators/index.html"
+  ],
+  "A confirmed sale is a free user who signs up to Pro with your code or link <b>and pays for their first Pro month</b>. Free trials, installs and free members don't count.": [
+   "creators/index.html"
+  ],
+  "Each sale is confirmed after a short hold period, so refunds are handled fairly. We confirm the length of that period when you join. Rewards you've already earned are always honoured.": [
+   "creators/index.html"
+  ],
+  "Affiliate track": [
+   "creators/index.html"
+  ],
+  "What does \"net receipts\" mean?": [
+   "creators/index.html"
+  ],
+  "Affiliate rewards are a share of <b>net receipts</b>: what Tripveller actually receives from the app stores for a customer, after store fees, sales tax and VAT, refunds and chargebacks. It isn't profit. Tripveller's own running costs aren't deducted.": [
+   "creators/index.html"
+  ],
+  "Example: one monthly Pro payment": [
+   "creators/index.html"
+  ],
+  "Customer pays for one month of Pro": [
+   "creators/index.html"
+  ],
+  "Tripveller receives after store fees and sales tax or VAT (varies by country)": [
+   "creators/index.html"
+  ],
+  "about $3.80–$4.20": [
+   "creators/index.html"
+  ],
+  "Your 20% share, for customers 1–100": [
+   "creators/index.html"
+  ],
+  "about $0.80": [
+   "creators/index.html"
+  ],
+  "Real amounts depend on the customer's country, the store and the plan they choose.": [
+   "creators/index.html"
+  ],
+  "How you get paid": [
+   "creators/index.html"
+  ],
+  "<b>US$100 minimum.</b> We pay once your accrued net-receipts earnings reach US$100.": [
+   "creators/index.html"
+  ],
+  "<b>PayPal, Wise or Payoneer only.</b> We collect just your payout email or Wise tag, sent in a simple email to creators-site@tripveller.com.": [
+   "creators/index.html"
+  ],
+  "<b>We never ask for bank account numbers,</b> ID or passport scans, or tax IDs.": [
+   "creators/index.html"
+  ],
+  "<b>Transfer fees:</b> the payment provider's transfer fee is deducted from your payout.": [
+   "creators/index.html"
+  ],
+  "<b>Monthly, by hand.</b> At first we make payouts manually, once a month.": [
+   "creators/index.html"
+  ],
+  "<b>Taxes:</b> you are responsible for your own taxes on anything you earn.": [
+   "creators/index.html"
+  ],
+  "Keeping it honest": [
+   "creators/index.html"
+  ],
+  "Disclosure and ground rules": [
+   "creators/index.html"
+  ],
+  "<b>Always disclose.</b> Say clearly that you get a reward or are sponsored, in line with US FTC and UK ASA guidance. For example: \"#ad\" or \"I get a reward if you join with my code.\"": [
+   "creators/index.html"
+  ],
+  "<b>No misleading claims,</b> spam or fake reviews.": [
+   "creators/index.html"
+  ],
+  "<b>No visa or entry guarantees.</b> Tripveller doesn't guarantee entry anywhere, and it isn't a government service.": [
+   "creators/index.html"
+  ],
+  "<b>Official links only.</b> Use the links and codes we give you.": [
+   "creators/index.html"
+  ],
+  "We may change the programme and will give you notice first. Either side can stop at any time.": [
+   "creators/index.html"
+  ],
+  "Get started": [
+   "creators/index.html"
+  ],
+  "How to join": [
+   "creators/index.html"
+  ],
+  "Email us with a link to your channel and which track you'd like. We'll reply with your code and link, and confirm the remaining details.": [
+   "creators/index.html"
+  ],
+  "<b>For the Affiliate track, we check your audience first.</b> We're looking for roughly 50,000 followers <b>or</b> roughly 10,000 average views on your recent posts (the average of your last 10), to be confirmed. Engagement counts for more than follower count.": [
+   "creators/index.html"
+  ],
+  "Share the public profile link for each platform, so we can check.": [
+   "creators/index.html"
+  ],
+  "If we're unsure, we may ask for a screenshot of your own analytics.": [
+   "creators/index.html"
+  ],
+  "The Referrer track has no audience requirement.": [
+   "creators/index.html"
+  ],
+  "The programme covers free-to-Pro conversions only.": [
+   "creators/index.html"
+  ],
+  "Entry data: <a>TravelRequirements.info Entry Requirements Dataset</a> (CC BY 4.0). Advisories: Government of Canada. Plugs and emergency numbers: Wikidata (CC0). Pictograms: AIGA/DOT symbols (public domain). Set in Atkinson Hyperlegible Next and Mono by the Braille Institute (<a>SIL Open Font License</a>).": [
+   "creators/index.html"
+  ],
+  "Track 1": [
+   "creators/index.html"
+  ],
+  "customers": [
+   "creators/index.html"
+  ],
+  "customer 301": [
+   "creators/index.html"
+  ],
+  "onwards": [
+   "creators/index.html"
+  ],
+  "Track 2": [
+   "creators/index.html"
+  ],
+  "Illustration only": [
+   "creators/index.html"
+  ],
+  "How to work with Tripveller as a creator: choose cash affiliate rewards or free Pro months. Clear rules, honest disclosure.": [
+   "creators/index.html"
+  ],
   "All Indonesia: the official link, when to submit and what you need | Tripveller": [
    "arrival-all-indonesia-arrival-card.html"
   ],
@@ -2866,6 +2989,9 @@
    "arrival-visit-japan-web.html"
   ],
   "🇮🇩 Indonesia": [
+   "arrival-all-indonesia-arrival-card.html"
+  ],
+  "<a>Indonesia arrival guide</a>": [
    "arrival-all-indonesia-arrival-card.html"
   ],
   "All Indonesia arrival card": [
@@ -3080,6 +3206,56 @@
    "arrival-us-esta.html",
    "arrival-visit-japan-web.html"
   ],
+  "Good to know": [
+   "arrival-all-indonesia-arrival-card.html",
+   "arrival-australia-eta.html",
+   "arrival-canada-eta.html",
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html",
+   "arrival-korea-k-eta.html",
+   "arrival-malaysia-mdac.html",
+   "arrival-nzeta.html",
+   "arrival-philippines-etravel.html",
+   "arrival-singapore-sg-arrival-card.html",
+   "arrival-thailand-tdac.html",
+   "arrival-uk-eta.html",
+   "arrival-us-esta.html",
+   "arrival-visit-japan-web.html",
+   "arrival/australia/index.html",
+   "arrival/canada/index.html",
+   "arrival/india/index.html",
+   "arrival/indonesia/index.html",
+   "arrival/japan/index.html",
+   "arrival/malaysia/index.html",
+   "arrival/new-zealand/index.html",
+   "arrival/philippines/index.html",
+   "arrival/singapore/index.html",
+   "arrival/south-korea/index.html",
+   "arrival/thailand/index.html",
+   "arrival/united-kingdom/index.html",
+   "arrival/united-states/index.html"
+  ],
+  "Is All Indonesia free?": [
+   "arrival-all-indonesia-arrival-card.html"
+  ],
+  "Where is the official All Indonesia site?": [
+   "arrival-all-indonesia-arrival-card.html"
+  ],
+  "The official site is https://allindonesia.imigrasi.go.id/. Only submit there.": [
+   "arrival-all-indonesia-arrival-card.html"
+  ],
+  "When should I submit All Indonesia?": [
+   "arrival-all-indonesia-arrival-card.html"
+  ],
+  "Within 3 days before you arrive.": [
+   "arrival-all-indonesia-arrival-card.html",
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html",
+   "arrival-malaysia-mdac.html",
+   "arrival-philippines-etravel.html",
+   "arrival-singapore-sg-arrival-card.html",
+   "arrival-thailand-tdac.html"
+  ],
   "Get it right first time": [
    "arrival-all-indonesia-arrival-card.html",
    "arrival-australia-eta.html",
@@ -3098,22 +3274,6 @@
   ],
   "Tripveller tells you whether your passport needs All Indonesia, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
    "arrival-all-indonesia-arrival-card.html"
-  ],
-  "<a>Get early access</a> <a>Check your passport</a>": [
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-australia-eta.html",
-   "arrival-canada-eta.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-korea-k-eta.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-nzeta.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html",
-   "arrival-uk-eta.html",
-   "arrival-us-esta.html",
-   "arrival-visit-japan-web.html"
   ],
   "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Directorate General of Immigration, Indonesia</a>.": [
    "arrival-all-indonesia-arrival-card.html"
@@ -3165,32 +3325,13 @@
   "All Indonesia arrival card for Indonesia: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-all-indonesia-arrival-card.html"
   ],
-  "Is All Indonesia free?": [
-   "arrival-all-indonesia-arrival-card.html"
-  ],
-  "Where is the official All Indonesia site?": [
-   "arrival-all-indonesia-arrival-card.html"
-  ],
-  "The official site is https://allindonesia.imigrasi.go.id/. Only submit there.": [
-   "arrival-all-indonesia-arrival-card.html"
-  ],
-  "When should I submit All Indonesia?": [
-   "arrival-all-indonesia-arrival-card.html"
-  ],
-  "Within 3 days before you arrive.": [
-   "arrival-all-indonesia-arrival-card.html",
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html",
-   "arrival-malaysia-mdac.html",
-   "arrival-philippines-etravel.html",
-   "arrival-singapore-sg-arrival-card.html",
-   "arrival-thailand-tdac.html"
-  ],
-  "ETA: the official link, when to submit and what you need | Tripveller": [
-   "arrival-australia-eta.html",
-   "arrival-uk-eta.html"
+  "Australia ETA (subclass 601): the official link and what to check | Tripveller": [
+   "arrival-australia-eta.html"
   ],
   "🇦🇺 Australia": [
+   "arrival-australia-eta.html"
+  ],
+  "<a>Australia arrival guide</a>": [
    "arrival-australia-eta.html"
   ],
   "Electronic Travel Authority (subclass 601)": [
@@ -3247,16 +3388,6 @@
   "Australian Department of Home Affairs": [
    "arrival-australia-eta.html"
   ],
-  "Tripveller tells you whether your passport needs ETA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-australia-eta.html",
-   "arrival-uk-eta.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Australian Department of Home Affairs</a>.": [
-   "arrival-australia-eta.html"
-  ],
-  "Electronic Travel Authority (subclass 601) for Australia: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
-   "arrival-australia-eta.html"
-  ],
   "Is ETA free?": [
    "arrival-australia-eta.html",
    "arrival-uk-eta.html"
@@ -3268,10 +3399,23 @@
   "The official site is https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601. Only submit there.": [
    "arrival-australia-eta.html"
   ],
+  "Tripveller tells you whether your passport needs ETA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-australia-eta.html",
+   "arrival-uk-eta.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Australian Department of Home Affairs</a>.": [
+   "arrival-australia-eta.html"
+  ],
+  "Electronic Travel Authority (subclass 601) for Australia: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
+   "arrival-australia-eta.html"
+  ],
   "eTA: the official link, when to submit and what you need | Tripveller": [
    "arrival-canada-eta.html"
   ],
   "🇨🇦 Canada": [
+   "arrival-canada-eta.html"
+  ],
+  "<a>Canada arrival guide</a>": [
    "arrival-canada-eta.html"
   ],
   "Electronic Travel Authorization (eTA)": [
@@ -3279,15 +3423,6 @@
    "arrival/canada/index.html"
   ],
   "Immigration, Refugees and Citizenship Canada": [
-   "arrival-canada-eta.html"
-  ],
-  "Tripveller tells you whether your passport needs eTA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-canada-eta.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Immigration, Refugees and Citizenship Canada</a>.": [
-   "arrival-canada-eta.html"
-  ],
-  "Electronic Travel Authorization (eTA) for Canada: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-canada-eta.html"
   ],
   "Is eTA free?": [
@@ -3299,11 +3434,22 @@
   "The official site is https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html. Only submit there.": [
    "arrival-canada-eta.html"
   ],
-  "e-Arrival Card: the official link, when to submit and what you need | Tripveller": [
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html"
+  "Tripveller tells you whether your passport needs eTA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-canada-eta.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Immigration, Refugees and Citizenship Canada</a>.": [
+   "arrival-canada-eta.html"
+  ],
+  "Electronic Travel Authorization (eTA) for Canada: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
+   "arrival-canada-eta.html"
+  ],
+  "India e-Arrival Card: the official link and what to check | Tripveller": [
+   "arrival-india-e-arrival-card.html"
   ],
   "🇮🇳 India": [
+   "arrival-india-e-arrival-card.html"
+  ],
+  "<a>India arrival guide</a>": [
    "arrival-india-e-arrival-card.html"
   ],
   "e-Arrival Card": [
@@ -3316,16 +3462,6 @@
    "arrival-india-e-arrival-card.html"
   ],
   "Bureau of Immigration, India": [
-   "arrival-india-e-arrival-card.html"
-  ],
-  "Tripveller tells you whether your passport needs e-Arrival Card, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-india-e-arrival-card.html",
-   "arrival-korea-e-arrival-card.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Bureau of Immigration, India</a>.": [
-   "arrival-india-e-arrival-card.html"
-  ],
-  "e-Arrival Card for India: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-india-e-arrival-card.html"
   ],
   "Is e-Arrival Card free?": [
@@ -3341,6 +3477,19 @@
   ],
   "When should I submit e-Arrival Card?": [
    "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html"
+  ],
+  "Tripveller tells you whether your passport needs e-Arrival Card, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-india-e-arrival-card.html",
+   "arrival-korea-e-arrival-card.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Bureau of Immigration, India</a>.": [
+   "arrival-india-e-arrival-card.html"
+  ],
+  "e-Arrival Card for India: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
+   "arrival-india-e-arrival-card.html"
+  ],
+  "South Korea e-Arrival Card: the official link and what to check | Tripveller": [
    "arrival-korea-e-arrival-card.html"
   ],
   "🇰🇷 South Korea": [
@@ -3363,13 +3512,13 @@
   "Korea Immigration Service": [
    "arrival-korea-e-arrival-card.html"
   ],
+  "The official site is https://www.e-arrivalcard.go.kr/. Only submit there.": [
+   "arrival-korea-e-arrival-card.html"
+  ],
   "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Korea Immigration Service</a>.": [
    "arrival-korea-e-arrival-card.html"
   ],
   "e-Arrival Card for South Korea: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
-   "arrival-korea-e-arrival-card.html"
-  ],
-  "The official site is https://www.e-arrivalcard.go.kr/. Only submit there.": [
    "arrival-korea-e-arrival-card.html"
   ],
   "K-ETA: the official link, when to submit and what you need | Tripveller": [
@@ -3382,15 +3531,6 @@
   "Ministry of Justice, Republic of Korea": [
    "arrival-korea-k-eta.html"
   ],
-  "Tripveller tells you whether your passport needs K-ETA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-korea-k-eta.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Ministry of Justice, Republic of Korea</a>.": [
-   "arrival-korea-k-eta.html"
-  ],
-  "K-ETA (Korea Electronic Travel Authorization) for South Korea: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
-   "arrival-korea-k-eta.html"
-  ],
   "Is K-ETA free?": [
    "arrival-korea-k-eta.html"
   ],
@@ -3400,10 +3540,22 @@
   "The official site is https://www.k-eta.go.kr/. Only submit there.": [
    "arrival-korea-k-eta.html"
   ],
+  "Tripveller tells you whether your passport needs K-ETA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-korea-k-eta.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Ministry of Justice, Republic of Korea</a>.": [
+   "arrival-korea-k-eta.html"
+  ],
+  "K-ETA (Korea Electronic Travel Authorization) for South Korea: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
+   "arrival-korea-k-eta.html"
+  ],
   "MDAC: the official link, when to submit and what you need | Tripveller": [
    "arrival-malaysia-mdac.html"
   ],
   "🇲🇾 Malaysia": [
+   "arrival-malaysia-mdac.html"
+  ],
+  "<a>Malaysia arrival guide</a>": [
    "arrival-malaysia-mdac.html"
   ],
   "Malaysia Digital Arrival Card (MDAC)": [
@@ -3414,15 +3566,6 @@
    "arrival-malaysia-mdac.html"
   ],
   "Immigration Department of Malaysia": [
-   "arrival-malaysia-mdac.html"
-  ],
-  "Tripveller tells you whether your passport needs MDAC, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-malaysia-mdac.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Immigration Department of Malaysia</a>.": [
-   "arrival-malaysia-mdac.html"
-  ],
-  "Malaysia Digital Arrival Card (MDAC) for Malaysia: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-malaysia-mdac.html"
   ],
   "Is MDAC free?": [
@@ -3437,10 +3580,22 @@
   "When should I submit MDAC?": [
    "arrival-malaysia-mdac.html"
   ],
+  "Tripveller tells you whether your passport needs MDAC, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-malaysia-mdac.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Immigration Department of Malaysia</a>.": [
+   "arrival-malaysia-mdac.html"
+  ],
+  "Malaysia Digital Arrival Card (MDAC) for Malaysia: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
+   "arrival-malaysia-mdac.html"
+  ],
   "NZeTA: the official link, when to submit and what you need | Tripveller": [
    "arrival-nzeta.html"
   ],
   "🇳🇿 New Zealand": [
+   "arrival-nzeta.html"
+  ],
+  "<a>New Zealand arrival guide</a>": [
    "arrival-nzeta.html"
   ],
   "New Zealand Electronic Travel Authority (NZeTA)": [
@@ -3448,15 +3603,6 @@
    "arrival/new-zealand/index.html"
   ],
   "Immigration New Zealand": [
-   "arrival-nzeta.html"
-  ],
-  "Tripveller tells you whether your passport needs NZeTA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-nzeta.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Immigration New Zealand</a>.": [
-   "arrival-nzeta.html"
-  ],
-  "New Zealand Electronic Travel Authority (NZeTA) for New Zealand: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-nzeta.html"
   ],
   "Is NZeTA free?": [
@@ -3468,10 +3614,22 @@
   "The official site is https://www.immigration.govt.nz/new-zealand-visas/visas/visa/nzeta. Only submit there.": [
    "arrival-nzeta.html"
   ],
-  "eTravel: the official link, when to submit and what you need | Tripveller": [
+  "Tripveller tells you whether your passport needs NZeTA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-nzeta.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Immigration New Zealand</a>.": [
+   "arrival-nzeta.html"
+  ],
+  "New Zealand Electronic Travel Authority (NZeTA) for New Zealand: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
+   "arrival-nzeta.html"
+  ],
+  "Philippines eTravel: the official link and what to check | Tripveller": [
    "arrival-philippines-etravel.html"
   ],
   "🇵🇭 Philippines": [
+   "arrival-philippines-etravel.html"
+  ],
+  "<a>Philippines arrival guide</a>": [
    "arrival-philippines-etravel.html"
   ],
   "eTravel Registration": [
@@ -3482,15 +3640,6 @@
    "arrival-philippines-etravel.html"
   ],
   "Bureau of Immigration / DICT, Philippines": [
-   "arrival-philippines-etravel.html"
-  ],
-  "Tripveller tells you whether your passport needs eTravel, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-philippines-etravel.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Bureau of Immigration / DICT, Philippines</a>.": [
-   "arrival-philippines-etravel.html"
-  ],
-  "eTravel Registration for Philippines: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-philippines-etravel.html"
   ],
   "Is eTravel free?": [
@@ -3505,10 +3654,22 @@
   "When should I submit eTravel?": [
    "arrival-philippines-etravel.html"
   ],
+  "Tripveller tells you whether your passport needs eTravel, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-philippines-etravel.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Bureau of Immigration / DICT, Philippines</a>.": [
+   "arrival-philippines-etravel.html"
+  ],
+  "eTravel Registration for the Philippines: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
+   "arrival-philippines-etravel.html"
+  ],
   "SGAC: the official link, when to submit and what you need | Tripveller": [
    "arrival-singapore-sg-arrival-card.html"
   ],
   "🇸🇬 Singapore": [
+   "arrival-singapore-sg-arrival-card.html"
+  ],
+  "<a>Singapore arrival guide</a>": [
    "arrival-singapore-sg-arrival-card.html"
   ],
   "SG Arrival Card (SGAC)": [
@@ -3519,15 +3680,6 @@
    "arrival-singapore-sg-arrival-card.html"
   ],
   "Immigration &amp; Checkpoints Authority (ICA)": [
-   "arrival-singapore-sg-arrival-card.html"
-  ],
-  "Tripveller tells you whether your passport needs SGAC, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-singapore-sg-arrival-card.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Immigration &amp; Checkpoints Authority (ICA)</a>.": [
-   "arrival-singapore-sg-arrival-card.html"
-  ],
-  "SG Arrival Card (SGAC) for Singapore: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-singapore-sg-arrival-card.html"
   ],
   "Is SGAC free?": [
@@ -3542,7 +3694,16 @@
   "When should I submit SGAC?": [
    "arrival-singapore-sg-arrival-card.html"
   ],
-  "TDAC: the official link, when to submit and what you need | Tripveller": [
+  "Tripveller tells you whether your passport needs SGAC, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-singapore-sg-arrival-card.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Immigration &amp; Checkpoints Authority (ICA)</a>.": [
+   "arrival-singapore-sg-arrival-card.html"
+  ],
+  "SG Arrival Card (SGAC) for Singapore: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
+   "arrival-singapore-sg-arrival-card.html"
+  ],
+  "Thailand TDAC: the official link and what to check before travel | Tripveller": [
    "arrival-thailand-tdac.html"
   ],
   "🇹🇭 Thailand": [
@@ -3556,6 +3717,18 @@
    "arrival-thailand-tdac.html"
   ],
   "Thai Immigration Bureau": [
+   "arrival-thailand-tdac.html"
+  ],
+  "Is TDAC free?": [
+   "arrival-thailand-tdac.html"
+  ],
+  "Where is the official TDAC site?": [
+   "arrival-thailand-tdac.html"
+  ],
+  "The official site is https://tdac.immigration.go.th/arrival-card/. Only submit there.": [
+   "arrival-thailand-tdac.html"
+  ],
+  "When should I submit TDAC?": [
    "arrival-thailand-tdac.html"
   ],
   "Tripveller tells you whether your passport needs TDAC, reminds you when it opens for your trip, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
@@ -3573,19 +3746,13 @@
   "Thailand Digital Arrival Card (TDAC) for Thailand: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-thailand-tdac.html"
   ],
-  "Is TDAC free?": [
-   "arrival-thailand-tdac.html"
-  ],
-  "Where is the official TDAC site?": [
-   "arrival-thailand-tdac.html"
-  ],
-  "The official site is https://tdac.immigration.go.th/arrival-card/. Only submit there.": [
-   "arrival-thailand-tdac.html"
-  ],
-  "When should I submit TDAC?": [
-   "arrival-thailand-tdac.html"
+  "UK ETA: the official GOV.UK link and what to check | Tripveller": [
+   "arrival-uk-eta.html"
   ],
   "🇬🇧 United Kingdom": [
+   "arrival-uk-eta.html"
+  ],
+  "<a>United Kingdom arrival guide</a>": [
    "arrival-uk-eta.html"
   ],
   "Electronic Travel Authorisation (ETA)": [
@@ -3595,19 +3762,22 @@
   "UK Home Office": [
    "arrival-uk-eta.html"
   ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>UK Home Office</a>.": [
-   "arrival-uk-eta.html"
-  ],
-  "Electronic Travel Authorisation (ETA) for United Kingdom: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
-   "arrival-uk-eta.html"
-  ],
   "The official site is https://www.gov.uk/eta. Only submit there.": [
    "arrival-uk-eta.html"
   ],
-  "ESTA: the official link, when to submit and what you need | Tripveller": [
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>UK Home Office</a>.": [
+   "arrival-uk-eta.html"
+  ],
+  "Electronic Travel Authorisation (ETA) for the United Kingdom: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
+   "arrival-uk-eta.html"
+  ],
+  "ESTA for the United States: the official link and what to check | Tripveller": [
    "arrival-us-esta.html"
   ],
   "🇺🇸 United States": [
+   "arrival-us-esta.html"
+  ],
+  "<a>United States arrival guide</a>": [
    "arrival-us-esta.html"
   ],
   "ESTA — Electronic System for Travel Authorization": [
@@ -3617,15 +3787,6 @@
   "U.S. Customs and Border Protection": [
    "arrival-us-esta.html"
   ],
-  "Tripveller tells you whether your passport needs ESTA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-us-esta.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>U.S. Customs and Border Protection</a>.": [
-   "arrival-us-esta.html"
-  ],
-  "ESTA — Electronic System for Travel Authorization for United States: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
-   "arrival-us-esta.html"
-  ],
   "Is ESTA free?": [
    "arrival-us-esta.html"
   ],
@@ -3633,6 +3794,15 @@
    "arrival-us-esta.html"
   ],
   "The official site is https://esta.cbp.dhs.gov/. Only submit there.": [
+   "arrival-us-esta.html"
+  ],
+  "Tripveller tells you whether your passport needs ESTA, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-us-esta.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>U.S. Customs and Border Protection</a>.": [
+   "arrival-us-esta.html"
+  ],
+  "ESTA — Electronic System for Travel Authorization for the United States: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-us-esta.html"
   ],
   "Visit Japan Web: the official link, when to submit and what you need | Tripveller": [
@@ -3651,15 +3821,6 @@
   "Digital Agency of Japan": [
    "arrival-visit-japan-web.html"
   ],
-  "Tripveller tells you whether your passport needs Visit Japan Web, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
-   "arrival-visit-japan-web.html"
-  ],
-  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Digital Agency of Japan</a>.": [
-   "arrival-visit-japan-web.html"
-  ],
-  "Visit Japan Web for Japan: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
-   "arrival-visit-japan-web.html"
-  ],
   "Is Visit Japan Web free?": [
    "arrival-visit-japan-web.html"
   ],
@@ -3667,6 +3828,15 @@
    "arrival-visit-japan-web.html"
   ],
   "The official site is https://vjw-lp.digital.go.jp/en/. Only submit there.": [
+   "arrival-visit-japan-web.html"
+  ],
+  "Tripveller tells you whether your passport needs Visit Japan Web, adds it to your trip checklist, and gives you one-tap access to the official form, with your details ready to copy. You always submit on the official site yourself.": [
+   "arrival-visit-japan-web.html"
+  ],
+  "General information, not legal advice. Rules can change at short notice: confirm on the official site or with your airline. Tripveller isn't affiliated with any government. Source: <a>Digital Agency of Japan</a>.": [
+   "arrival-visit-japan-web.html"
+  ],
+  "Visit Japan Web for Japan: the official government link, who needs it, when to submit and how to avoid lookalike sites.": [
    "arrival-visit-japan-web.html"
   ],
   "Australia arrival guide: ETA (subclass 601) official link, airports | Tripveller": [
@@ -3903,10 +4073,7 @@
    "arrival/australia/index.html",
    "arrival/new-zealand/index.html"
   ],
-  "More for visitors: <a>Tourism Australia ↗</a>": [
-   "arrival/australia/index.html"
-  ],
-  "Good to know": [
+  "Also on this site: <a>Plug types</a>, <a>Tipping guide</a> and <a>Local apps</a>.": [
    "arrival/australia/index.html",
    "arrival/canada/index.html",
    "arrival/india/index.html",
@@ -3920,6 +4087,9 @@
    "arrival/thailand/index.html",
    "arrival/united-kingdom/index.html",
    "arrival/united-states/index.html"
+  ],
+  "More for visitors: <a>Tourism Australia ↗</a>": [
+   "arrival/australia/index.html"
   ],
   "It depends on the passport you travel on. Check the official source (Department of Home Affairs: https://immi.homeaffairs.gov.au/) for your nationality. Electronic Travel Authority (subclass 601): Visitors whose passport is covered by the scheme. Check your passport first: Tripveller tells you whether you need it. Submit: Before you travel. See the official site for timing. Official site: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601 Tripveller shows the rule for your passport and links straight to the official sites. It never fills in or submits forms for you.": [
    "arrival/australia/index.html"
@@ -3988,21 +4158,6 @@
    "arrival/united-states/index.html"
   ],
   "Land like you've been there before.": [
-   "arrival/australia/index.html",
-   "arrival/canada/index.html",
-   "arrival/india/index.html",
-   "arrival/indonesia/index.html",
-   "arrival/japan/index.html",
-   "arrival/malaysia/index.html",
-   "arrival/new-zealand/index.html",
-   "arrival/philippines/index.html",
-   "arrival/singapore/index.html",
-   "arrival/south-korea/index.html",
-   "arrival/thailand/index.html",
-   "arrival/united-kingdom/index.html",
-   "arrival/united-states/index.html"
-  ],
-  "Tripveller is coming to iPhone, iPad and Android.": [
    "arrival/australia/index.html",
    "arrival/canada/index.html",
    "arrival/india/index.html",
@@ -4426,7 +4581,7 @@
   "🇵🇭 Arrival guide · Philippines": [
    "arrival/philippines/index.html"
   ],
-  "Arrive in Philippines prepared.": [
+  "Arrive in the Philippines prepared.": [
    "arrival/philippines/index.html"
   ],
   "What do I need to enter the Philippines?": [
@@ -4459,16 +4614,16 @@
   "Free on the official site. Only use the official site, https://etravel.gov.ph/; lookalike sites can charge for it.": [
    "arrival/philippines/index.html"
   ],
-  "How do I get from the airport into the city in Philippines?": [
+  "How do I get from the airport into the city in the Philippines?": [
    "arrival/philippines/index.html"
   ],
-  "What currency and plugs does Philippines use?": [
+  "What currency and plugs does the Philippines use?": [
    "arrival/philippines/index.html"
   ],
   "The currency is the Philippine peso (PHP). Plug types: A, B, C (source: IEC World Plugs). Bring a little local money or a card that works abroad for your first hour.": [
    "arrival/philippines/index.html"
   ],
-  "Can I use an eSIM in Philippines?": [
+  "Can I use an eSIM in the Philippines?": [
    "arrival/philippines/index.html"
   ],
   "Philippines": [
@@ -4666,7 +4821,7 @@
   "🇬🇧 Arrival guide · United Kingdom": [
    "arrival/united-kingdom/index.html"
   ],
-  "Arrive in United Kingdom prepared.": [
+  "Arrive in the United Kingdom prepared.": [
    "arrival/united-kingdom/index.html"
   ],
   "What do I need to enter the United Kingdom?": [
@@ -4699,16 +4854,16 @@
   "An official fee is charged on the official site. Lookalike sites add their own charges on top. Only use the official site, https://www.gov.uk/eta; lookalike sites can charge for it.": [
    "arrival/united-kingdom/index.html"
   ],
-  "How do I get from the airport into the city in United Kingdom?": [
+  "How do I get from the airport into the city in the United Kingdom?": [
    "arrival/united-kingdom/index.html"
   ],
-  "What currency and plugs does United Kingdom use?": [
+  "What currency and plugs does the United Kingdom use?": [
    "arrival/united-kingdom/index.html"
   ],
   "The currency is the Pound sterling (GBP). Plug types: G (source: IEC World Plugs). Bring a little local money or a card that works abroad for your first hour.": [
    "arrival/united-kingdom/index.html"
   ],
-  "Can I use an eSIM in United Kingdom?": [
+  "Can I use an eSIM in the United Kingdom?": [
    "arrival/united-kingdom/index.html"
   ],
   "United Kingdom": [
@@ -4723,7 +4878,7 @@
   "🇺🇸 Arrival guide · United States": [
    "arrival/united-states/index.html"
   ],
-  "Arrive in United States prepared.": [
+  "Arrive in the United States prepared.": [
    "arrival/united-states/index.html"
   ],
   "What do I need to enter the United States?": [
@@ -4756,16 +4911,16 @@
   "An official fee is charged on the official site. Lookalike sites add their own charges on top. Only use the official site, https://esta.cbp.dhs.gov/; lookalike sites can charge for it.": [
    "arrival/united-states/index.html"
   ],
-  "How do I get from the airport into the city in United States?": [
+  "How do I get from the airport into the city in the United States?": [
    "arrival/united-states/index.html"
   ],
-  "What currency and plugs does United States use?": [
+  "What currency and plugs does the United States use?": [
    "arrival/united-states/index.html"
   ],
   "The currency is the US dollar (USD). Plug types: A, B (source: IEC World Plugs). Bring a little local money or a card that works abroad for your first hour.": [
    "arrival/united-states/index.html"
   ],
-  "Can I use an eSIM in United States?": [
+  "Can I use an eSIM in the United States?": [
    "arrival/united-states/index.html"
   ],
   "United States": [
@@ -4891,7 +5046,7 @@
   "Land &amp; Sea is free and part of the main Tripveller app, along with entry rules, official visa and form links and advisories for every country.": [
    "land/index.html"
   ],
-  "<a>Get the app</a>": [
+  "<a>Coming soon</a>": [
    "land/index.html"
   ],
   "Land &amp; Sea, answered": [
@@ -5032,9 +5187,6 @@
   "<b>Delete my data</b><span>Remove every detail from this phone</span>": [
    "help.html"
   ],
-  "For a walkthrough of how the app is laid out — home, trips, the stamp map, Globe, Qibla, your travel profile and Pro — see the <a>App guide</a>.": [
-   "help.html"
-  ],
   "Browse by topic": [
    "help.html"
   ],
@@ -5059,7 +5211,7 @@
   "What stays free if I cancel?": [
    "help.html"
   ],
-  "Entry rules, official links, Land &amp; Sea, advisories, Qibla direction and your stamp map stay free. Free keeps 1 traveller with 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. Anything you added with Pro stays visible but read-only until you subscribe again. Nothing is deleted.": [
+  "Entry rules, official links, Land &amp; Sea, advisories, Compass (Qibla and Places) and your stamp map stay free. Free keeps 1 traveller with 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. Anything you added with Pro stays visible but read-only until you subscribe again. Nothing is deleted.": [
    "help.html"
   ],
   "Can I get a refund?": [
@@ -5176,7 +5328,28 @@
   "Last recorded check": [
    "help.html"
   ],
-  "Loading…": [
+  "Entry rules (visa matrix)": [
+   "help.html"
+  ],
+  "Aim: weekly link check": [
+   "help.html"
+  ],
+  "Not recorded": [
+   "help.html"
+  ],
+  "Tripveller-checked destinations": [
+   "help.html"
+  ],
+  "Aim: ongoing link check": [
+   "help.html"
+  ],
+  "Travel advisories": [
+   "help.html"
+  ],
+  "Exchange rates": [
+   "help.html"
+  ],
+  "Plugs and emergency numbers": [
    "help.html"
   ],
   "No applications are being collected. Sites charging for ETIAS today are not official. Tripveller will update the moment the EU announces a start date.": [
@@ -5197,22 +5370,19 @@
   "What the app includes": [
    "help.html"
   ],
-  "The apps are not in the stores yet, and there is no launch date.": [
-   "help.html"
-  ],
   "Entry rules for your passport across 250 countries and territories, with official links. Reminders for required forms stay free": [
    "help.html"
   ],
   "Free: 1 traveller, 1 saved passport, and 1 trip per rolling 12 months. A return on the same schedule counts as that one trip. Deleting an upcoming trip frees the slot. A completed trip still counts until 12 months after its last day. Unlimited legs on one trip still count as one Free slot. Typing a trip by hand stays free": [
    "help.html"
   ],
-  "Pro: unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import, booking import that may only work for some bookings, a customisable checklist, the copy-only form helper, optional-form reminders, the offline wallet, and the Schengen 90/180 counter": [
+  "Pro: unlimited trips, up to 10 travellers with up to 3 passports each and the best one picked per country, calendar import where available, booking import that may only work for some bookings, a customisable checklist, the copy-only form helper, optional-form reminders, the Smart Drop Box (paste text, choose a file, or Share from Mail or Gmail), the offline Travel Wallet (saved text opens in a viewer with Copy text), and the Schengen 90/180 counter": [
    "help.html"
   ],
   "If Pro ends, the free app stays. What you added with Pro stays visible but read-only. Nothing is deleted": [
    "help.html"
   ],
-  "Land &amp; Sea stays free. Qibla direction is in Settings and stays free": [
+  "Land &amp; Sea stays free. Compass (Qibla and Places) is in Settings and stays free": [
    "help.html"
   ],
   "Local arrival apps: 5 per country on Free, all of them on Pro": [
@@ -5221,10 +5391,7 @@
   "Settings, Move to a new phone: export and import trips and stamps. The wallet and passport scans stay out of the file": [
    "help.html"
   ],
-  "Invite a friend: one free Pro month for the sharer per friend who starts a paid subscription, not a trial, capped at 6 a year, paid after the 14-day refund window. The friend gets only the normal trial": [
-   "help.html"
-  ],
-  "20 languages. No account. Your data stays on the phone": [
+  "21 languages. No account. Your data stays on the phone": [
    "help.html"
   ],
   "Talk to us": [
@@ -5239,9 +5406,6 @@
   "App: <a>support@tripveller.com</a><br>Privacy: <a>privacy@tripveller.com</a><br>Partners &amp; press: <a>partners@tripveller.com</a>": [
    "help.html"
   ],
-  "Invites": [
-   "help.html"
-  ],
   "Follow the journey": [
    "help.html"
   ],
@@ -5249,9 +5413,6 @@
    "help.html"
   ],
   "ETIAS for Europe is not live yet": [
-   "help.html"
-  ],
-  "Coming soon": [
    "help.html"
   ],
   "Help for Tripveller: subscriptions, passport scanning, privacy, arrival forms, offline use and contact.": [
@@ -5262,213 +5423,6 @@
   ],
   "Try \"restore purchase\" or \"TDAC\"": [
    "help.html"
-  ],
-  "Creator programme | Tripveller": [
-   "creators/index.html"
-  ],
-  "Privacy": [
-   "creators/index.html"
-  ],
-  "Tripveller for creators": [
-   "creators/index.html"
-  ],
-  "Share Tripveller. Get rewarded.": [
-   "creators/index.html"
-  ],
-  "Tripveller is a travel app for travellers worldwide. It's free for flights and for Land &amp; Sea (land, ferry and sea crossings), and it links to the official government sites instead of replacing them. Tripveller Pro is an optional subscription. If you'd like to tell your audience about it, here's how we'd work together.": [
-   "creators/index.html"
-  ],
-  "<a>Email creators-site@tripveller.com</a>": [
-   "creators/index.html"
-  ],
-  "Your choice": [
-   "creators/index.html"
-  ],
-  "Two ways to work with us: pick one": [
-   "creators/index.html"
-  ],
-  "Choose the reward that suits you. Everything below is about people who move from the free app to Pro.": [
-   "creators/index.html"
-  ],
-  "Affiliate: cash": [
-   "creators/index.html"
-  ],
-  "Earn a percentage of what Tripveller receives from each customer you bring, for that customer's first year. The rate depends on how many confirmed customers you've brought in so far:": [
-   "creators/index.html"
-  ],
-  "Each rate applies only to the customers in its band.": [
-   "creators/index.html"
-  ],
-  "Only each customer's first year of net receipts counts.": [
-   "creators/index.html"
-  ],
-  "Only free-to-Pro conversions count.": [
-   "creators/index.html"
-  ],
-  "Paid once your accrued net-receipts earnings reach US$100, by PayPal, Wise or Payoneer. The payment provider's transfer fee is deducted from your payout.": [
-   "creators/index.html"
-  ],
-  "Affiliates are confirmed for creators with an established audience: roughly 50,000 followers or roughly 10,000 average views per recent post, to be confirmed. See \"How to join\" below.": [
-   "creators/index.html"
-  ],
-  "Referrer: free Pro months": [
-   "creators/index.html"
-  ],
-  "Earn one free month of Tripveller Pro for every confirmed sale, with no cap. Use the months yourself or gift them to friends.": [
-   "creators/index.html"
-  ],
-  "No limit: 20 confirmed sales is 20 free months.": [
-   "creators/index.html"
-  ],
-  "After 10 confirmed sales you can switch to the Affiliate track.": [
-   "creators/index.html"
-  ],
-  "You can change track once a year. Your audience gets a welcome offer on Pro with your code or link; the details are confirmed when you join.": [
-   "creators/index.html"
-  ],
-  "The one rule that matters": [
-   "creators/index.html"
-  ],
-  "What counts as a confirmed sale": [
-   "creators/index.html"
-  ],
-  "A confirmed sale is a free user who signs up to Pro with your code or link <b>and pays for their first Pro month</b>. Free trials, installs and free members don't count.": [
-   "creators/index.html"
-  ],
-  "Each sale is confirmed after a short hold period, so refunds are handled fairly. We confirm the length of that period when you join. Rewards you've already earned are always honoured.": [
-   "creators/index.html"
-  ],
-  "Affiliate track": [
-   "creators/index.html"
-  ],
-  "What does \"net receipts\" mean?": [
-   "creators/index.html"
-  ],
-  "Affiliate rewards are a share of <b>net receipts</b>: what Tripveller actually receives from the app stores for a customer, after store fees, sales tax and VAT, refunds and chargebacks. It isn't profit. Tripveller's own running costs aren't deducted.": [
-   "creators/index.html"
-  ],
-  "Example: one monthly Pro payment": [
-   "creators/index.html"
-  ],
-  "Customer pays for one month of Pro": [
-   "creators/index.html"
-  ],
-  "Tripveller receives after store fees and sales tax or VAT (varies by country)": [
-   "creators/index.html"
-  ],
-  "about $3.80–$4.20": [
-   "creators/index.html"
-  ],
-  "Your 20% share, for customers 1–100": [
-   "creators/index.html"
-  ],
-  "about $0.80": [
-   "creators/index.html"
-  ],
-  "Real amounts depend on the customer's country, the store and the plan they choose.": [
-   "creators/index.html"
-  ],
-  "How you get paid": [
-   "creators/index.html"
-  ],
-  "<b>US$100 minimum.</b> We pay once your accrued net-receipts earnings reach US$100.": [
-   "creators/index.html"
-  ],
-  "<b>PayPal, Wise or Payoneer only.</b> We collect just your payout email or Wise tag, sent in a simple email to creators-site@tripveller.com.": [
-   "creators/index.html"
-  ],
-  "<b>We never ask for bank account numbers,</b> ID or passport scans, or tax IDs.": [
-   "creators/index.html"
-  ],
-  "<b>Transfer fees:</b> the payment provider's transfer fee is deducted from your payout.": [
-   "creators/index.html"
-  ],
-  "<b>Monthly, by hand.</b> At first we make payouts manually, once a month.": [
-   "creators/index.html"
-  ],
-  "<b>Taxes:</b> you are responsible for your own taxes on anything you earn.": [
-   "creators/index.html"
-  ],
-  "Keeping it honest": [
-   "creators/index.html"
-  ],
-  "Disclosure and ground rules": [
-   "creators/index.html"
-  ],
-  "<b>Always disclose.</b> Say clearly that you get a reward or are sponsored, in line with US FTC and UK ASA guidance. For example: \"#ad\" or \"I get a reward if you join with my code.\"": [
-   "creators/index.html"
-  ],
-  "<b>No misleading claims,</b> spam or fake reviews.": [
-   "creators/index.html"
-  ],
-  "<b>No visa or entry guarantees.</b> Tripveller doesn't guarantee entry anywhere, and it isn't a government service.": [
-   "creators/index.html"
-  ],
-  "<b>Official links only.</b> Use the links and codes we give you.": [
-   "creators/index.html"
-  ],
-  "We may change the programme and will give you notice first. Either side can stop at any time.": [
-   "creators/index.html"
-  ],
-  "Get started": [
-   "creators/index.html"
-  ],
-  "How to join": [
-   "creators/index.html"
-  ],
-  "Email us with a link to your channel and which track you'd like. We'll reply with your code and link, and confirm the remaining details.": [
-   "creators/index.html"
-  ],
-  "<b>For the Affiliate track, we check your audience first.</b> We're looking for roughly 50,000 followers <b>or</b> roughly 10,000 average views on your recent posts (the average of your last 10), to be confirmed. Engagement counts for more than follower count.": [
-   "creators/index.html"
-  ],
-  "Share the public profile link for each platform, so we can check.": [
-   "creators/index.html"
-  ],
-  "If we're unsure, we may ask for a screenshot of your own analytics.": [
-   "creators/index.html"
-  ],
-  "The Referrer track has no audience requirement.": [
-   "creators/index.html"
-  ],
-  "The programme covers free-to-Pro conversions only.": [
-   "creators/index.html"
-  ],
-  "Entry data: <a>TravelRequirements.info Entry Requirements Dataset</a> (CC BY 4.0). Advisories: Government of Canada. Plugs and emergency numbers: Wikidata (CC0). Pictograms: AIGA/DOT symbols (public domain). Set in Atkinson Hyperlegible Next and Mono by the Braille Institute (<a>SIL Open Font License</a>).": [
-   "creators/index.html"
-  ],
-  "Track 1": [
-   "creators/index.html"
-  ],
-  "customers": [
-   "creators/index.html"
-  ],
-  "customer 301": [
-   "creators/index.html"
-  ],
-  "onwards": [
-   "creators/index.html"
-  ],
-  "Track 2": [
-   "creators/index.html"
-  ],
-  "Illustration only": [
-   "creators/index.html"
-  ],
-  "How to work with Tripveller as a creator: choose cash affiliate rewards or free Pro months. Clear rules, honest disclosure.": [
-   "creators/index.html"
-  ],
-  "The app guide": [
-   "creators/index.html"
-  ],
-  "Use it now": [
-   "creators/index.html"
-  ],
-  "The <a>guide to Tripveller</a> is a product runthrough of how the app is laid out. It is live. You can open it now and share the link: how a trip is built, where official links sit, and what the stamp map, globe, Qibla, profile and Pro screens are for.": [
-   "creators/index.html"
-  ],
-  "<a>Open the guide</a>": [
-   "creators/index.html"
   ]
  },
  "js": {

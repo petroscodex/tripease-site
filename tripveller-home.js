@@ -60,6 +60,11 @@
     if(!items.length){ root.hidden=true; root.setAttribute("data-count","0"); return; }
     root.hidden=false;
     root.setAttribute("data-count", String(items.length));
+    // A translated page already holds this one note in its own language: keep it.
+    var own=root.querySelector(".tv-hl");
+    var lang=(document.documentElement.lang||"en").toLowerCase();
+    if(lang.indexOf("en")!==0 && items.length===1 && own &&
+       own.getAttribute("data-id")===items[0].id){ return; }
     var idx=0;
     var timer=null;
     function paint(n, animate){
