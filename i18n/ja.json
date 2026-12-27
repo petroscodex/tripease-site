@@ -144,7 +144,7 @@
     "No. There is no sign-up. Your passport, trips and documents are stored only on your phone.": "いいえ。登録は一切不要です。パスポート、旅程、書類はあなたのスマホの中だけに保存されます。",
     "What's free and what's in Pro?": "無料版とProの違いは？",
     "Which languages does it speak?": "対応言語は？",
-    "Twenty: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu and Filipino.": "20言語：英語、中国語（簡体字と繁体字）、日本語、韓国語、タイ語、ドイツ語、フランス語、スペイン語、アラビア語、ポルトガル語、ヒンディー語、インドネシア語、ロシア語、トルコ語、イタリア語、ベトナム語、ベンガル語、ウルドゥー語、フィリピノ語。",
+    "Twenty-one: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu, Filipino and Malay.": "21言語：英語、中国語（簡体字と繁体字）、日本語、韓国語、タイ語、ドイツ語、フランス語、スペイン語、アラビア語、ポルトガル語、ヒンディー語、インドネシア語、ロシア語、トルコ語、イタリア語、ベトナム語、ベンガル語、ウルドゥー語、フィリピノ語、マレー語。",
     "How does Tripveller make money?": "Tripvellerの収益源は？",
     "From Pro subscriptions and labelled partner picks. We never sell your data, and official visa links are never partner links.": "Proのサブスクリプションと、明示したパートナーのおすすめです。あなたのデータを販売することは決してなく、公式のビザリンクがパートナーリンクになることもありません。",
     "Travelling for a while?": "しばらく旅を続けますか？",
@@ -927,7 +927,7 @@
     "Local arrival apps: 5 per country on Free, all of them on Pro": "到着地のローカルアプリ：無料は国ごとに5件、Proは全部",
     "Settings, Move to a new phone: export and import trips and stamps. The wallet and passport scans stay out of the file": "設定の「新しいスマホへ移す」：旅行とスタンプを書き出し、読み込みます。財布とパスポートのスキャンはファイルに入りません",
     "Invite a friend: one free Pro month for the sharer per friend who starts a paid subscription, not a trial, capped at 6 a year, paid after the 14-day refund window. The friend gets only the normal trial": "友だちを招待：共有した人は、友だちが有料登録を始めるたびにProを1か月無料で受け取ります。試用は数えません。年6回までで、14日の返金期間のあとです。友だちが受け取るのは通常の試用だけです",
-    "20 languages. No account. Your data stays on the phone": "20言語。アカウントは不要です。データはスマホに残ります",
+    "21 languages. No account. Your data stays on the phone": "21言語。アカウントは不要です。データはスマホに残ります",
     "App: <a>support@tripveller.com</a><br>Privacy: <a>privacy@tripveller.com</a><br>Partners &amp; press: <a>partners@tripveller.com</a>": "アプリ：<a>support@tripveller.com</a><br>プライバシー：<a>privacy@tripveller.com</a><br>提携と報道：<a>partners@tripveller.com</a>",
     "Coming soon": "近日公開",
     "A guide to Tripveller | How the app is laid out": "Tripveller ガイド | アプリの画面構成",
@@ -1304,9 +1304,13 @@
     "The Tripveller welcome screen: a plane climbing over a golden airport at sunset, with Fly and the Tap to begin button": "Tripveller のようこそ画面。夕焼けの金色の空港の上空を上昇する飛行機と、「飛ぶ」「タップして開始」ボタン",
     "The Tripveller Home screen with an upcoming France trip, Visa and forms, the Schengen 90/180 days counter, and Where else can I go?": "Tripveller のホーム画面。近日出発のフランス旅行、ビザと書類、シェンゲン 90/180 日カウンター、「ほかにどこへ行ける？」",
     "The Stamp map on a warm evening desk, with 10 countries shaded on the world map, country flags, Globe, Add a country and Import stamps": "夕方の暖かい机の上のスタンプマップ。世界地図で 10 か国が色付き、国旗、地球儀、国を追加、スタンプを読み込む",
-    "These frames are real Tripveller 1.0 app screens. In the app, the screens follow the language you choose: 20 languages at launch.": "これらの画面はTripveller 1.0アプリの実際の画面です。アプリでは、選んだ言語に合わせて表示されます。公開時は20言語です。",
+    "These frames are real Tripveller 1.0 app screens. In the app, the screens follow the language you choose: 21 languages at launch.": "これらの画面はTripveller 1.0アプリの実際の画面です。アプリでは、選んだ言語に合わせて表示されます。公開時は21言語です。",
     "The travel photos above are illustrations created with AI (Created with Grok Imagine). The phone frames in this section are real Tripveller 1.0 app screens, not illustrations.": "上の旅行写真はAIで作ったイラストです（Grok Imagineで作成）。この節のスマホ画面はTripveller 1.0アプリの実際の画面で、イラストではありません。",
-    "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Tripveller 1.0 app screens.": "旅行写真はPetros CodexのためにAIで作ったイラストです（Grok Imagineで作成）。アプリの節のスマホ画面はTripveller 1.0アプリの実際の画面です。"
+    "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Tripveller 1.0 app screens.": "旅行写真はPetros CodexのためにAIで作ったイラストです（Grok Imagineで作成）。アプリの節のスマホ画面はTripveller 1.0アプリの実際の画面です。",
+    "Journal day": "ジャーナルの1日",
+    "Memory Map": "メモリーマップ",
+    "The Tripveller journal Day 1 of 11 in Thailand, with custom mood stamps under Stamp your day and an inserted photo of the Grand Palace in Bangkok": "タイでの11日のうち1日目のTripvellerジャーナルページ。「今日のスタンプ」の下にカスタムの気分スタンプがあり、バンコクの王宮の写真が挿入されている",
+    "The expanded Memory Map world view, with a photo flag of the Grand Palace pinned over Asia and a badge showing 2": "拡大したメモリーマップの世界表示。アジアの上に王宮の写真フラグがピン留めされ、バッジに2と表示されている"
   },
   "js": {
     "playVideo": "動画を再生",

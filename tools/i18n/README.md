@@ -1,4 +1,4 @@
-# Translations (20 languages)
+# Translations (21 languages)
 
 The English pages stay the source. Edit them as usual; the build writes the translated copies.
 
@@ -33,9 +33,9 @@ python3 tools/i18n/build.py extract    # refresh i18n/source.json: every string 
 * `site.js` text (the passport checker, price toggle) comes from the `js` block of each language
   file; English is the fallback. Placeholders like `{d}` must stay.
 
-## Optional languages: hi, id, ru, tr, it, vi, bn, ur, fil
+## Optional languages: hi, id, ru, tr, it, vi, bn, ur, fil, ms
 
-Hindi (`/hi/`), Bahasa Indonesia (`/id/`), Russian (`/ru/`), Turkish (`/tr/`), Italian (`/it/`), Vietnamese (`/vi/`), Bengali (`/bn/`), Urdu (`/ur/`, right-to-left) and Filipino (`/fil/`, Tagalog)
+Hindi (`/hi/`), Bahasa Indonesia (`/id/`), Russian (`/ru/`), Turkish (`/tr/`), Italian (`/it/`), Vietnamese (`/vi/`), Bengali (`/bn/`), Urdu (`/ur/`, right-to-left), Filipino (`/fil/`, Tagalog) and Malay (`/ms/`)
 are registered in `LANGS` and listed in `OPTIONAL` in `build.py`, but they only go live when their translation is ready.
 
 **The 95% rule.** For an optional language the build counts the strings of the pages that language has (`PAGES`, plus its `EXTRA` pages if any)
@@ -48,7 +48,7 @@ and the script strings (`js_strings.json`), and checks how many have a translati
 
 `check` is strict for the first ten languages (any missing string fails CI), as before. For an optional language that is live it only prints a
 `note:` and the first 10 missing strings, so a language at 96% does not break the build. Fill the gaps anyway. Privacy and terms stay English in every language.
-The footer FAQ and any "20 languages" wording on the site are edited by hand, not by the build.
+The footer FAQ and any "21 languages" wording on the site are edited by hand, not by the build.
 
 **Adding a language** (either one of the nine above, or a new one):
 1. New language only: add it to `LANGS` (folder, BCP-47 code, native menu label, `html lang`), to `OPTIONAL` and to `LANG_CSS`; add its short code to `SHORT` and the word "Language" to `LANG_WORD`; add it to `RTL` if it is right-to-left.
@@ -58,12 +58,14 @@ The footer FAQ and any "20 languages" wording on the site are edited by hand, no
 
 **Fonts.** Optional-language pages also load `/langfonts.css` (added by the build; English and the older languages never load it). It declares per-language
 font stacks and the self-hosted fallbacks in `fonts/noto/` (Noto, SIL OFL, licence texts next to the files; rebuild with `tools/fonts/make_lang_fonts.py`).
-Atkinson Hyperlegible Next covers Latin only, so Indonesian, Turkish, Italian and Filipino need nothing extra. Hindi, Bengali, Urdu, Russian and Vietnamese each load one
+Atkinson Hyperlegible Next covers Latin only, so Indonesian, Malay, Turkish, Italian and Filipino need nothing extra. Hindi, Bengali, Urdu, Russian and Vietnamese each load one
 subset font (12 to 73 KB, woff2) and only on their own pages, because each `@font-face` has a `unicode-range` and each family is named in one language's stack only.
 Urdu uses Noto Naskh Arabic (clearer on phones than Nastaliq). Vietnamese uses Noto Sans for all of its Latin text, because Atkinson lacks half the letters
 and two fonts in one word look uneven.
 
 **Filipino.** Folder, `html lang`, `hreflang` and `og:locale` are all `fil` (the ISO 639 code Android, Flutter and Google Play use; the label in the menu is "Filipino", the phone-button word "Wika" and short code "FIL"). Latin script, left to right, Atkinson only. Menu label and "Wika" need a native check. Not live until `i18n/fil.json` exists and covers 95%.
+
+**Malay.** Folder `/ms/`, `html lang`, `hreflang` and `og:locale` are `ms`; menu label "Bahasa Melayu", button word "Bahasa", short code "MS". Latin script, Atkinson only. First draft by Claude (26 Dec 2026): needs a native read, above all pricing, FAQ and the creator terms. Publish together with the app version that has Malay.
 
 **Right-to-left.** `RTL` in `build.py` lists the languages that get `dir="rtl"` and `/rtl.css`. The rules in `rtl.css` apply to `html[dir="rtl"]`, so a new right-to-left language
 needs only its font stack (in `langfonts.css`). The breadcrumb chevron is flipped in CSS. In translated running text write the right-to-left arrow as `‹` instead of `›` (for example in a Settings path), because the character does not mirror by itself.

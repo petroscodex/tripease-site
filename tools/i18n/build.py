@@ -59,15 +59,16 @@ LANGS = {  # url folder: (BCP-47 code, menu label, html lang attribute)
     "bn": ("bn", "বাংলা", "bn"),
     "ur": ("ur", "اردو", "ur"),
     "fil": ("fil", "Filipino", "fil"),
+    "ms": ("ms", "Bahasa Melayu", "ms"),
 }
 # Languages that only go live when their translation file is there and nearly complete. Until then the build
 # skips them silently: no /<lang>/ pages, no menu entry, no hreflang, no sitemap entry. The first ten above are always built.
-OPTIONAL = {"hi", "id", "ru", "tr", "it", "vi", "bn", "ur", "fil"}
+OPTIONAL = {"hi", "id", "ru", "tr", "it", "vi", "bn", "ur", "fil", "ms"}
 MIN_COVERAGE = 0.95  # share of the page strings (plus script strings) that must have a translation
 # Optional languages that need /langfonts.css (self-hosted Noto fallbacks for scripts Atkinson Hyperlegible Next lacks, and their font stacks).
 LANG_CSS = set(OPTIONAL)
 # English-only pages that still get the language menu (header and footer), with links to each language's home page.
-STATIC_EN = ["press.html", "404.html", "tipping/index.html", "plugs/index.html", "local-apps/index.html"]
+STATIC_EN = ["press.html", "404.html", "tipping/index.html", "plugs/index.html", "local-apps/index.html", "updates/index.html"]
 RTL = {"ar", "ur"}  # right-to-left: the build adds dir="rtl" and /rtl.css
 # Pages that exist in some languages only (besides PAGES). Arabic and Brazilian Portuguese also have
 # the land page and the help page. creators/ is in PAGES, so every language has it. The legal pages
@@ -315,10 +316,10 @@ def _items(page: str, cur: str | None, home: bool):
 
 # Phone language button: short code next to the globe, and the button's name in each language.
 SHORT = {None: "EN", "zh-hans": "简", "zh-hant": "繁", "ja": "日", "ko": "한", "th": "ไทย", "de": "DE", "fr": "FR", "es": "ES", "ar": "AR", "pt-br": "PT",
-         "hi": "HI", "id": "ID", "ru": "RU", "tr": "TR", "it": "IT", "vi": "VI", "bn": "BN", "ur": "UR", "fil": "FIL"}
+         "hi": "HI", "id": "ID", "ru": "RU", "tr": "TR", "it": "IT", "vi": "VI", "bn": "BN", "ur": "UR", "fil": "FIL", "ms": "MS"}
 LANG_WORD = {None: "Language", "zh-hans": "语言", "zh-hant": "語言", "ja": "言語", "ko": "언어", "th": "ภาษา", "de": "Sprache",
              "fr": "Langue", "es": "Idioma", "ar": "اللغة", "pt-br": "Idioma",
-             "hi": "भाषा", "id": "Bahasa", "ru": "Язык", "tr": "Dil", "it": "Lingua", "vi": "Ngôn ngữ", "bn": "ভাষা", "ur": "زبان", "fil": "Wika"}
+             "hi": "भाषा", "id": "Bahasa", "ru": "Язык", "tr": "Dil", "it": "Lingua", "vi": "Ngôn ngữ", "bn": "ভাষা", "ur": "زبان", "fil": "Wika", "ms": "Bahasa"}
 GLOBE = ('<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
          'aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-2.7 2.6-4 5.8-4 9.5s1.3 6.9 4 9.5c2.7-2.6 4-5.8 4-9.5s-1.3-6.9-4-9.5z"/></svg>')
 

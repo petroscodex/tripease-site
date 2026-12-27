@@ -144,7 +144,7 @@
     "No. There is no sign-up. Your passport, trips and documents are stored only on your phone.": "不需要，完全无需注册。你的护照、行程和证件只保存在你的手机上。",
     "What's free and what's in Pro?": "免费版有什么？Pro 有什么？",
     "Which languages does it speak?": "支持哪些语言？",
-    "Twenty: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu and Filipino.": "二十种：英语、中文（简体和繁体）、日语、韩语、泰语、德语、法语、西班牙语、阿拉伯语、葡萄牙语、印地语、印尼语、俄语、土耳其语、意大利语、越南语、孟加拉语、乌尔都语和菲律宾语。",
+    "Twenty-one: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu, Filipino and Malay.": "二十一种：英语、中文（简体和繁体）、日语、韩语、泰语、德语、法语、西班牙语、阿拉伯语、葡萄牙语、印地语、印尼语、俄语、土耳其语、意大利语、越南语、孟加拉语、乌尔都语、菲律宾语和马来语。",
     "How does Tripveller make money?": "Tripveller 怎么赚钱？",
     "From Pro subscriptions and labelled partner picks. We never sell your data, and official visa links are never partner links.": "来自 Pro 订阅，以及标明的合作伙伴推荐。我们绝不出售你的数据，官方签证链接也绝不会是合作伙伴链接。",
     "Travelling for a while?": "要旅行一段时间吗？",
@@ -931,7 +931,7 @@
     "Local arrival apps: 5 per country on Free, all of them on Pro": "当地到达应用：免费版每个国家 5 个，Pro 为全部",
     "Settings, Move to a new phone: export and import trips and stamps. The wallet and passport scans stay out of the file": "设置中的换到新手机：导出并导入行程和印章。钱包和护照扫描不在文件里",
     "Invite a friend: one free Pro month for the sharer per friend who starts a paid subscription, not a trial, capped at 6 a year, paid after the 14-day refund window. The friend gets only the normal trial": "邀请朋友：分享的人每有一位朋友开始付费订阅，就获得一个月免费 Pro，试用期不算，每年最多 6 次，在 14 天退款窗口之后发放。朋友只获得正常的试用",
-    "20 languages. No account. Your data stays on the phone": "20 种语言。无需账户。数据留在手机上",
+    "21 languages. No account. Your data stays on the phone": "21 种语言。无需账户。数据留在手机上",
     "App: <a>support@tripveller.com</a><br>Privacy: <a>privacy@tripveller.com</a><br>Partners &amp; press: <a>partners@tripveller.com</a>": "应用：<a>support@tripveller.com</a><br>隐私：<a>privacy@tripveller.com</a><br>合作与媒体：<a>partners@tripveller.com</a>",
     "Coming soon": "即将推出",
     "A guide to Tripveller | How the app is laid out": "Tripveller 指南 | 应用如何安排",
@@ -1308,9 +1308,13 @@
     "The Tripveller welcome screen: a plane climbing over a golden airport at sunset, with Fly and the Tap to begin button": "Tripveller 欢迎画面：夕阳下飞机从金色的机场上空起飞，有“飞行”和“点一下开始”按钮",
     "The Tripveller Home screen with an upcoming France trip, Visa and forms, the Schengen 90/180 days counter, and Where else can I go?": "Tripveller 首页，显示即将出发的法国行程、签证与表格、申根 90/180 天计数，以及“还能去哪里？”",
     "The Stamp map on a warm evening desk, with 10 countries shaded on the world map, country flags, Globe, Add a country and Import stamps": "暖色黄昏书桌上的足迹地图，世界地图上有 10 个国家上色，并有各国国旗、地球、添加国家和导入印章",
-    "These frames are real Tripveller 1.0 app screens. In the app, the screens follow the language you choose: 20 languages at launch.": "这些画面是 Tripveller 1.0 应用的真实屏幕。在应用里，这些屏幕会跟随你选择的语言：上线时有 20 种语言。",
+    "These frames are real Tripveller 1.0 app screens. In the app, the screens follow the language you choose: 21 languages at launch.": "这些画面是 Tripveller 1.0 应用的真实屏幕。在应用里，这些屏幕会跟随你选择的语言：上线时有 21 种语言。",
     "The travel photos above are illustrations created with AI (Created with Grok Imagine). The phone frames in this section are real Tripveller 1.0 app screens, not illustrations.": "上方的旅行照片是用 AI 创作的插图（使用 Grok Imagine 创作）。这一节的手机画面是Tripveller 1.0 应用的真实屏幕，不是插图。",
-    "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Tripveller 1.0 app screens.": "旅行照片是用 AI 为 Petros Codex 创作的插图（使用 Grok Imagine 创作）。应用一节中的手机画面是Tripveller 1.0 应用的真实屏幕。"
+    "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Tripveller 1.0 app screens.": "旅行照片是用 AI 为 Petros Codex 创作的插图（使用 Grok Imagine 创作）。应用一节中的手机画面是Tripveller 1.0 应用的真实屏幕。",
+    "Journal day": "日志当天",
+    "Memory Map": "回忆地图",
+    "The Tripveller journal Day 1 of 11 in Thailand, with custom mood stamps under Stamp your day and an inserted photo of the Grand Palace in Bangkok": "Tripveller 旅行日志在泰国 11 天中的第 1 天页面，在“为今天盖章”下有自定义心情印章，并插入了曼谷大皇宫的照片",
+    "The expanded Memory Map world view, with a photo flag of the Grand Palace pinned over Asia and a badge showing 2": "展开的回忆地图世界视图，亚洲上方钉着一面大皇宫照片旗帜，徽标显示 2"
   },
   "js": {
     "playVideo": "播放视频",

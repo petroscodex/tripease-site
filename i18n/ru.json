@@ -196,7 +196,7 @@
     "Does Tripveller cover plugs, tipping and local apps?": "Tripveller рассказывает о розетках, чаевых и местных приложениях?",
     "Yes. Each destination shows its plug types and voltage, a short tipping note taken from an official tourism or government page, and the ride, transit and SIM apps that operate there. Plug pictures, the tipping guide and the local-apps overview are on this site too.": "Да. Для каждого направления показаны типы розеток и напряжение, короткая заметка о чаевых с официальной страницы туризма или правительства и приложения для такси, транспорта и SIM, которые там работают. Изображения розеток, руководство по чаевым и обзор местных приложений есть и на этом сайте.",
     "Which languages does it speak?": "На каких языках работает приложение?",
-    "Twenty: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu and Filipino.": "Двадцать: английский, китайский (упрощённый и традиционный), японский, корейский, тайский, немецкий, французский, испанский, арабский, португальский, хинди, индонезийский, русский, турецкий, итальянский, вьетнамский, бенгальский, урду и филипинский.",
+    "Twenty-one: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu, Filipino and Malay.": "Двадцать один: английский, китайский (упрощённый и традиционный), японский, корейский, тайский, немецкий, французский, испанский, арабский, португальский, хинди, индонезийский, русский, турецкий, итальянский, вьетнамский, бенгальский, урду, филипинский и малайский.",
     "How does Tripveller make money?": "Как Tripveller зарабатывает?",
     "From Pro subscriptions and labelled partner picks. We never sell your data, and official visa links are never partner links.": "На подписках Pro и помеченных партнёрских подборках. Мы никогда не продаём ваши данные, а официальные визовые ссылки никогда не бывают партнёрскими.",
     "Travelling for a while?": "Едете надолго?",
@@ -1147,7 +1147,7 @@
     "Local arrival apps: 5 per country on Free, all of them on Pro": "Местные приложения по прилёте: бесплатно 5 на страну, в Pro все",
     "Settings, Move to a new phone: export and import trips and stamps. The wallet and passport scans stay out of the file": "Настройки, перенос на новый телефон: экспорт и импорт поездок и штампов. Бумажник и сканы паспорта в файл не входят",
     "Invite a friend: one free Pro month for the sharer per friend who starts a paid subscription, not a trial, capped at 6 a year, paid after the 14-day refund window. The friend gets only the normal trial": "Пригласить друга: один бесплатный месяц Pro тому, кто делится, за каждого друга с платной подпиской; пробный период не считается; не больше 6 в год; после 14-дневного окна возврата. Друг получает только обычный пробный период",
-    "20 languages. No account. Your data stays on the phone": "20 языков. Без аккаунта. Данные остаются на телефоне",
+    "21 languages. No account. Your data stays on the phone": "21 язык. Без аккаунта. Данные остаются на телефоне",
     "App: <a>support@tripveller.com</a><br>Privacy: <a>privacy@tripveller.com</a><br>Partners &amp; press: <a>partners@tripveller.com</a>": "Приложение: <a>support@tripveller.com</a><br>Конфиденциальность: <a>privacy@tripveller.com</a><br>Партнёры и пресса: <a>partners@tripveller.com</a>",
     "Coming soon": "Скоро",
     "A guide to Tripveller | How the app is laid out": "Гид по Tripveller | Как устроено приложение",
@@ -1460,9 +1460,13 @@
     "The Tripveller welcome screen: a plane climbing over a golden airport at sunset, with Fly and the Tap to begin button": "Экран приветствия Tripveller: самолёт набирает высоту над золотым аэропортом на закате, с кнопками «Перелёт» и «Нажмите, чтобы начать»",
     "The Tripveller Home screen with an upcoming France trip, Visa and forms, the Schengen 90/180 days counter, and Where else can I go?": "Главный экран Tripveller с предстоящей поездкой во Францию, «Визы и формы», счётчиком Шенгена 90/180 дней и «Куда ещё я могу поехать?»",
     "The Stamp map on a warm evening desk, with 10 countries shaded on the world map, country flags, Globe, Add a country and Import stamps": "Карта штампов на тёплом вечернем столе: на карте мира отмечены 10 стран, рядом флаги стран, «Глобус», «Добавить страну» и «Импорт штампов»",
-    "These frames are real Tripveller 1.0 app screens. In the app, the screens follow the language you choose: 20 languages at launch.": "Это настоящие экраны приложения Tripveller 1.0. В приложении экраны следуют выбранному языку: 20 языков на старте.",
+    "These frames are real Tripveller 1.0 app screens. In the app, the screens follow the language you choose: 21 languages at launch.": "Это настоящие экраны приложения Tripveller 1.0. В приложении экраны следуют выбранному языку: 21 язык на старте.",
     "The travel photos above are illustrations created with AI (Created with Grok Imagine). The phone frames in this section are real Tripveller 1.0 app screens, not illustrations.": "Фото путешествий выше — иллюстрации, созданные ИИ (Created with Grok Imagine). Кадры телефона в этом разделе — настоящие экраны приложения Tripveller 1.0, не иллюстрации.",
-    "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Tripveller 1.0 app screens.": "Фото путешествий — иллюстрации, созданные ИИ (Created with Grok Imagine) для Petros Codex. Кадры телефона в разделе приложения — настоящие экраны приложения Tripveller 1.0."
+    "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Tripveller 1.0 app screens.": "Фото путешествий — иллюстрации, созданные ИИ (Created with Grok Imagine) для Petros Codex. Кадры телефона в разделе приложения — настоящие экраны приложения Tripveller 1.0.",
+    "Journal day": "День дневника",
+    "Memory Map": "Карта воспоминаний",
+    "The Tripveller journal Day 1 of 11 in Thailand, with custom mood stamps under Stamp your day and an inserted photo of the Grand Palace in Bangkok": "Страница дневника Tripveller за день 1 из 11 в Таиланде: собственные штампы настроения в разделе «Отметьте свой день» и вставленное фото Большого дворца в Бангкоке",
+    "The expanded Memory Map world view, with a photo flag of the Grand Palace pinned over Asia and a badge showing 2": "Расширенная карта воспоминаний в режиме мира: фотофлажок с Большим дворцом закреплён над Азией, на значке цифра 2"
   },
   "js": {
     "playVideo": "Воспроизвести видео",

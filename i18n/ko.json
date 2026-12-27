@@ -144,7 +144,7 @@
     "No. There is no sign-up. Your passport, trips and documents are stored only on your phone.": "아니요. 가입이 전혀 필요 없어요. 여권, 여행 일정, 서류는 내 휴대폰에만 저장돼요.",
     "What's free and what's in Pro?": "무료와 Pro의 차이는 무엇인가요?",
     "Which languages does it speak?": "어떤 언어를 지원하나요?",
-    "Twenty: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu and Filipino.": "20개 언어: 영어, 중국어(간체 및 번체), 일본어, 한국어, 태국어, 독일어, 프랑스어, 스페인어, 아랍어, 포르투갈어, 힌디어, 인도네시아어, 러시아어, 터키어, 이탈리아어, 베트남어, 벵골어, 우르두어, 필리핀어.",
+    "Twenty-one: English, Chinese (Simplified and Traditional), Japanese, Korean, Thai, German, French, Spanish, Arabic, Portuguese, Hindi, Indonesian, Russian, Turkish, Italian, Vietnamese, Bengali, Urdu, Filipino and Malay.": "21개 언어: 영어, 중국어(간체 및 번체), 일본어, 한국어, 태국어, 독일어, 프랑스어, 스페인어, 아랍어, 포르투갈어, 힌디어, 인도네시아어, 러시아어, 터키어, 이탈리아어, 베트남어, 벵골어, 우르두어, 필리핀어, 말레이어.",
     "How does Tripveller make money?": "Tripveller는 어떻게 수익을 내나요?",
     "From Pro subscriptions and labelled partner picks. We never sell your data, and official visa links are never partner links.": "Pro 구독과 표시된 파트너 추천으로요. 내 데이터는 절대 판매하지 않으며, 공식 비자 링크는 절대 파트너 링크가 아니에요.",
     "Travelling for a while?": "오래 여행하시나요?",
@@ -931,7 +931,7 @@
     "Local arrival apps: 5 per country on Free, all of them on Pro": "도착지 현지 앱: 무료는 나라마다 5개, Pro는 전부",
     "Settings, Move to a new phone: export and import trips and stamps. The wallet and passport scans stay out of the file": "설정의 새 휴대폰으로 옮기기: 여행과 스탬프를 보내고 가져와요. 지갑과 여권 스캔은 파일에 없어요",
     "Invite a friend: one free Pro month for the sharer per friend who starts a paid subscription, not a trial, capped at 6 a year, paid after the 14-day refund window. The friend gets only the normal trial": "친구 초대: 공유한 사람은 친구가 유료 구독을 시작할 때마다 Pro 1개월을 무료로 받아요. 체험은 세지 않아요. 1년에 6번까지이고, 14일 환불 기간 뒤예요. 친구가 받는 것은 보통 체험뿐이에요",
-    "20 languages. No account. Your data stays on the phone": "20개 언어. 계정은 필요 없어요. 데이터는 휴대폰에 남아요",
+    "21 languages. No account. Your data stays on the phone": "21개 언어. 계정은 필요 없어요. 데이터는 휴대폰에 남아요",
     "App: <a>support@tripveller.com</a><br>Privacy: <a>privacy@tripveller.com</a><br>Partners &amp; press: <a>partners@tripveller.com</a>": "앱: <a>support@tripveller.com</a><br>개인정보: <a>privacy@tripveller.com</a><br>파트너와 언론: <a>partners@tripveller.com</a>",
     "Coming soon": "곧 출시",
     "A guide to Tripveller | How the app is laid out": "Tripveller 가이드 | 앱 구성",
@@ -1308,9 +1308,13 @@
     "The Tripveller welcome screen: a plane climbing over a golden airport at sunset, with Fly and the Tap to begin button": "Tripveller 환영 화면. 노을 진 금빛 공항 위로 떠오르는 비행기와 '항공', '탭하여 시작' 버튼",
     "The Tripveller Home screen with an upcoming France trip, Visa and forms, the Schengen 90/180 days counter, and Where else can I go?": "곧 떠나는 프랑스 여행, 비자와 서류, 솅겐 90/180일 카운터, '다른 곳은 어디로 갈 수 있나요?'가 보이는 Tripveller 홈 화면",
     "The Stamp map on a warm evening desk, with 10 countries shaded on the world map, country flags, Globe, Add a country and Import stamps": "따뜻한 저녁 책상 위의 스탬프 지도. 세계 지도에 10개국이 색칠되어 있고 국기, 지구본, 국가 추가, 스탬프 가져오기가 있어요",
-    "These frames are real Tripveller 1.0 app screens. In the app, the screens follow the language you choose: 20 languages at launch.": "이 화면은 Tripveller 1.0 앱의 실제 화면이에요. 앱 안에서는 고른 언어를 따라가요. 나올 때 20개 언어예요.",
+    "These frames are real Tripveller 1.0 app screens. In the app, the screens follow the language you choose: 21 languages at launch.": "이 화면은 Tripveller 1.0 앱의 실제 화면이에요. 앱 안에서는 고른 언어를 따라가요. 나올 때 21개 언어예요.",
     "The travel photos above are illustrations created with AI (Created with Grok Imagine). The phone frames in this section are real Tripveller 1.0 app screens, not illustrations.": "위의 여행 사진은 AI로 만든 일러스트예요(Grok Imagine으로 만들었어요). 이 절의 휴대폰 화면은 Tripveller 1.0 앱의 실제 화면이고, 일러스트가 아니에요.",
-    "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Tripveller 1.0 app screens.": "여행 사진은 Petros Codex를 위해 AI로 만든 일러스트예요(Grok Imagine으로 만들었어요). 앱 절의 휴대폰 화면은 Tripveller 1.0 앱의 실제 화면이에요."
+    "Travel photos are illustrations created with AI (Created with Grok Imagine) for Petros Codex. The phone frames in the app section are real Tripveller 1.0 app screens.": "여행 사진은 Petros Codex를 위해 AI로 만든 일러스트예요(Grok Imagine으로 만들었어요). 앱 절의 휴대폰 화면은 Tripveller 1.0 앱의 실제 화면이에요.",
+    "Journal day": "저널 하루",
+    "Memory Map": "메모리 맵",
+    "The Tripveller journal Day 1 of 11 in Thailand, with custom mood stamps under Stamp your day and an inserted photo of the Grand Palace in Bangkok": "태국 11일 중 1일째의 Tripveller 저널 페이지. ‘오늘의 스탬프’ 아래에 맞춤 기분 스탬프가 있고 방콕 왕궁 사진이 삽입되어 있음",
+    "The expanded Memory Map world view, with a photo flag of the Grand Palace pinned over Asia and a badge showing 2": "확장된 메모리 맵 세계 보기. 아시아 위에 왕궁 사진 깃발이 고정되어 있고 배지에 2가 표시됨"
   },
   "js": {
     "playVideo": "동영상 재생",
