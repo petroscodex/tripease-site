@@ -68,7 +68,7 @@ MIN_COVERAGE = 0.95  # share of the page strings (plus script strings) that must
 # Optional languages that need /langfonts.css (self-hosted Noto fallbacks for scripts Atkinson Hyperlegible Next lacks, and their font stacks).
 LANG_CSS = set(OPTIONAL)
 # English-only pages that still get the language menu (header and footer), with links to each language's home page.
-STATIC_EN = ["press.html", "404.html", "tipping/index.html", "plugs/index.html", "local-apps/index.html"]
+STATIC_EN = ["press.html", "404.html", "tipping/index.html", "plugs/index.html", "local-apps/index.html", "updates/index.html"]
 RTL = {"ar", "ur"}  # right-to-left: the build adds dir="rtl" and /rtl.css
 # Pages that exist in some languages only (besides PAGES). Arabic and Brazilian Portuguese also have
 # the land page and the help page. creators/ is in PAGES, so every language has it. The legal pages

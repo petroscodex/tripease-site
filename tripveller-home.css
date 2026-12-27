@@ -38,9 +38,15 @@
 .tv-card a{color:#9fe3dc}
 .tv-badge{display:inline-block;margin-top:12px;font-size:12px;border:1px solid #ffffff44;border-radius:99px;padding:4px 10px;opacity:.85}
 .tv-phones{background:radial-gradient(ellipse at 50% 0,#0A756C55,#0B1416 65%)}
-/* 8 phones: two balanced staggered rows of 4 on desktop. */
+/* 10 phones: two staggered rows of 4, then the 2 journal screens centred on a third row, on desktop. */
 .tv-row{display:grid;grid-template-columns:repeat(4,minmax(0,230px));justify-content:center;column-gap:clamp(16px,2.4vw,34px);row-gap:104px;padding-bottom:40px}
 .tv-row figure{margin:0;min-width:0}.tv-row figure:nth-of-type(2n){transform:translateY(40px)}
+@media(min-width:761px){
+ .tv-row figure:nth-of-type(9){grid-column:2}
+ /* Keep the stagger by column on the centred last row: in left-to-right pages the 9th phone sits in column 2. */
+ html:not([dir=rtl]) .tv-row figure:nth-of-type(9){transform:translateY(40px)}
+ html:not([dir=rtl]) .tv-row figure:nth-of-type(10){transform:none}
+}
 .tv-ph{width:100%;max-width:230px;margin:0 auto;border-radius:34px;padding:9px;background:#111;box-shadow:0 30px 60px #000a,0 0 0 1px #ffffff22}
 .tv-ph img{width:100%;height:auto;aspect-ratio:9/20;object-fit:cover;object-position:top;border-radius:26px;display:block}
 .tv-row figcaption{text-align:center;margin-top:14px;font-size:15px;opacity:.85}
