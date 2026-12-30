@@ -1,0 +1,76 @@
+
+/* ---- Tripveller 1.0 launch refresh: demo video, Trip Journal showcase, Free vs Pro ---- */
+.showcase{padding:var(--pad,72px) 0;background:var(--ground);color:var(--ink)}
+.showcase .tv-lead{opacity:.85;color:var(--body2)}
+.showcase .wrap{max-width:var(--max,1200px);margin:0 auto;padding:0 24px}
+.showcase .kicker{text-align:center}
+.showcase .tv-h2,.showcase .tv-lead{text-align:center}
+.showcase .tv-lead{max-width:46em;margin-inline:auto}
+.showcase-video{margin:36px auto 0;max-width:1080px;border-radius:24px;overflow:hidden;background:var(--night);box-shadow:var(--shadow)}
+.showcase-video video{width:100%;height:auto;aspect-ratio:16/9;background:var(--night)}
+.showcase-points{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:28px auto 0;padding:0;list-style:none}
+.showcase-points li{background:var(--card);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
+.showcase-points strong{display:block;margin-bottom:6px}
+.showcase-points span{color:var(--body2);font-size:16px}
+.journal-showcase{background:var(--sand)}
+.journal-block{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center;margin-top:44px}
+.journal-block.reverse{grid-template-columns:1fr 1.25fr}
+.journal-block.reverse figure{order:2}
+.journal-block figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:var(--card)}
+.journal-block img{width:100%;height:auto}
+.journal-copy h3{font-size:var(--fs-h3,26px);margin:0 0 10px}
+.journal-formats{display:grid;gap:16px;margin:18px 0 0}
+.journal-formats article{background:var(--card);border-radius:16px;padding:16px 18px}
+.journal-formats h4{margin:0 0 6px;font-size:18px}
+.journal-formats p,.journal-copy p{margin:0 0 10px;color:var(--body2)}
+.journal-list{margin:8px 0 0;padding-inline-start:22px;color:var(--body2)}
+.journal-list li{margin:6px 0}
+.journal-credit{font-size:14px;color:var(--muted);text-align:center;margin:32px auto 0}
+.journal-cta{text-align:center;margin:18px 0 0}
+.fvp-plans{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1040px;margin:36px auto 0;text-align:start}
+.fvp-plan{background:#fff;border-radius:24px;padding:32px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.fvp-plan.pro{background:var(--teal);color:#fff}
+.fvp-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.fvp-plan h3{margin:0;font-size:30px}
+.fvp-tag{font:700 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;background:#E5F2E2;color:#1E4D14;border-radius:999px;padding:4px 10px}
+.fvp-plan.pro .fvp-tag{background:var(--mint);color:var(--night)}
+.fvp-price{font-size:46px;font-weight:800;margin:18px 0 0;line-height:1.1}
+.fvp-muted{color:var(--muted);margin:4px 0 0}
+.fvp-prices{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;margin-top:18px}
+.fvp-pricebox{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:14px 16px}
+.fvp-pricebox small{display:block;font:700 12px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.fvp-pricebox strong{display:block;font-size:28px;line-height:1.25;white-space:nowrap}
+.fvp-pricebox strong span{font-size:17px;font-weight:500}
+.fvp-pricebox p{margin:4px 0 0;font-size:15px}
+.fvp-trial{font-size:14px;margin:10px 0 0;color:#EAFBF8}
+.fvp-includes{font-weight:700;margin:18px 0 0}
+.fvp-plan ul{list-style:none;padding:0;margin:14px 0 22px;flex:1}
+.fvp-plan li{padding:7px 0;padding-inline-start:30px;position:relative}
+.fvp-plan li::before{content:"\2713";position:absolute;inset-inline-start:0;color:var(--teal);font-weight:800}
+.fvp-plan.pro li::before{color:var(--mint)}
+.fvp-btn{display:block;text-align:center;text-decoration:none;padding:13px 20px;border-radius:12px;font-weight:700;border:1.5px solid var(--teal);color:var(--teal)}
+.fvp-plan.pro .fvp-btn{background:#fff;border-color:#fff;color:var(--teal)}
+.fvp-billing{text-align:center;margin:22px 0 0;color:var(--muted)}
+.fvp-compare{max-width:1040px;margin:64px auto 0}
+.fvp-compare h3,.fvp-questions h3{font-size:var(--fs-h3,28px);text-align:center;margin:0 0 22px}
+.fvp-tablewrap{overflow-x:auto;border-radius:18px;box-shadow:var(--shadow);background:#fff}
+.fvp-table{width:100%;border-collapse:collapse;font-size:16px;min-width:620px}
+.fvp-table th,.fvp-table td{text-align:start;padding:14px 18px;border-bottom:1px solid #E8E1D6;vertical-align:top}
+.fvp-table thead th{background:var(--sand)}
+.fvp-table td:first-child{font-weight:700}
+.fvp-table td:nth-child(3),.fvp-table th:nth-child(3){background:#EAF4F1}
+.fvp-table tbody tr:last-child td{border-bottom:0}
+.fvp-note{font-size:14px;color:var(--muted);margin:14px 0 0}
+.fvp-questions{max-width:1040px;margin:64px auto 0}
+.fvp-qgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fvp-qgrid article{background:#fff;border-radius:18px;padding:22px 24px;box-shadow:var(--shadow)}
+.fvp-qgrid h4{margin:0 0 8px;font-size:19px}
+.fvp-qgrid p{margin:0;color:var(--body2);font-size:16px}
+@media (max-width:860px){
+  .showcase-points,.journal-block,.journal-block.reverse,.fvp-plans,.fvp-qgrid{grid-template-columns:1fr}
+  .journal-block.reverse figure{order:0}
+  .fvp-prices{grid-template-columns:1fr 1fr}
+}
+@media (max-width:420px){.fvp-prices{grid-template-columns:1fr}.fvp-plan{padding:24px}}
+.nsb-turnstile{margin:14px 0 4px;min-height:65px}
+.nsb-turnstile-placeholder{display:inline-block;border:1px dashed #9AA5AA;border-radius:8px;padding:14px 18px;font-size:14px;color:var(--muted);background:#fff}

@@ -30,6 +30,7 @@
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="preload" href="/fonts/AtkinsonHyperlegibleNext-Bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/home.css" />
+  <link rel="stylesheet" href="/assets/showcase/showcase.css" />
 <script defer src="https://cloud.umami.is/script.js" data-website-id="6e3b5dc3-0353-4ecc-9f30-58a6b7cd4384"></script>
 <script defer src="https://tripveller-analytics-trial.apptripease.workers.dev/tv.js"></script>
 
@@ -397,8 +398,13 @@
           <label class="lbl" for="nsb-email">Email address</label>
           <input id="nsb-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" aria-describedby="nsb-note">
         </div>
+        <!-- Cloudflare Turnstile. data-sitekey is the PUBLIC Turnstile site key; data-endpoint is the
+             deployed workers/updates-subscribe URL + /subscribe. While either is a placeholder, the
+             newsletter posts straight to Kit as before. See workers/updates-subscribe/README.md. -->
         <button class="btn btn-primary" type="submit">Subscribe</button>
       </div>
+      <!-- Cloudflare Turnstile sits below the email row so the widget is not squeezed beside the email field. -->
+      <div class="nsb-turnstile" id="nsb-turnstile" data-sitekey="TURNSTILE_SITE_KEY" data-endpoint="UPDATES_SUBSCRIBE_ENDPOINT" hidden></div>
       <p class="nsb-note" id="nsb-note" role="status" aria-live="polite"></p>
       <p class="fine">Optional, and free. Unsubscribe from email any time. Turn push off in your browser. We never sell your email. See our <a href="/privacy.html">privacy policy</a>.</p>
     </form>
@@ -442,9 +448,55 @@
       kitForm.appendChild(kitEmail);
       box.appendChild(kitForm);
 
+      // Turnstile: when a real site key and Worker endpoint are configured, newsletter sign-ups
+      // send the Turnstile token to the Worker, which verifies it before forwarding to Kit.
+      var tsBox = document.getElementById("nsb-turnstile");
+      var tsKey = tsBox ? (tsBox.getAttribute("data-sitekey") || "") : "";
+      var tsEndpoint = tsBox ? (tsBox.getAttribute("data-endpoint") || "") : "";
+      var tsEnabled = !!tsBox && tsKey !== "" && tsKey !== "TURNSTILE_SITE_KEY" && /^https:\/\//.test(tsEndpoint);
+      var tsWidgetId = null;
+      if (tsBox && !tsEnabled) {
+        tsBox.innerHTML = '<span class="nsb-turnstile-placeholder">Human verification (Cloudflare Turnstile) appears here once the site key is configured.</span>';
+      }
+      if (tsEnabled) {
+        window.tvTurnstileReady = function(){
+          tsWidgetId = window.turnstile.render(tsBox, { sitekey: tsKey, action: "updates-newsletter" });
+        };
+        var tsScript = document.createElement("script");
+        tsScript.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=tvTurnstileReady&render=explicit";
+        tsScript.async = true;
+        tsScript.defer = true;
+        document.head.appendChild(tsScript);
+      }
+      function syncTurnstile(){ if (tsBox) tsBox.hidden = !news.checked; }
+      news.addEventListener("change", syncTurnstile);
+
       function postToKit(v){
+        if (tsEnabled) { return postViaWorker(v); }
         kitEmail.value = v;
         kitForm.submit();
+      }
+
+      function postViaWorker(v){
+        var token = (window.turnstile && tsWidgetId !== null) ? window.turnstile.getResponse(tsWidgetId) : "";
+        if (!token) {
+          setNote("Please complete the human verification, then press Subscribe again.", "warn");
+          return false;
+        }
+        fetch(tsEndpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: v, token: token })
+        }).then(function(r){
+          if (window.turnstile && tsWidgetId !== null) window.turnstile.reset(tsWidgetId);
+          if (r.ok) setNote("Check your email to confirm the weekly newsletter.", "ok");
+          else if (r.status === 403 || r.status === 400) setNote("The human verification did not succeed. Please try again.", "warn");
+          else setNote("The newsletter sign-up could not be completed just now. Please try again later.", "warn");
+        }).catch(function(){
+          if (window.turnstile && tsWidgetId !== null) window.turnstile.reset(tsWidgetId);
+          setNote("The newsletter sign-up could not be completed just now. Please try again later.", "warn");
+        });
+        return true;
       }
 
       // Push: called synchronously from the Subscribe click so the browser still treats it as a user gesture.
@@ -494,7 +546,7 @@
         email.removeAttribute("aria-invalid");
 
         var newsPosted=false;
-        if(news.checked){ postToKit(email.value.trim()); newsPosted=true; }
+        if(news.checked){ newsPosted = postToKit(email.value.trim()) !== false; }
 
         if(push.checked){
           if(newsPosted){ setNote("Check your email to confirm the weekly newsletter.", "ok"); }
@@ -504,6 +556,7 @@
         showResult(null, newsPosted);
       });
       sync();
+      syncTurnstile();
     })();
     </script>
   </section>
