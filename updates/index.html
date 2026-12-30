@@ -455,9 +455,6 @@
       var tsEndpoint = tsBox ? (tsBox.getAttribute("data-endpoint") || "") : "";
       var tsEnabled = !!tsBox && tsKey !== "" && tsKey !== "TURNSTILE_SITE_KEY" && /^https:\/\//.test(tsEndpoint);
       var tsWidgetId = null;
-      if (tsBox && !tsEnabled) {
-        tsBox.innerHTML = '<span class="nsb-turnstile-placeholder">Human verification (Cloudflare Turnstile) appears here once the site key is configured.</span>';
-      }
       if (tsEnabled) {
         window.tvTurnstileReady = function(){
           tsWidgetId = window.turnstile.render(tsBox, { sitekey: tsKey, action: "updates-newsletter" });
@@ -468,7 +465,7 @@
         tsScript.defer = true;
         document.head.appendChild(tsScript);
       }
-      function syncTurnstile(){ if (tsBox) tsBox.hidden = !news.checked; }
+      function syncTurnstile(){ if (tsBox) tsBox.hidden = !(tsEnabled && news.checked); }
       news.addEventListener("change", syncTurnstile);
 
       function postToKit(v){

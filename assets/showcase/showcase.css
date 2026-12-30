@@ -73,4 +73,4 @@
 }
 @media (max-width:420px){.fvp-prices{grid-template-columns:1fr}.fvp-plan{padding:24px}}
 .nsb-turnstile{margin:14px 0 4px;min-height:65px}
-.nsb-turnstile-placeholder{display:inline-block;border:1px dashed #9AA5AA;border-radius:8px;padding:14px 18px;font-size:14px;color:var(--muted);background:#fff}
+.nsb-turnstile[hidden]{display:none}
