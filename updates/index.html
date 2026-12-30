@@ -399,12 +399,11 @@
           <input id="nsb-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" aria-describedby="nsb-note">
         </div>
         <!-- Cloudflare Turnstile. data-sitekey is the PUBLIC Turnstile site key; data-endpoint is the
-             deployed workers/updates-subscribe URL + /subscribe. While either is a placeholder, the
-             newsletter posts straight to Kit as before. See workers/updates-subscribe/README.md. -->
+             deployed workers/updates-subscribe URL + /subscribe. See workers/updates-subscribe/README.md. -->
         <button class="btn btn-primary" type="submit">Subscribe</button>
       </div>
       <!-- Cloudflare Turnstile sits below the email row so the widget is not squeezed beside the email field. -->
-      <div class="nsb-turnstile" id="nsb-turnstile" data-sitekey="TURNSTILE_SITE_KEY" data-endpoint="UPDATES_SUBSCRIBE_ENDPOINT" hidden></div>
+      <div class="nsb-turnstile" id="nsb-turnstile" data-sitekey="0x4AAAAAAHJTMruq6Wwjaxvf" data-endpoint="https://tripveller-updates-subscribe.apptripease.workers.dev/subscribe"></div>
       <p class="nsb-note" id="nsb-note" role="status" aria-live="polite"></p>
       <p class="fine">Optional, and free. Unsubscribe from email any time. Turn push off in your browser. We never sell your email. See our <a href="/privacy.html">privacy policy</a>.</p>
     </form>
@@ -465,8 +464,7 @@
         tsScript.defer = true;
         document.head.appendChild(tsScript);
       }
-      function syncTurnstile(){ if (tsBox) tsBox.hidden = !(tsEnabled && news.checked); }
-      news.addEventListener("change", syncTurnstile);
+      function syncTurnstile(){ if (tsBox) tsBox.hidden = !tsEnabled; }
 
       function postToKit(v){
         if (tsEnabled) { return postViaWorker(v); }
@@ -542,6 +540,13 @@
         }
         email.removeAttribute("aria-invalid");
 
+        if(news.checked && tsEnabled){
+          var currentToken=(window.turnstile && tsWidgetId!==null) ? window.turnstile.getResponse(tsWidgetId) : "";
+          if(!currentToken){
+            setNote("Please complete the human verification, then press Subscribe again.","warn");
+            return;
+          }
+        }
         var newsPosted=false;
         if(news.checked){ newsPosted = postToKit(email.value.trim()) !== false; }
 
