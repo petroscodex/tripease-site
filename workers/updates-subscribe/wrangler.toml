@@ -1,0 +1,11 @@
+name = "tripveller-updates-subscribe"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Secrets are NOT stored here. Set them after creating the Turnstile widget:
+#   npx wrangler secret put TURNSTILE_SECRET_KEY
+# Optional plain vars:
+# [vars]
+# KIT_FORM_ID = "10308095"
+# ALLOWED_ORIGINS = "https://tripveller.com,https://www.tripveller.com"

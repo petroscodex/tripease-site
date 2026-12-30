@@ -6,3 +6,4 @@ exclude:
   - tools
   - i18n
   - README.md
+  - workers
